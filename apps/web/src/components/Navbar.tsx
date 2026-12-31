@@ -51,61 +51,63 @@ export function FlickiLogoMark({
 export function Navbar({ soundEnabled, onToggleSound }: NavbarProps) {
   const { pathname } = useLocation();
   const [tapped, setTapped] = useState(false);
-  const containerClass = pathname === "/icons" ? "col-wide" : "col-narrow";
 
   return (
-    <div className={containerClass}>
-      <header className="j-nav">
-        <Link
-          to="/"
-          className={`j-brand ${tapped ? "is-flicked" : ""}`}
-          aria-label="Flicki home"
-          onClick={() => {
-            setTapped(true);
-            window.setTimeout(() => setTapped(false), 380);
-          }}
-        >
-          <FlickiLogoMark size={26} animate />
-          <span>flicki</span>
-        </Link>
-
-        <nav className="j-nav-links" aria-label="Primary navigation">
-          <Link to="/icons" className={pathname === "/icons" ? "active" : ""}>
-            Icons
-          </Link>
-          <Link to="/docs" className={pathname === "/docs" ? "active" : ""}>
-            Docs
-          </Link>
-          <button
-            type="button"
-            className={`j-sound-btn ${soundEnabled ? "on" : ""}`}
+    <div className="nav-sticky">
+      <div className="container">
+        <header className="j-nav">
+          <Link
+            to="/"
+            className={`j-brand ${tapped ? "is-flicked" : ""}`}
+            aria-label="Flicki home"
             onClick={() => {
-              if (!soundEnabled) unlockAudio();
-              onToggleSound();
+              setTapped(true);
+              window.setTimeout(() => setTapped(false), 380);
             }}
           >
-            <svg
-              width="15"
-              height="15"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
+            <FlickiLogoMark size={26} animate />
+            <span>flicki</span>
+          </Link>
+
+          <nav className="j-nav-links" aria-label="Primary navigation">
+            <Link to="/icons" className={`j-nav-item ${pathname === "/icons" ? "active" : ""}`}>
+              Icons
+            </Link>
+            <Link to="/docs" className={`j-nav-item ${pathname === "/docs" ? "active" : ""}`}>
+              Docs
+            </Link>
+            <button
+              type="button"
+              className={`j-sound-btn ${soundEnabled ? "on" : ""}`}
+              aria-label={soundEnabled ? "Turn sound off" : "Turn sound on"}
+              onClick={() => {
+                if (!soundEnabled) unlockAudio();
+                onToggleSound();
+              }}
             >
-              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-              {soundEnabled ? (
-                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
-              ) : (
-                <line x1="22" y1="9" x2="16" y2="15" />
-              )}
-            </svg>
-            <span>{soundEnabled ? "Sound on" : "Sound off"}</span>
-          </button>
-        </nav>
-      </header>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                {soundEnabled ? (
+                  <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                ) : (
+                  <line x1="22" y1="9" x2="16" y2="15" />
+                )}
+              </svg>
+              <span className="j-sound-label">{soundEnabled ? "Sound on" : "Sound off"}</span>
+            </button>
+          </nav>
+        </header>
+      </div>
     </div>
   );
 }

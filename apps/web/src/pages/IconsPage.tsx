@@ -91,7 +91,7 @@ export function IconsPage({ soundEnabled }: IconsPageProps) {
     : "";
 
   return (
-    <main className="col-wide">
+    <main className="container page-main">
       <div className="lib-header">
         <h1>All {MANIFEST.totalIcons.toLocaleString()} icons</h1>
         <p>

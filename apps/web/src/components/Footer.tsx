@@ -3,18 +3,18 @@ import { FlickiLogoMark } from "./Navbar";
 export function Footer() {
   return (
     <footer className="footer">
-      <div className="col-wide footer-row">
-        <div style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
+      <div className="container footer-row">
+        <div className="footer-brand">
           <FlickiLogoMark size={18} />
           <span>
             <strong style={{ color: "var(--ink)", fontWeight: 500 }}>Flicki by Miguel Cayetano</strong> · MIT License
           </span>
         </div>
-        <div style={{ display: "flex", gap: 18 }}>
-          <a href="https://github.com/MigzAndroidz/flicki" target="_blank" rel="noreferrer">
+        <div className="footer-links">
+          <a href="https://github.com/MigzAndroidz/flicki" target="_blank" rel="noreferrer" className="footer-link">
             GitHub
           </a>
-          <a href="https://www.figma.com/design/FlvkfB1lMyHPak7ZAfM2q0" target="_blank" rel="noreferrer">
+          <a href="https://www.figma.com/design/FlvkfB1lMyHPak7ZAfM2q0" target="_blank" rel="noreferrer" className="footer-link">
             Figma
           </a>
         </div>

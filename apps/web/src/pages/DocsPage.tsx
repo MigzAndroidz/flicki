@@ -13,7 +13,7 @@ const PROPS = [
 
 export function DocsPage() {
   return (
-    <main className="col-narrow" style={{ paddingBottom: 72 }}>
+    <main className="container container-prose page-main">
       <div className="lib-header">
         <h1>Documentation</h1>
         <p>
