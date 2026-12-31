@@ -1,9 +1,14 @@
+import { FlickiLogoMark } from "./Navbar";
+
 export function Footer() {
   return (
     <footer className="footer">
-      <div className="container footer-inner">
-        <div>
-          <strong>Flicki by Miguel Cayetano</strong> · MIT License · Copyright (c) 2027
+      <div className="wrap footer-inner">
+        <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+          <FlickiLogoMark size={24} />
+          <span>
+            <strong style={{ color: "var(--ink)" }}>Flicki by Miguel Cayetano</strong> · MIT License
+          </span>
         </div>
         <div className="footer-links">
           <a href="https://github.com/MigzAndroidz/flicki" target="_blank" rel="noreferrer">

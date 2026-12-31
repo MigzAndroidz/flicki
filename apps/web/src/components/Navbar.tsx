@@ -8,10 +8,10 @@ interface NavbarProps {
   onToggleSound: () => void;
 }
 
-export function FlickiLogoMark({ size = 28 }: { size?: number }) {
+export function FlickiLogoMark({ size = 30 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 64 64" fill="none" aria-hidden="true">
-      <rect width="64" height="64" rx="16" fill="#0B0D12" />
+      <rect width="64" height="64" rx="18" fill="#171412" />
       <circle cx="32" cy="32" r="10.5" fill="#F5B700" />
       <g stroke="#F5B700" strokeWidth="3.8" strokeLinecap="round">
         <line x1="32" y1="8" x2="32" y2="15" />
@@ -33,17 +33,14 @@ export function Navbar({ theme, onToggleTheme, soundEnabled, onToggleSound }: Na
   const { pathname } = useLocation();
 
   return (
-    <header className="navbar">
-      <div className="container navbar-inner">
+    <header className="nav">
+      <div className="wrap nav-inner">
         <Link to="/" className="brand" aria-label="Flicki home">
-          <FlickiLogoMark size={28} />
+          <FlickiLogoMark size={30} />
           <span>Flicki</span>
         </Link>
 
-        <nav className="nav-links" aria-label="Primary navigation">
-          <Link to="/" className={`nav-link ${pathname === "/" ? "active" : ""}`}>
-            Home
-          </Link>
+        <nav className="nav-center" aria-label="Primary navigation">
           <Link to="/icons" className={`nav-link ${pathname === "/icons" ? "active" : ""}`}>
             Icons
           </Link>
@@ -52,40 +49,30 @@ export function Navbar({ theme, onToggleTheme, soundEnabled, onToggleSound }: Na
           </Link>
         </nav>
 
-        <div className="nav-actions">
+        <div className="nav-right">
           <button
             type="button"
-            className={`icon-btn ${soundEnabled ? "active-sun" : ""}`}
+            className={`pill-icon-btn ${soundEnabled ? "sun-active" : ""}`}
             onClick={() => {
               if (!soundEnabled) unlockAudio();
               onToggleSound();
             }}
-            aria-label={soundEnabled ? "Turn icon sound off" : "Turn icon sound on"}
+            aria-label={soundEnabled ? "Turn sound off" : "Turn sound on"}
             title={soundEnabled ? "Sound on" : "Sound off"}
           >
             <span>{soundEnabled ? "🔊" : "🔇"}</span>
-            <span className="hide-mobile">{soundEnabled ? "Sound on" : "Sound off"}</span>
+            <span className="desk-only">{soundEnabled ? "Sound on" : "Sound off"}</span>
           </button>
 
           <button
             type="button"
-            className="icon-btn"
+            className="pill-icon-btn"
             onClick={onToggleTheme}
             aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
             title={theme === "dark" ? "Light mode" : "Dark mode"}
           >
             <span>{theme === "dark" ? "☀️" : "🌙"}</span>
           </button>
-
-          <a
-            href="https://github.com/MigzAndroidz/flicki"
-            target="_blank"
-            rel="noreferrer"
-            className="icon-btn hide-mobile"
-            aria-label="Flicki on GitHub"
-          >
-            GitHub
-          </a>
         </div>
       </div>
     </header>

@@ -9,6 +9,9 @@ import { DocsPage } from "./pages/DocsPage";
 export function App() {
   const [theme, setTheme] = useState<"light" | "dark">(() => {
     if (typeof window === "undefined") return "light";
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get("theme");
+    if (q === "dark" || q === "light") return q;
     const saved = window.localStorage.getItem("flicki-theme");
     return saved === "dark" ? "dark" : "light";
   });
