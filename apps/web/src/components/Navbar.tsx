@@ -2,79 +2,68 @@ import { Link, useLocation } from "react-router-dom";
 import { unlockAudio } from "flicki-react";
 
 interface NavbarProps {
-  theme: "light" | "dark";
-  onToggleTheme: () => void;
   soundEnabled: boolean;
   onToggleSound: () => void;
 }
 
-export function FlickiLogoMark({ size = 30 }: { size?: number }) {
+export function FlickiMonoMark({ size = 24 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 64 64" fill="none" aria-hidden="true">
-      <rect width="64" height="64" rx="18" fill="#171412" />
-      <circle cx="32" cy="32" r="10.5" fill="#F5B700" />
-      <g stroke="#F5B700" strokeWidth="3.8" strokeLinecap="round">
-        <line x1="32" y1="8" x2="32" y2="15" />
-        <line x1="32" y1="49" x2="32" y2="56" />
-        <line x1="8" y1="32" x2="15" y2="32" />
-        <line x1="49" y1="32" x2="56" y2="32" />
-        <line x1="15.03" y1="15.03" x2="20" y2="20" />
-        <line x1="44" y1="44" x2="48.97" y2="48.97" />
-        <line x1="48.97" y1="15.03" x2="44" y2="20" />
-        <line x1="20" y1="44" x2="15.03" y2="48.97" />
+      <rect width="64" height="64" rx="16" fill="#EDEDED" />
+      <circle cx="32" cy="32" r="9.5" fill="#0E0E0F" />
+      <g stroke="#0E0E0F" strokeWidth="4.2" strokeLinecap="round">
+        <line x1="32" y1="9" x2="32" y2="15.5" />
+        <line x1="32" y1="48.5" x2="32" y2="55" />
+        <line x1="9" y1="32" x2="15.5" y2="32" />
+        <line x1="48.5" y1="32" x2="55" y2="32" />
+        <line x1="15.7" y1="15.7" x2="20.4" y2="20.4" />
+        <line x1="43.6" y1="43.6" x2="48.3" y2="48.3" />
+        <line x1="48.3" y1="15.7" x2="43.6" y2="20.4" />
+        <line x1="20.4" y1="43.6" x2="15.7" y2="48.3" />
       </g>
-      <circle cx="48" cy="16" r="3.5" fill="#1D4ED8" />
-      <circle cx="16" cy="48" r="3" fill="#DC2626" />
     </svg>
   );
 }
 
-export function Navbar({ theme, onToggleTheme, soundEnabled, onToggleSound }: NavbarProps) {
+export function Navbar({ soundEnabled, onToggleSound }: NavbarProps) {
   const { pathname } = useLocation();
+  const containerClass = pathname === "/icons" ? "col-wide" : "col-narrow";
 
   return (
-    <header className="nav">
-      <div className="wrap nav-inner">
-        <Link to="/" className="brand" aria-label="Flicki home">
-          <FlickiLogoMark size={30} />
+    <div className={containerClass}>
+      <header className="j-nav">
+        <Link to="/" className="j-brand" aria-label="Flicki home">
+          <FlickiMonoMark size={24} />
           <span>Flicki</span>
         </Link>
 
-        <nav className="nav-center" aria-label="Primary navigation">
-          <Link to="/icons" className={`nav-link ${pathname === "/icons" ? "active" : ""}`}>
+        <nav className="j-nav-links" aria-label="Primary navigation">
+          <Link to="/icons" className={pathname === "/icons" ? "active" : ""}>
             Icons
           </Link>
-          <Link to="/docs" className={`nav-link ${pathname === "/docs" ? "active" : ""}`}>
+          <Link to="/docs" className={pathname === "/docs" ? "active" : ""}>
             Docs
           </Link>
-        </nav>
-
-        <div className="nav-right">
           <button
             type="button"
-            className={`pill-icon-btn ${soundEnabled ? "sun-active" : ""}`}
+            className={`j-sound-btn ${soundEnabled ? "on" : ""}`}
             onClick={() => {
               if (!soundEnabled) unlockAudio();
               onToggleSound();
             }}
-            aria-label={soundEnabled ? "Turn sound off" : "Turn sound on"}
-            title={soundEnabled ? "Sound on" : "Sound off"}
           >
-            <span>{soundEnabled ? "🔊" : "🔇"}</span>
-            <span className="desk-only">{soundEnabled ? "Sound on" : "Sound off"}</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              {soundEnabled ? (
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+              ) : (
+                <line x1="22" y1="9" x2="16" y2="15" />
+              )}
+            </svg>
+            <span>{soundEnabled ? "Sound on" : "Sound off"}</span>
           </button>
-
-          <button
-            type="button"
-            className="pill-icon-btn"
-            onClick={onToggleTheme}
-            aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-            title={theme === "dark" ? "Light mode" : "Dark mode"}
-          >
-            <span>{theme === "dark" ? "☀️" : "🌙"}</span>
-          </button>
-        </div>
-      </div>
-    </header>
+        </nav>
+      </header>
+    </div>
   );
 }
