@@ -1,13 +1,6 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import {
-  STYLES,
-  WEIGHTS,
-  unlockAudio,
-  PhSun,
-  type StyleName,
-  type WeightValue,
-} from "flicki-react";
+import { STYLES, WEIGHTS, type StyleName, type WeightValue } from "flicki-react";
 import {
   ICON_COMPONENTS,
   MANIFEST,
@@ -18,10 +11,7 @@ import {
 } from "../iconRegistry";
 
 interface IconsPageProps {
-  theme: "light" | "dark";
-  onToggleTheme: () => void;
   soundEnabled: boolean;
-  onToggleSound: () => void;
 }
 
 const CATEGORIES = [
@@ -31,21 +21,16 @@ const CATEGORIES = [
   { id: "ui", label: "General UI" },
 ] as const;
 
-export function IconsPage({
-  theme,
-  onToggleTheme,
-  soundEnabled,
-  onToggleSound,
-}: IconsPageProps) {
+export function IconsPage({ soundEnabled }: IconsPageProps) {
   const [searchParams] = useSearchParams();
   const initialIcon = searchParams.get("icon");
+  const searchRef = useRef<HTMLInputElement | null>(null);
 
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<string>("all");
-  const [style, setStyle] = useState<StyleName>("kulay");
-  const [styleMenuOpen, setStyleMenuOpen] = useState(false);
+  const [style, setStyle] = useState<StyleName>("outline");
   const [weightIdx, setWeightIdx] = useState<number>(4); // 1.75
-  const [size, setSize] = useState<number>(34);
+  const [size, setSize] = useState<number>(26);
   const [selected, setSelected] = useState<ManifestIconEntry | null>(() =>
     initialIcon ? MANIFEST.icons.find((i) => i.name === initialIcon) ?? null : null
   );
@@ -53,6 +38,17 @@ export function IconsPage({
   const [replayKey, setReplayKey] = useState<number>(0);
 
   const weight: WeightValue = WEIGHTS[weightIdx] ?? 1.75;
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        searchRef.current?.focus();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -70,7 +66,7 @@ export function IconsPage({
     try {
       await navigator.clipboard.writeText(value);
       setCopiedState(label);
-      window.setTimeout(() => setCopiedState(""), 1600);
+      window.setTimeout(() => setCopiedState(""), 1500);
     } catch {
       setCopiedState("");
     }
@@ -95,233 +91,155 @@ export function IconsPage({
     : "";
 
   return (
-    <main style={{ paddingBottom: 80 }}>
-      <div className="wrap" style={{ paddingTop: 32, paddingBottom: 12 }}>
-        <span className="kicker">Icon Library</span>
-        <h1 className="h2" style={{ marginBottom: 6 }}>
-          {MANIFEST.totalIcons.toLocaleString()} animated icons
-        </h1>
-        <p className="lead">
-          Search by name or tag, preview all 10 styles live, and grab clean SVG or React JSX.
+    <main className="col-wide">
+      <div className="lib-header">
+        <h1>All {MANIFEST.totalIcons.toLocaleString()} icons</h1>
+        <p>
+          Animated with spring physics across ten visual styles and ten stroke weights. Select any icon to copy SVG or React JSX.
         </p>
       </div>
 
-      {/* Sticky Premium Toolbar */}
-      <div className="library-toolbar">
-        <div className="wrap">
-          <div className="toolbar-row">
-            <input
-              type="search"
-              className="search-box"
-              placeholder="Search jeepney, deploy, sun, bell..."
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              aria-label="Search icons"
-            />
+      <div className="cmd-search-wrap">
+        <input
+          ref={searchRef}
+          type="search"
+          className="cmd-search"
+          placeholder="Search icons by name or tag..."
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          aria-label="Search icons"
+        />
+        <span className="cmd-kbd mono">⌘K</span>
+      </div>
 
-            <div className="style-dropdown-wrap">
-              <button
-                type="button"
-                className="style-dropdown-trigger"
-                onClick={() => setStyleMenuOpen((o) => !o)}
-                aria-expanded={styleMenuOpen}
-                aria-haspopup="listbox"
-              >
-                <PhSun style={style} weight={1.75} size={20} trigger="none" />
-                <span>{style}</span>
-                <span style={{ opacity: 0.6 }}>▾</span>
-              </button>
+      <div className="seg-row" role="tablist" aria-label="Categories">
+        {CATEGORIES.map((c) => (
+          <button
+            key={c.id}
+            type="button"
+            className={`seg-btn ${category === c.id ? "active" : ""}`}
+            onClick={() => setCategory(c.id)}
+          >
+            {c.label}
+          </button>
+        ))}
+      </div>
 
-              {styleMenuOpen && (
-                <div className="style-dropdown-menu" role="listbox" aria-label="Choose style">
-                  {STYLES.map((st) => (
-                    <button
-                      key={st}
-                      type="button"
-                      role="option"
-                      aria-selected={st === style}
-                      className={`style-option ${st === style ? "active" : ""}`}
-                      onClick={() => {
-                        setStyle(st);
-                        setStyleMenuOpen(false);
-                      }}
-                    >
-                      <PhSun style={st} weight={1.75} size={18} trigger="none" />
-                      <span>{st}</span>
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
+      <div className="seg-row" role="tablist" aria-label="Styles">
+        {STYLES.map((st) => (
+          <button
+            key={st}
+            type="button"
+            className={`seg-btn ${style === st ? "active" : ""}`}
+            onClick={() => setStyle(st)}
+          >
+            {st}
+          </button>
+        ))}
+      </div>
 
+      <div className="sliders-inline">
+        <label className="slider-chip">
+          <span>Weight</span>
+          <input
+            type="range"
+            min={0}
+            max={WEIGHTS.length - 1}
+            step={1}
+            value={weightIdx}
+            onChange={(e) => setWeightIdx(Number(e.target.value))}
+          />
+          <span className="mono">{weight}</span>
+        </label>
+
+        <label className="slider-chip">
+          <span>Size</span>
+          <input
+            type="range"
+            min={18}
+            max={44}
+            step={2}
+            value={size}
+            onChange={(e) => setSize(Number(e.target.value))}
+          />
+          <span className="mono">{size}px</span>
+        </label>
+      </div>
+
+      <div className="dense-grid">
+        {filtered.map((ic) => {
+          const Icon = ICON_COMPONENTS[ic.name];
+          if (!Icon) return null;
+          return (
             <button
+              key={ic.name}
               type="button"
-              className={`pill-icon-btn ${soundEnabled ? "sun-active" : ""}`}
-              style={{ height: 46, padding: "0 14px" }}
+              className="dense-tile"
               onClick={() => {
-                if (!soundEnabled) unlockAudio();
-                onToggleSound();
+                setSelected(ic);
+                setReplayKey((k) => k + 1);
               }}
             >
-              <span>{soundEnabled ? "🔊" : "🔇"}</span>
-              <span className="desk-only">{soundEnabled ? "Sound on" : "Sound off"}</span>
+              <Icon
+                style={style}
+                weight={weight}
+                size={size}
+                trigger="hover"
+                sound={soundEnabled}
+              />
+              <span>{ic.name.replace(/-/g, " ")}</span>
             </button>
-
-            <button
-              type="button"
-              className="pill-icon-btn"
-              style={{ height: 46, padding: "0 14px" }}
-              onClick={onToggleTheme}
-              aria-label="Toggle theme"
-            >
-              <span>{theme === "dark" ? "☀️" : "🌙"}</span>
-            </button>
-          </div>
-
-          <div className="toolbar-sub">
-            <div className="chip-scroll">
-              {CATEGORIES.map((c) => (
-                <button
-                  key={c.id}
-                  type="button"
-                  className={`chip ${category === c.id ? "active" : ""}`}
-                  onClick={() => setCategory(c.id)}
-                >
-                  {c.label}
-                </button>
-              ))}
-            </div>
-
-            <div className="compact-sliders">
-              <label className="mini-slider">
-                <span>Weight</span>
-                <input
-                  type="range"
-                  min={0}
-                  max={WEIGHTS.length - 1}
-                  step={1}
-                  value={weightIdx}
-                  onChange={(e) => setWeightIdx(Number(e.target.value))}
-                  aria-label="Stroke weight"
-                />
-                <span className="mono">{weight}</span>
-              </label>
-
-              <label className="mini-slider">
-                <span>Size</span>
-                <input
-                  type="range"
-                  min={20}
-                  max={48}
-                  step={2}
-                  value={size}
-                  onChange={(e) => setSize(Number(e.target.value))}
-                  aria-label="Icon size"
-                />
-                <span className="mono">{size}px</span>
-              </label>
-            </div>
-          </div>
-        </div>
+          );
+        })}
       </div>
 
-      {/* Airy Icon Grid */}
-      <div className="wrap">
-        <div style={{ fontSize: 13, color: "var(--ink-muted)", marginBottom: 16 }}>
-          {filtered.length} icons · <strong style={{ color: "var(--ink)", textTransform: "capitalize" }}>{style}</strong> · weight <span className="mono">{weight}</span>
-        </div>
-
-        <div className="library-grid">
-          {filtered.map((ic) => {
-            const Icon = ICON_COMPONENTS[ic.name];
-            if (!Icon) return null;
-            return (
-              <button
-                key={ic.name}
-                type="button"
-                className={`lib-tile ${selected?.name === ic.name ? "selected" : ""} ${style === "sticker" ? "sticker-surface" : ""}`}
-                onClick={() => {
-                  setSelected(ic);
-                  setReplayKey((k) => k + 1);
-                }}
-              >
-                <Icon
-                  style={style}
-                  weight={weight}
-                  size={size}
-                  trigger="hover"
-                  sound={soundEnabled}
-                />
-                <span className="lib-tile-name">{ic.name.replace(/-/g, " ")}</span>
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* Polished Detail Drawer / Bottom Sheet */}
       {selected && SelectedIcon && (
         <div
           className="sheet-backdrop"
           role="dialog"
           aria-modal="true"
-          aria-label={`${selected.name} details`}
           onClick={() => setSelected(null)}
         >
           <div className="sheet" onClick={(e) => e.stopPropagation()}>
             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
               <div>
-                <h2 className="display" style={{ fontSize: 26, fontWeight: 800 }}>
-                  {toPascalCase(selected.name)}
-                </h2>
-                <div style={{ fontSize: 13, color: "var(--ink-muted)", marginTop: 2 }}>
+                <div style={{ fontSize: 18, fontWeight: 600 }}>{toPascalCase(selected.name)}</div>
+                <div style={{ fontSize: 12, color: "var(--ink-secondary)", marginTop: 2 }}>
                   {getCategoryLabel(selected.category)} · {selected.motion}
                 </div>
               </div>
-              <button
-                type="button"
-                className="pill-icon-btn"
-                onClick={() => setSelected(null)}
-                aria-label="Close detail sheet"
-              >
+              <button type="button" className="seg-btn" onClick={() => setSelected(null)}>
                 Close
               </button>
             </div>
 
-            <div
-              className={`sheet-preview ${style === "sticker" ? "sticker-surface" : ""}`}
-              onClick={() => setReplayKey((k) => k + 1)}
-            >
+            <div className="sheet-preview" onClick={() => setReplayKey((k) => k + 1)}>
               <SelectedIcon
                 key={replayKey}
                 style={style}
                 weight={weight}
-                size={84}
+                size={68}
                 trigger="mount"
                 sound={soundEnabled}
               />
               <button
                 type="button"
-                className="pill-icon-btn"
-                style={{ background: "var(--surface)", border: "1px solid var(--border-strong)" }}
+                className="seg-btn"
                 onClick={(e) => {
                   e.stopPropagation();
                   setReplayKey((k) => k + 1);
                 }}
               >
-                Replay flick
+                Replay
               </button>
             </div>
 
-            {/* 10 Style Strip inside drawer */}
-            <div className="style-strip" role="tablist" aria-label="Preview style">
+            <div className="seg-row">
               {STYLES.map((st) => (
                 <button
                   key={st}
                   type="button"
-                  role="tab"
-                  aria-selected={st === style}
-                  className={`chip sun-chip ${st === style ? "active" : ""}`}
+                  className={`seg-btn ${style === st ? "active" : ""}`}
                   onClick={() => {
                     setStyle(st);
                     setReplayKey((k) => k + 1);
@@ -335,52 +253,44 @@ export function IconsPage({
             <div className="sheet-actions">
               <button
                 type="button"
-                className="cta cta-primary"
-                style={{ height: 46, padding: "0 16px" }}
+                className="pill-primary"
+                style={{ justifyContent: "center", padding: "0 14px", height: 40 }}
                 onClick={() => copyText("svg", getCompiledSvg(selected.name, style, weight))}
               >
-                {copiedState === "svg" ? "Copied SVG" : "Copy SVG"}
+                {copiedState === "svg" ? "Copied" : "Copy SVG"}
               </button>
               <button
                 type="button"
-                className="cta cta-ghost"
-                style={{ height: 46, padding: "0 16px" }}
+                className="pill-secondary"
+                style={{ justifyContent: "center", padding: "0 14px", height: 40 }}
                 onClick={() => copyText("jsx", jsxSnippet)}
               >
-                {copiedState === "jsx" ? "Copied JSX" : "Copy JSX"}
+                {copiedState === "jsx" ? "Copied" : "Copy JSX"}
               </button>
               <button
                 type="button"
-                className="cta cta-ghost"
-                style={{ height: 46, padding: "0 16px" }}
+                className="pill-secondary"
+                style={{ justifyContent: "center", padding: "0 14px", height: 40 }}
                 onClick={() => downloadSvg(selected)}
               >
                 Download
               </button>
             </div>
 
-            <div className="code-window" style={{ borderRadius: 16, marginBottom: 16 }}>
-              <pre className="code-pre" style={{ padding: "14px 16px", fontSize: 12 }}>
-                <code className="mono">{jsxSnippet}</code>
-              </pre>
-            </div>
-
-            <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
-              {selected.tags.map((tag) => (
-                <button
-                  key={tag}
-                  type="button"
-                  className="chip"
-                  style={{ padding: "6px 12px", fontSize: 12 }}
-                  onClick={() => {
-                    setQuery(tag);
-                    setSelected(null);
-                  }}
-                >
-                  #{tag}
-                </button>
-              ))}
-            </div>
+            <pre
+              className="mono"
+              style={{
+                margin: 0,
+                padding: 12,
+                borderRadius: 12,
+                background: "var(--bg)",
+                border: "1px solid var(--border)",
+                fontSize: 12,
+                overflowX: "auto",
+              }}
+            >
+              <code>{jsxSnippet}</code>
+            </pre>
           </div>
         </div>
       )}

@@ -1,198 +1,144 @@
-import { useState } from "react";
-import {
-  STYLES,
-  STYLE_DESCRIPTIONS,
-  PhSun,
-  Jeepney,
-  Deploy,
-  Bell,
-  Heart,
-  Agent,
-} from "flicki-react";
-
-const NAV_ITEMS = [
-  { id: "getting-started", label: "Getting started" },
-  { id: "props", label: "Props reference" },
-  { id: "styles", label: "The 10 styles" },
-  { id: "cli", label: "Style Engine CLI" },
-  { id: "contributing", label: "Contributing" },
-  { id: "license", label: "License" },
-];
+import { STYLES, STYLE_DESCRIPTIONS, PhSun, Jeepney, Deploy, Bell, Heart, Agent } from "flicki-react";
 
 const PROPS = [
   { name: "style", type: "StyleName", def: '"outline"', desc: "Visual finish: outline, solid, duotone, kulay, glass, clay, pixel, sticker, sketch, or neon." },
-  { name: "weight", type: "number", def: "1.75", desc: "Stroke weight from 1.0 to 3.0 across 10 calibrated steps." },
+  { name: "weight", type: "number", def: "1.75", desc: "Stroke weight from 1.0 to 3.0 across ten calibrated steps." },
   { name: "variant", type: '"stroke" | "fill"', def: "undefined", desc: "Legacy shorthand mapped to outline or duotone when style is omitted." },
   { name: "size", type: "number", def: "24", desc: "Rendered width and height in pixels." },
-  { name: "color", type: "string", def: '"currentColor"', desc: "Primary stroke or fill ink color." },
-  { name: "trigger", type: '"hover" | "click" | "loop" | "mount" | "none"', def: '"hover"', desc: "Interaction that triggers spring physics and the sun flick burst." },
+  { name: "color", type: "string", def: '"currentColor"', desc: "Primary stroke or fill color." },
+  { name: "trigger", type: '"hover" | "click" | "loop" | "mount" | "none"', def: '"hover"', desc: "Interaction that starts spring motion." },
   { name: "sound", type: "boolean", def: "false", desc: "Plays subtle synthesized Web Audio feedback. Always off by default." },
   { name: "volume", type: "number", def: "0.35", desc: "Gain level between 0 and 1." },
 ];
 
 export function DocsPage() {
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [activeId, setActiveId] = useState("getting-started");
-
-  const jumpTo = (id: string) => {
-    setActiveId(id);
-    setMenuOpen(false);
-    const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-  };
-
   return (
-    <main className="wrap">
-      <div className="docs-shell">
-        <aside>
-          <button
-            type="button"
-            className="docs-mobile-toggle"
-            onClick={() => setMenuOpen((o) => !o)}
-            aria-expanded={menuOpen}
-          >
-            <span>On this page</span>
-            <span>{menuOpen ? "▴" : "▾"}</span>
-          </button>
+    <main className="col-narrow" style={{ paddingBottom: 72 }}>
+      <div className="lib-header">
+        <h1>Documentation</h1>
+        <p>
+          Tree shakeable React components and a deterministic SVG Style Engine built for modern interfaces.
+        </p>
+      </div>
 
-          <nav className={`docs-sidebar ${menuOpen ? "open" : ""}`} aria-label="Documentation sections">
-            {NAV_ITEMS.map((item) => (
-              <button
-                key={item.id}
-                type="button"
-                className={`docs-nav-item ${activeId === item.id ? "active" : ""}`}
-                onClick={() => jumpTo(item.id)}
-              >
-                {item.label}
-              </button>
-            ))}
-          </nav>
-        </aside>
+      <section style={{ marginTop: 20 }}>
+        <h2 style={{ fontSize: 16, fontWeight: 600, margin: "0 0 10px" }}>Getting started</h2>
+        <div
+          style={{
+            display: "flex",
+            gap: 14,
+            padding: 16,
+            borderRadius: 12,
+            background: "var(--surface-1)",
+            border: "1px solid var(--border)",
+            marginBottom: 14,
+          }}
+        >
+          <Jeepney style="outline" size={24} trigger="hover" />
+          <PhSun style="outline" size={24} trigger="hover" />
+          <Deploy style="outline" size={24} trigger="hover" />
+          <Bell style="outline" size={24} trigger="hover" />
+          <Heart style="outline" size={24} trigger="hover" />
+          <Agent style="outline" size={24} trigger="hover" />
+        </div>
 
-        <div className="docs-content">
-          <div>
-            <span className="kicker">Documentation</span>
-            <h1 className="h2">Build with Flicki</h1>
-            <p className="lead">
-              Everything you need to use animated Flicki icons in React or compile custom SVG builds with the Style Engine CLI.
-            </p>
+        <div className="install-input-bar" style={{ marginBottom: 14 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+            <code className="mono">npm i flicki-react</code>
+            <span className="soon-pill">coming soon to npm</span>
           </div>
+        </div>
 
-          <section id="getting-started" className="docs-section">
-            <h2>Getting started</h2>
-            <p>
-              Import any icon as a tree shakeable named component. Every icon runs with zero runtime dependencies and respects reduced motion preferences automatically.
-            </p>
+        <pre
+          className="mono"
+          style={{
+            margin: 0,
+            padding: 16,
+            borderRadius: 12,
+            background: "var(--surface-1)",
+            border: "1px solid var(--border)",
+            fontSize: 12,
+            lineHeight: 1.65,
+            overflowX: "auto",
+          }}
+        >
+          <code>{`import { Jeepney, PhSun, Deploy } from "flicki-react";
 
-            <div className="docs-live-strip" aria-label="Interactive preview strip">
-              <Jeepney style="kulay" size={30} trigger="hover" />
-              <PhSun style="clay" size={30} trigger="hover" />
-              <Deploy style="neon" size={30} trigger="hover" />
-              <Bell style="glass" size={30} trigger="hover" />
-              <Heart style="sticker" size={30} trigger="hover" />
-              <Agent style="duotone" size={30} trigger="hover" />
-            </div>
-
-            <div className="install-chip" style={{ marginBottom: 16 }}>
-              <code className="mono">npm i flicki-react</code>
-              <span className="soon-tag">coming soon to npm</span>
-            </div>
-
-            <div className="code-window" style={{ borderRadius: 20 }}>
-              <pre className="code-pre">
-                <code className="mono">{`import { Jeepney, PhSun, Deploy } from "flicki-react";
-
-export function NavIcons() {
+export function Actions() {
   return (
     <div style={{ display: "flex", gap: 16 }}>
-      <Jeepney style="kulay" weight={1.75} size={28} trigger="hover" />
-      <Deploy style="neon" weight={2.0} size={28} trigger="click" />
-      <PhSun style="clay" weight={1.75} size={28} trigger="loop" />
+      <Jeepney style="outline" weight={1.75} size={24} trigger="hover" />
+      <Deploy style="solid" weight={2.0} size={24} trigger="click" />
+      <PhSun style="kulay" weight={1.75} size={24} trigger="loop" />
     </div>
   );
 }`}</code>
-              </pre>
-            </div>
-          </section>
+        </pre>
+      </section>
 
-          <section id="props" className="docs-section">
-            <h2>Props reference</h2>
-            <p>Every Flicki React icon accepts these props in addition to standard SVG attributes.</p>
-            <div className="table-scroll">
-              <table className="clean-table">
-                <thead>
-                  <tr>
-                    <th>Prop</th>
-                    <th>Type</th>
-                    <th>Default</th>
-                    <th>Description</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {PROPS.map((p) => (
-                    <tr key={p.name}>
-                      <td className="mono"><strong>{p.name}</strong></td>
-                      <td className="mono">{p.type}</td>
-                      <td className="mono">{p.def}</td>
-                      <td>{p.desc}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
-
-          <section id="styles" className="docs-section">
-            <h2>The 10 styles</h2>
-            <p>Switch visual styles with a single prop. Every finish preserves named motion groups.</p>
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(auto-fill, minmax(118px, 1fr))",
-                gap: 12,
-              }}
-            >
-              {STYLES.map((st) => (
-                <div
-                  key={st}
-                  className={`lib-tile ${st === "sticker" ? "sticker-surface" : ""}`}
-                  style={{ minHeight: 112, padding: 16 }}
-                  title={STYLE_DESCRIPTIONS[st]}
-                >
-                  <PhSun style={st} weight={1.75} size={34} trigger="hover" />
-                  <span className="lib-tile-name" style={{ textTransform: "capitalize" }}>{st}</span>
-                </div>
+      <section style={{ marginTop: 36 }}>
+        <h2 style={{ fontSize: 16, fontWeight: 600, margin: "0 0 10px" }}>Props reference</h2>
+        <div style={{ overflowX: "auto" }}>
+          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13 }}>
+            <thead>
+              <tr style={{ borderBottom: "1px solid var(--border)", color: "var(--ink-secondary)", textAlign: "left" }}>
+                <th style={{ padding: "8px 8px 8px 0" }}>Prop</th>
+                <th style={{ padding: 8 }}>Default</th>
+                <th style={{ padding: "8px 0 8px 8px" }}>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              {PROPS.map((p) => (
+                <tr key={p.name} style={{ borderBottom: "1px solid var(--border)" }}>
+                  <td className="mono" style={{ padding: "10px 8px 10px 0", color: "var(--ink)" }}>{p.name}</td>
+                  <td className="mono" style={{ padding: 10, color: "var(--ink-secondary)" }}>{p.def}</td>
+                  <td style={{ padding: "10px 0 10px 8px", color: "var(--ink-secondary)" }}>{p.desc}</td>
+                </tr>
               ))}
-            </div>
-          </section>
-
-          <section id="cli" className="docs-section">
-            <h2>Style Engine CLI</h2>
-            <p>Run the validator, SVG builder, and React code generator directly from the monorepo.</p>
-            <div className="code-window" style={{ borderRadius: 20 }}>
-              <pre className="code-pre">
-                <code className="mono">{`flicki validate   # Enforce 24x24 grid, 2px safe padding, and data-part groups
-flicki build      # Compile 40 base icons x 10 styles x 10 weights into dist-icons/
-flicki codegen    # Sync deterministic style renderers into packages/react`}</code>
-              </pre>
-            </div>
-          </section>
-
-          <section id="contributing" className="docs-section">
-            <h2>Contributing new base icons</h2>
-            <p>
-              Add a canonical 24×24 SVG in <code className="mono">engine/base/&lt;category&gt;/&lt;name&gt;.svg</code> alongside a matching <code className="mono">&lt;name&gt;.json</code> metadata file. Keep strokes inside the 20×20 safe area with 2px padding, use <code className="mono">currentColor</code> with round caps and joins, wrap animated parts in <code className="mono">&lt;g data-part="..."&gt;</code>, and confirm <code className="mono">npm run validate</code> passes with 0 errors and 0 warnings.
-            </p>
-          </section>
-
-          <section id="license" className="docs-section">
-            <h2>License</h2>
-            <p>
-              Flicki is free and open source under the <strong>MIT License</strong>. Copyright (c) 2027 Miguel Cayetano.
-            </p>
-          </section>
+            </tbody>
+          </table>
         </div>
-      </div>
+      </section>
+
+      <section style={{ marginTop: 36 }}>
+        <h2 style={{ fontSize: 16, fontWeight: 600, margin: "0 0 12px" }}>Ten styles</h2>
+        <div className="dense-grid" style={{ paddingBottom: 0 }}>
+          {STYLES.map((st) => (
+            <div key={st} className="dense-tile" style={{ minHeight: 84 }} title={STYLE_DESCRIPTIONS[st]}>
+              <PhSun style={st} weight={1.75} size={24} trigger="hover" />
+              <span style={{ textTransform: "capitalize" }}>{st}</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section style={{ marginTop: 36 }}>
+        <h2 style={{ fontSize: 16, fontWeight: 600, margin: "0 0 10px" }}>Style Engine CLI</h2>
+        <pre
+          className="mono"
+          style={{
+            margin: 0,
+            padding: 16,
+            borderRadius: 12,
+            background: "var(--surface-1)",
+            border: "1px solid var(--border)",
+            fontSize: 12,
+            lineHeight: 1.65,
+            overflowX: "auto",
+          }}
+        >
+          <code>{`flicki validate   # Check 24x24 grid, 2px padding, and data-part groups
+flicki build      # Compile 40 base icons x 10 styles x 10 weights
+flicki codegen    # Sync style renderers into packages/react`}</code>
+        </pre>
+      </section>
+
+      <section style={{ marginTop: 36 }}>
+        <h2 style={{ fontSize: 16, fontWeight: 600, margin: "0 0 8px" }}>License</h2>
+        <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: "var(--ink-secondary)" }}>
+          Free and open source under the MIT License. Copyright (c) 2027 Miguel Cayetano.
+        </p>
+      </section>
     </main>
   );
 }
