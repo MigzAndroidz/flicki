@@ -1,0 +1,25 @@
+{
+  "name": "percent",
+  "pascal": "Percent",
+  "category": "commerce-finance",
+  "label": "Percent",
+  "tags": [
+    "percent",
+    "discount",
+    "promo",
+    "rate",
+    "tax"
+  ],
+  "primaryParts": [
+    "slash"
+  ],
+  "accentParts": [
+    "dots"
+  ],
+  "fillableParts": [
+    "dots"
+  ],
+  "motion": "Percentage circles pop around diagonal slash",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

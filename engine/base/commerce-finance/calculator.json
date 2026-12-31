@@ -1,0 +1,24 @@
+{
+  "name": "calculator",
+  "pascal": "Calculator",
+  "category": "commerce-finance",
+  "label": "Calculator",
+  "tags": [
+    "calculator",
+    "math",
+    "budget",
+    "accounting"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "keys"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Keypad clicks beneath crisp numeric display",
+  "sound": "keyclick",
+  "soundFamily": "commerce-finance"
+}

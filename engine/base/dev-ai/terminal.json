@@ -21,5 +21,6 @@
     "frame"
   ],
   "motion": "Prompt chevron nudges right as the underscore cursor blinks twice",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "keyclick"
 }

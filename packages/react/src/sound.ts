@@ -1,176 +1,240 @@
-export type SoundFamily = "filipino" | "dev-ai" | "ui" | "3d";
+import type { CategoryName, SoundPreset } from "./generatedStyleEngine";
+
+export type SoundFamily = CategoryName | "filipino" | "dev-ai" | "ui" | "hero-3d";
 
 export interface SoundSpec {
+  preset?: SoundPreset;
   family: SoundFamily;
-  pitch?: number;      // base frequency in Hz
-  panStart?: number;   // -0.5 to +0.5
-  panEnd?: number;     // -0.5 to +0.5
-  duration?: number;   // seconds (0.08 to 0.30)
-  interval?: number;   // optional second note multiplier (e.g., 1.25)
+  pitch?: number;
+  panStart?: number;
+  panEnd?: number;
+  duration?: number;
+  interval?: number;
 }
 
-let sharedCtx: AudioContext | null = null;
+export const SOUND_DESCRIPTIONS: Record<SoundPreset, string> = {
+  bell: "Metallic harmonic ding",
+  honk: "Short warm jeepney two tone horn",
+  buzz: "Soft insect flutter buzz",
+  whoosh: "Airy launch whoosh sweep",
+  thump: "Gentle double heartbeat thump",
+  keyclick: "Crisp mechanical key click",
+  rain: "Soft filtered rain and wind hiss",
+  coin: "Bright metallic peso coin clink",
+  chime: "Two note ascending success chime",
+  crumple: "Short paper crumple noise burst",
+  shutter: "Dual click camera shutter",
+  lock: "Crisp metallic latch click",
+  swoosh: "Light mail and send swoosh",
+  pop: "Soft tactile bubble pop",
+  sparkle: "Shimmering high AI arpeggio",
+  water: "Gentle water droplet bloop",
+  wood: "Warm bamboo marimba knock",
+  zip: "Quick slider and toggle zip",
+  ping: "Clean network sonar ping",
+  tick: "Precise clock escapement tick",
+  snap: "Crisp bookmark and pin snap",
+  drum: "Soft fiesta percussive tap",
+  chirp: "Gentle bird and nature chirp",
+  flick: "Subtle spring flick tap",
+};
 
-function getAudioContext(): AudioContext | null {
+let audioCtx: AudioContext | null = null;
+let noiseBuffer: AudioBuffer | null = null;
+
+function getCtx(): AudioContext | null {
   if (typeof window === "undefined") return null;
-  const Ctor =
-    window.AudioContext ||
-    (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
-  if (!Ctor) return null;
-  if (!sharedCtx) {
-    sharedCtx = new Ctor();
+  const Ctx = window.AudioContext || (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+  if (!Ctx) return null;
+  if (!audioCtx) audioCtx = new Ctx();
+  if (audioCtx.state === "suspended") {
+    audioCtx.resume().catch(() => {});
   }
-  return sharedCtx;
+  return audioCtx;
 }
 
-/**
- * Call synchronously inside a user tap/click handler to unlock iOS/mobile Safari audio.
- */
-export function unlockAudio(): boolean {
-  const ctx = getAudioContext();
-  if (!ctx) return false;
-  if (ctx.state === "suspended") {
-    void ctx.resume();
+function getNoiseBuffer(ctx: AudioContext): AudioBuffer {
+  if (noiseBuffer && noiseBuffer.sampleRate === ctx.sampleRate) return noiseBuffer;
+  const len = Math.floor(ctx.sampleRate * 0.4);
+  const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+  const data = buf.getChannelData(0);
+  for (let i = 0; i < len; i++) {
+    data[i] = Math.random() * 2 - 1;
   }
-  try {
-    const buffer = ctx.createBuffer(1, 1, 22050);
-    const src = ctx.createBufferSource();
-    src.buffer = buffer;
-    src.connect(ctx.destination);
-    src.start(0);
-  } catch {
-    // ignore if already unlocked
-  }
-  return true;
+  noiseBuffer = buf;
+  return buf;
 }
 
-function createStereoDestination(
+export function unlockAudio(): void {
+  getCtx();
+}
+
+function fallbackPresetForFamily(family: SoundFamily): SoundPreset {
+  if (family === "filipino") return "wood";
+  if (family === "dev-ai") return "keyclick";
+  if (family === "weather-nature") return "water";
+  if (family === "commerce-finance") return "coin";
+  return "pop";
+}
+
+function tone(
   ctx: AudioContext,
-  panStart: number,
-  panEnd: number,
-  now: number,
-  dur: number
-): AudioNode {
-  if (typeof ctx.createStereoPanner === "function") {
-    const panner = ctx.createStereoPanner();
-    panner.pan.setValueAtTime(Math.max(-0.8, Math.min(0.8, panStart)), now);
-    if (panEnd !== panStart) {
-      panner.pan.linearRampToValueAtTime(Math.max(-0.8, Math.min(0.8, panEnd)), now + dur);
-    }
-    panner.connect(ctx.destination);
-    return panner;
+  dest: AudioNode,
+  type: OscillatorType,
+  f0: number,
+  f1: number,
+  t0: number,
+  dur: number,
+  peak: number
+) {
+  const osc = ctx.createOscillator();
+  const gain = ctx.createGain();
+  osc.type = type;
+  osc.frequency.setValueAtTime(Math.max(40, f0), t0);
+  if (f1 !== f0) {
+    osc.frequency.exponentialRampToValueAtTime(Math.max(40, f1), t0 + dur);
   }
-  return ctx.destination;
+  gain.gain.setValueAtTime(0.0001, t0);
+  gain.gain.exponentialRampToValueAtTime(Math.max(0.0002, peak), t0 + Math.min(0.012, dur * 0.2));
+  gain.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+  osc.connect(gain).connect(dest);
+  osc.start(t0);
+  osc.stop(t0 + dur + 0.02);
 }
 
-export function playIconSound(spec: SoundSpec, volume = 0.25): void {
-  const ctx = getAudioContext();
+function filteredNoise(
+  ctx: AudioContext,
+  dest: AudioNode,
+  filterType: BiquadFilterType,
+  freq0: number,
+  freq1: number,
+  q: number,
+  t0: number,
+  dur: number,
+  peak: number
+) {
+  const src = ctx.createBufferSource();
+  src.buffer = getNoiseBuffer(ctx);
+  const filter = ctx.createBiquadFilter();
+  filter.type = filterType;
+  filter.Q.setValueAtTime(q, t0);
+  filter.frequency.setValueAtTime(freq0, t0);
+  if (freq1 !== freq0) {
+    filter.frequency.exponentialRampToValueAtTime(freq1, t0 + dur);
+  }
+  const gain = ctx.createGain();
+  gain.gain.setValueAtTime(0.0001, t0);
+  gain.gain.exponentialRampToValueAtTime(Math.max(0.0002, peak), t0 + Math.min(0.018, dur * 0.25));
+  gain.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+  src.connect(filter).connect(gain).connect(dest);
+  src.start(t0);
+  src.stop(t0 + dur + 0.02);
+}
+
+export function playSoundPreset(preset: SoundPreset, volume = 0.22): void {
+  const ctx = getCtx();
   if (!ctx) return;
-  if (ctx.state === "suspended") {
-    void ctx.resume();
-  }
-
   const now = ctx.currentTime;
-  const vol = Math.max(0.01, Math.min(0.5, volume)) * 0.42;
-  const dur = Math.max(0.08, Math.min(0.3, spec.duration ?? 0.18));
-  const panStart = spec.panStart ?? 0;
-  const panEnd = spec.panEnd ?? panStart;
-  const dest = createStereoDestination(ctx, panStart, panEnd, now, dur);
+  const v = Math.min(0.45, Math.max(0.02, volume));
+  const dest = ctx.destination;
 
-  if (spec.family === "filipino") {
-    // Warm wooden marimba & kulintang-inspired gong harmonics
-    const base = spec.pitch ?? 440;
-    const notes = spec.interval ? [base, base * spec.interval] : [base];
-    notes.forEach((freq, idx) => {
-      const t0 = now + idx * 0.065;
-      const d = dur * (idx === 0 ? 1 : 0.85);
-
-      const osc1 = ctx.createOscillator();
-      const osc2 = ctx.createOscillator(); // kulintang/marimba overtone (~2.76x)
-      const g1 = ctx.createGain();
-      const g2 = ctx.createGain();
-
-      osc1.type = "sine";
-      osc1.frequency.setValueAtTime(freq, t0);
-      osc2.type = "triangle";
-      osc2.frequency.setValueAtTime(freq * 2.76, t0);
-
-      g1.gain.setValueAtTime(0.0001, t0);
-      g1.gain.exponentialRampToValueAtTime(vol, t0 + 0.008);
-      g1.gain.exponentialRampToValueAtTime(0.0001, t0 + d);
-
-      g2.gain.setValueAtTime(0.0001, t0);
-      g2.gain.exponentialRampToValueAtTime(vol * 0.24, t0 + 0.005);
-      g2.gain.exponentialRampToValueAtTime(0.0001, t0 + d * 0.45);
-
-      osc1.connect(g1).connect(dest);
-      osc2.connect(g2).connect(dest);
-      osc1.start(t0);
-      osc2.start(t0);
-      osc1.stop(t0 + d + 0.02);
-      osc2.stop(t0 + d + 0.02);
-    });
-  } else if (spec.family === "dev-ai") {
-    // Clean digital blip & soft 2-op FM synthesis
-    const base = spec.pitch ?? 560;
-    const carrier = ctx.createOscillator();
-    const mod = ctx.createOscillator();
-    const modGain = ctx.createGain();
-    const outGain = ctx.createGain();
-
-    carrier.type = "sine";
-    carrier.frequency.setValueAtTime(base, now);
-    if (spec.interval) {
-      carrier.frequency.exponentialRampToValueAtTime(base * spec.interval, now + dur * 0.65);
-    }
-
-    mod.type = "sine";
-    mod.frequency.setValueAtTime(base * 2, now);
-    modGain.gain.setValueAtTime(base * 0.35, now);
-    modGain.gain.exponentialRampToValueAtTime(1, now + dur * 0.6);
-
-    outGain.gain.setValueAtTime(0.0001, now);
-    outGain.gain.exponentialRampToValueAtTime(vol * 0.78, now + 0.006);
-    outGain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
-
-    mod.connect(modGain).connect(carrier.frequency);
-    carrier.connect(outGain).connect(dest);
-    mod.start(now);
-    carrier.start(now);
-    mod.stop(now + dur + 0.02);
-    carrier.stop(now + dur + 0.02);
-  } else if (spec.family === "ui") {
-    // Gentle organic click / soft pop
-    const base = spec.pitch ?? 620;
-    const osc = ctx.createOscillator();
-    const gain = ctx.createGain();
-
-    osc.type = "sine";
-    osc.frequency.setValueAtTime(base, now);
-    osc.frequency.exponentialRampToValueAtTime(base * (spec.interval ?? 0.62), now + dur);
-
-    gain.gain.setValueAtTime(0.0001, now);
-    gain.gain.exponentialRampToValueAtTime(vol * 0.72, now + 0.004);
-    gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
-
-    osc.connect(gain).connect(dest);
-    osc.start(now);
-    osc.stop(now + dur + 0.015);
-  } else {
-    // 3D hero warm studio chime (two-note harmonic swell)
-    const base = spec.pitch ?? 392;
-    [1, 1.5].forEach((mult, idx) => {
-      const t0 = now + idx * 0.045;
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = "sine";
-      osc.frequency.setValueAtTime(base * mult, t0);
-      gain.gain.setValueAtTime(0.0001, t0);
-      gain.gain.exponentialRampToValueAtTime(vol * 0.65, t0 + 0.012);
-      gain.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
-      osc.connect(gain).connect(dest);
-      osc.start(t0);
-      osc.stop(t0 + dur + 0.02);
-    });
+  switch (preset) {
+    case "bell":
+      tone(ctx, dest, "sine", 880, 876, now, 0.28, v * 0.55);
+      tone(ctx, dest, "triangle", 1760, 1750, now, 0.16, v * 0.28);
+      break;
+    case "honk":
+      tone(ctx, dest, "sawtooth", 340, 348, now, 0.11, v * 0.22);
+      tone(ctx, dest, "triangle", 425, 430, now, 0.11, v * 0.25);
+      tone(ctx, dest, "sawtooth", 340, 336, now + 0.13, 0.13, v * 0.2);
+      tone(ctx, dest, "triangle", 425, 420, now + 0.13, 0.13, v * 0.22);
+      break;
+    case "buzz":
+      tone(ctx, dest, "sawtooth", 190, 235, now, 0.09, v * 0.2);
+      tone(ctx, dest, "sawtooth", 215, 175, now + 0.08, 0.1, v * 0.18);
+      break;
+    case "whoosh":
+      filteredNoise(ctx, dest, "bandpass", 320, 2200, 1.4, now, 0.24, v * 0.55);
+      tone(ctx, dest, "sine", 180, 520, now, 0.2, v * 0.18);
+      break;
+    case "thump":
+      tone(ctx, dest, "sine", 135, 58, now, 0.11, v * 0.65);
+      tone(ctx, dest, "sine", 118, 52, now + 0.12, 0.13, v * 0.5);
+      break;
+    case "keyclick":
+      filteredNoise(ctx, dest, "highpass", 1800, 3200, 1.2, now, 0.032, v * 0.45);
+      tone(ctx, dest, "triangle", 1100, 420, now, 0.035, v * 0.35);
+      break;
+    case "rain":
+      filteredNoise(ctx, dest, "bandpass", 1600, 900, 0.8, now, 0.3, v * 0.42);
+      break;
+    case "coin":
+      tone(ctx, dest, "sine", 1318, 1318, now, 0.12, v * 0.45);
+      tone(ctx, dest, "sine", 1975, 1975, now + 0.055, 0.22, v * 0.42);
+      break;
+    case "chime":
+      tone(ctx, dest, "sine", 587.3, 587.3, now, 0.16, v * 0.45);
+      tone(ctx, dest, "sine", 880, 880, now + 0.07, 0.24, v * 0.48);
+      break;
+    case "crumple":
+      filteredNoise(ctx, dest, "bandpass", 1400, 2600, 1.6, now, 0.07, v * 0.45);
+      filteredNoise(ctx, dest, "bandpass", 2200, 900, 1.4, now + 0.06, 0.1, v * 0.4);
+      break;
+    case "shutter":
+      filteredNoise(ctx, dest, "highpass", 2200, 4000, 1.0, now, 0.025, v * 0.5);
+      filteredNoise(ctx, dest, "bandpass", 1500, 900, 1.2, now + 0.055, 0.035, v * 0.45);
+      break;
+    case "lock":
+      tone(ctx, dest, "triangle", 680, 280, now, 0.04, v * 0.42);
+      tone(ctx, dest, "sine", 980, 1180, now + 0.045, 0.06, v * 0.38);
+      break;
+    case "swoosh":
+      filteredNoise(ctx, dest, "bandpass", 600, 2600, 1.8, now, 0.16, v * 0.42);
+      break;
+    case "pop":
+      tone(ctx, dest, "sine", 340, 740, now, 0.065, v * 0.52);
+      break;
+    case "sparkle":
+      tone(ctx, dest, "sine", 1046, 1046, now, 0.11, v * 0.32);
+      tone(ctx, dest, "sine", 1318, 1318, now + 0.045, 0.12, v * 0.32);
+      tone(ctx, dest, "sine", 1568, 1568, now + 0.09, 0.18, v * 0.35);
+      break;
+    case "water":
+      tone(ctx, dest, "sine", 380, 880, now, 0.11, v * 0.48);
+      break;
+    case "wood":
+      tone(ctx, dest, "triangle", 460, 220, now, 0.085, v * 0.55);
+      tone(ctx, dest, "sine", 920, 620, now, 0.045, v * 0.25);
+      break;
+    case "zip":
+      tone(ctx, dest, "triangle", 320, 1280, now, 0.09, v * 0.35);
+      break;
+    case "ping":
+      tone(ctx, dest, "sine", 1180, 1175, now, 0.24, v * 0.42);
+      break;
+    case "tick":
+      tone(ctx, dest, "triangle", 1500, 600, now, 0.028, v * 0.45);
+      break;
+    case "snap":
+      filteredNoise(ctx, dest, "highpass", 2400, 4200, 1.5, now, 0.028, v * 0.45);
+      tone(ctx, dest, "sine", 820, 440, now, 0.04, v * 0.35);
+      break;
+    case "drum":
+      tone(ctx, dest, "sine", 190, 78, now, 0.13, v * 0.62);
+      filteredNoise(ctx, dest, "lowpass", 650, 250, 0.9, now, 0.05, v * 0.25);
+      break;
+    case "chirp":
+      tone(ctx, dest, "sine", 1250, 1950, now, 0.075, v * 0.38);
+      tone(ctx, dest, "sine", 1650, 2250, now + 0.08, 0.085, v * 0.34);
+      break;
+    case "flick":
+    default:
+      tone(ctx, dest, "sine", 480, 760, now, 0.07, v * 0.42);
+      break;
   }
+}
+
+export function playIconSound(spec: SoundSpec, volume = 0.22): void {
+  const preset = spec.preset ?? fallbackPresetForFamily(spec.family);
+  playSoundPreset(preset, volume);
 }

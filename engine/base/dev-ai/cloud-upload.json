@@ -1,0 +1,24 @@
+{
+  "name": "cloud-upload",
+  "pascal": "CloudUpload",
+  "category": "dev-ai",
+  "label": "Cloud Upload",
+  "tags": [
+    "cloud",
+    "upload",
+    "deploy",
+    "push"
+  ],
+  "primaryParts": [
+    "cloud"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [
+    "cloud"
+  ],
+  "motion": "Upload arrow lifts smoothly into the cloud",
+  "sound": "whoosh",
+  "soundFamily": "dev-ai"
+}

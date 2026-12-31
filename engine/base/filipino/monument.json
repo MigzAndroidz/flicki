@@ -1,0 +1,26 @@
+{
+  "name": "monument",
+  "pascal": "Monument",
+  "category": "filipino",
+  "label": "Monument",
+  "tags": [
+    "philippines",
+    "obelisk",
+    "landmark",
+    "heritage",
+    "plaza"
+  ],
+  "primaryParts": [
+    "obelisk"
+  ],
+  "accentParts": [
+    "base"
+  ],
+  "fillableParts": [
+    "obelisk",
+    "base"
+  ],
+  "motion": "Obelisk rises tall above stepped plaza base",
+  "sound": "drum",
+  "soundFamily": "filipino"
+}

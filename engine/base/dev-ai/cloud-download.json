@@ -1,0 +1,24 @@
+{
+  "name": "cloud-download",
+  "pascal": "CloudDownload",
+  "category": "dev-ai",
+  "label": "Cloud Download",
+  "tags": [
+    "cloud",
+    "download",
+    "pull",
+    "sync"
+  ],
+  "primaryParts": [
+    "cloud"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [
+    "cloud"
+  ],
+  "motion": "Download arrow drops cleanly from the cloud",
+  "sound": "swoosh",
+  "soundFamily": "dev-ai"
+}

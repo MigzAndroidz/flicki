@@ -1,0 +1,24 @@
+{
+  "name": "alert-triangle",
+  "pascal": "AlertTriangle",
+  "category": "ui",
+  "label": "Alert Triangle",
+  "tags": [
+    "alert",
+    "warning",
+    "caution",
+    "error"
+  ],
+  "primaryParts": [
+    "triangle"
+  ],
+  "accentParts": [
+    "mark"
+  ],
+  "fillableParts": [
+    "triangle"
+  ],
+  "motion": "Warning triangle shakes subtly to draw attention",
+  "sound": "buzz",
+  "soundFamily": "ui"
+}

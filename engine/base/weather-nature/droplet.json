@@ -1,0 +1,22 @@
+{
+  "name": "droplet",
+  "pascal": "Droplet",
+  "category": "weather-nature",
+  "label": "Droplet",
+  "tags": [
+    "water",
+    "drop",
+    "rain",
+    "hydration"
+  ],
+  "primaryParts": [
+    "drop"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "drop"
+  ],
+  "motion": "Water droplet ripples softly upon landing",
+  "sound": "water",
+  "soundFamily": "weather-nature"
+}

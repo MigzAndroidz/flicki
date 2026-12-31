@@ -1,0 +1,24 @@
+{
+  "name": "invoice",
+  "pascal": "Invoice",
+  "category": "commerce-finance",
+  "label": "Invoice",
+  "tags": [
+    "invoice",
+    "billing",
+    "statement",
+    "finance"
+  ],
+  "primaryParts": [
+    "doc"
+  ],
+  "accentParts": [
+    "rows"
+  ],
+  "fillableParts": [
+    "doc"
+  ],
+  "motion": "Invoice document stamps paid",
+  "sound": "keyclick",
+  "soundFamily": "commerce-finance"
+}

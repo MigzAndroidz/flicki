@@ -1,0 +1,25 @@
+{
+  "name": "truck-delivery",
+  "pascal": "TruckDelivery",
+  "category": "commerce-finance",
+  "label": "Delivery Truck",
+  "tags": [
+    "shipping",
+    "delivery",
+    "truck",
+    "logistics"
+  ],
+  "primaryParts": [
+    "cargo"
+  ],
+  "accentParts": [
+    "wheels"
+  ],
+  "fillableParts": [
+    "cargo",
+    "wheels"
+  ],
+  "motion": "Delivery truck rolls forward with soft bounce",
+  "sound": "honk",
+  "soundFamily": "commerce-finance"
+}

@@ -21,5 +21,6 @@
     "flame"
   ],
   "motion": "Rocket launches diagonally up-right, exhaust flame flares, and springs back",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "whoosh"
 }

@@ -1,0 +1,24 @@
+{
+  "name": "coins",
+  "pascal": "Coins",
+  "category": "commerce-finance",
+  "label": "Coins",
+  "tags": [
+    "coins",
+    "money",
+    "currency",
+    "savings"
+  ],
+  "primaryParts": [
+    "front"
+  ],
+  "accentParts": [
+    "back"
+  ],
+  "fillableParts": [
+    "front"
+  ],
+  "motion": "Stacked coins clink brightly together",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

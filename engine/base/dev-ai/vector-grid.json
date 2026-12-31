@@ -1,0 +1,25 @@
+{
+  "name": "vector-grid",
+  "pascal": "VectorGrid",
+  "category": "dev-ai",
+  "label": "Vector Grid",
+  "tags": [
+    "vector",
+    "embedding",
+    "matrix",
+    "ai",
+    "math"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "points"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Embedding points align cleanly in vector space",
+  "sound": "ping",
+  "soundFamily": "dev-ai"
+}

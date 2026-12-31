@@ -1,0 +1,23 @@
+{
+  "name": "snowflake",
+  "pascal": "Snowflake",
+  "category": "weather-nature",
+  "label": "Snowflake",
+  "tags": [
+    "snow",
+    "cold",
+    "winter",
+    "frost",
+    "ice"
+  ],
+  "primaryParts": [
+    "axes"
+  ],
+  "accentParts": [
+    "tips"
+  ],
+  "fillableParts": [],
+  "motion": "Crystalline snowflake spins delicately",
+  "sound": "sparkle",
+  "soundFamily": "weather-nature"
+}

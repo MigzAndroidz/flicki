@@ -19,5 +19,6 @@
   ],
   "fillableParts": [],
   "motion": "Angle brackets expand outward while the connected endpoint nodes pulse",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "ping"
 }

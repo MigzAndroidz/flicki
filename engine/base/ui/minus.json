@@ -1,0 +1,20 @@
+{
+  "name": "minus",
+  "pascal": "Minus",
+  "category": "ui",
+  "label": "Minus",
+  "tags": [
+    "minus",
+    "remove",
+    "subtract",
+    "dash"
+  ],
+  "primaryParts": [
+    "bar"
+  ],
+  "accentParts": [],
+  "fillableParts": [],
+  "motion": "Minus bar pulses gently",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

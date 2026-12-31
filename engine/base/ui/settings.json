@@ -16,6 +16,7 @@
   "fillableParts": [
     "gear"
   ],
-  "motion": "Gear rotates 90° with crisp mechanical spring overshoot",
-  "soundFamily": "ui"
+  "motion": "Gear rotates 90\u00b0 with crisp mechanical spring overshoot",
+  "soundFamily": "ui",
+  "sound": "tick"
 }

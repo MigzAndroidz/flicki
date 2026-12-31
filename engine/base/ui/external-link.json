@@ -1,0 +1,22 @@
+{
+  "name": "external-link",
+  "pascal": "ExternalLink",
+  "category": "ui",
+  "label": "External Link",
+  "tags": [
+    "external",
+    "open",
+    "new tab",
+    "outbound"
+  ],
+  "primaryParts": [
+    "box"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [],
+  "motion": "Outbound arrow launches out of top right corner",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

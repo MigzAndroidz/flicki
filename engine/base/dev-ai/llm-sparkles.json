@@ -23,5 +23,6 @@
     "s2"
   ],
   "motion": "Main star rotates and scales while the two companion sparkles twinkle in sequence",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "sparkle"
 }

@@ -1,0 +1,23 @@
+{
+  "name": "git-merge",
+  "pascal": "GitMerge",
+  "category": "dev-ai",
+  "label": "Git Merge",
+  "tags": [
+    "git",
+    "merge",
+    "version control",
+    "code",
+    "dev"
+  ],
+  "primaryParts": [
+    "trunk"
+  ],
+  "accentParts": [
+    "branch"
+  ],
+  "fillableParts": [],
+  "motion": "Secondary branch merges smoothly into main trunk",
+  "sound": "chime",
+  "soundFamily": "dev-ai"
+}

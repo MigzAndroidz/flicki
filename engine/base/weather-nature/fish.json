@@ -1,0 +1,25 @@
+{
+  "name": "fish",
+  "pascal": "Fish",
+  "category": "weather-nature",
+  "label": "Fish",
+  "tags": [
+    "fish",
+    "ocean",
+    "sea",
+    "aquatic",
+    "nature"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "eye"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Fish tail wags smoothly forward",
+  "sound": "water",
+  "soundFamily": "weather-nature"
+}

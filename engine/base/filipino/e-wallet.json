@@ -22,5 +22,6 @@
     "clasp"
   ],
   "motion": "Wallet clasp slides open and snaps shut while the peso emblem pops",
-  "soundFamily": "filipino"
+  "soundFamily": "filipino",
+  "sound": "coin"
 }

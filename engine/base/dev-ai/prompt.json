@@ -21,5 +21,6 @@
     "bubble"
   ],
   "motion": "Chat bubble pops lightly while the chevron nudges and cursor blinks",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "keyclick"
 }

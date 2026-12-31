@@ -1,0 +1,25 @@
+{
+  "name": "mic",
+  "pascal": "Mic",
+  "category": "ui",
+  "label": "Microphone",
+  "tags": [
+    "mic",
+    "audio",
+    "voice",
+    "record",
+    "podcast"
+  ],
+  "primaryParts": [
+    "capsule"
+  ],
+  "accentParts": [
+    "stand"
+  ],
+  "fillableParts": [
+    "capsule"
+  ],
+  "motion": "Microphone capsule bounces smoothly on stand",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

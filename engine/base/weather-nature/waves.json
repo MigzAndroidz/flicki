@@ -1,0 +1,23 @@
+{
+  "name": "waves",
+  "pascal": "Waves",
+  "category": "weather-nature",
+  "label": "Waves",
+  "tags": [
+    "ocean",
+    "sea",
+    "water",
+    "surf",
+    "nature"
+  ],
+  "primaryParts": [
+    "waves"
+  ],
+  "accentParts": [
+    "crest"
+  ],
+  "fillableParts": [],
+  "motion": "Ocean waves roll smoothly across",
+  "sound": "water",
+  "soundFamily": "weather-nature"
+}

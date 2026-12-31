@@ -1,0 +1,25 @@
+{
+  "name": "logs",
+  "pascal": "Logs",
+  "category": "dev-ai",
+  "label": "Logs",
+  "tags": [
+    "logs",
+    "stdout",
+    "console",
+    "trace",
+    "debug"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "lines"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Log stream lines scroll smoothly",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}

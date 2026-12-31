@@ -1,0 +1,25 @@
+{
+  "name": "leaf",
+  "pascal": "Leaf",
+  "category": "weather-nature",
+  "label": "Leaf",
+  "tags": [
+    "leaf",
+    "eco",
+    "plant",
+    "nature",
+    "organic"
+  ],
+  "primaryParts": [
+    "blade"
+  ],
+  "accentParts": [
+    "vein"
+  ],
+  "fillableParts": [
+    "blade"
+  ],
+  "motion": "Leaf flutters gently on its stem",
+  "sound": "swoosh",
+  "soundFamily": "weather-nature"
+}

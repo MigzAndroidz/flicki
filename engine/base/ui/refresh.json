@@ -1,0 +1,22 @@
+{
+  "name": "refresh",
+  "pascal": "Refresh",
+  "category": "ui",
+  "label": "Refresh",
+  "tags": [
+    "refresh",
+    "reload",
+    "sync",
+    "retry"
+  ],
+  "primaryParts": [
+    "arc"
+  ],
+  "accentParts": [
+    "head"
+  ],
+  "fillableParts": [],
+  "motion": "Circular arrow rotates briskly 360 degrees",
+  "sound": "whoosh",
+  "soundFamily": "ui"
+}

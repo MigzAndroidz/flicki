@@ -20,5 +20,6 @@
     "frame"
   ],
   "motion": "Top binding pins bounce and today's signature date dot pings",
-  "soundFamily": "ui"
+  "soundFamily": "ui",
+  "sound": "tick"
 }

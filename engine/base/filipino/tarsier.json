@@ -1,0 +1,26 @@
+{
+  "name": "tarsier",
+  "pascal": "Tarsier",
+  "category": "filipino",
+  "label": "Tarsier",
+  "tags": [
+    "philippines",
+    "bohol",
+    "wildlife",
+    "animal",
+    "cute"
+  ],
+  "primaryParts": [
+    "head"
+  ],
+  "accentParts": [
+    "eyes"
+  ],
+  "fillableParts": [
+    "head",
+    "eyes"
+  ],
+  "motion": "Wide tarsier eyes blink curiously",
+  "sound": "chirp",
+  "soundFamily": "filipino"
+}

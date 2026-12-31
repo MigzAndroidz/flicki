@@ -16,6 +16,7 @@
     "dot"
   ],
   "fillableParts": [],
-  "motion": "Cross rotates 90° with snappy spring overshoot while the corner dot pops",
-  "soundFamily": "ui"
+  "motion": "Cross rotates 90\u00b0 with snappy spring overshoot while the corner dot pops",
+  "soundFamily": "ui",
+  "sound": "pop"
 }

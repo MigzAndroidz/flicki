@@ -1,0 +1,22 @@
+{
+  "name": "shield",
+  "pascal": "Shield",
+  "category": "ui",
+  "label": "Shield",
+  "tags": [
+    "shield",
+    "protect",
+    "security",
+    "trust"
+  ],
+  "primaryParts": [
+    "shield"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "shield"
+  ],
+  "motion": "Protective shield pulses solidly",
+  "sound": "lock",
+  "soundFamily": "ui"
+}

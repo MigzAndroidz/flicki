@@ -1,0 +1,26 @@
+{
+  "name": "sampaguita",
+  "pascal": "Sampaguita",
+  "category": "filipino",
+  "label": "Sampaguita",
+  "tags": [
+    "philippines",
+    "flower",
+    "national",
+    "garland",
+    "bloom"
+  ],
+  "primaryParts": [
+    "petals"
+  ],
+  "accentParts": [
+    "core"
+  ],
+  "fillableParts": [
+    "petals",
+    "core"
+  ],
+  "motion": "Petals bloom outward softly around the center",
+  "sound": "chirp",
+  "soundFamily": "filipino"
+}

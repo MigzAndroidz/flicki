@@ -20,5 +20,6 @@
     "cab"
   ],
   "motion": "Cab bounces on suspension while driving forward and headlights flash",
-  "soundFamily": "filipino"
+  "soundFamily": "filipino",
+  "sound": "honk"
 }

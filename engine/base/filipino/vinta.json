@@ -1,0 +1,26 @@
+{
+  "name": "vinta",
+  "pascal": "Vinta",
+  "category": "filipino",
+  "label": "Vinta",
+  "tags": [
+    "philippines",
+    "mindanao",
+    "zamboanga",
+    "sail",
+    "boat"
+  ],
+  "primaryParts": [
+    "hull"
+  ],
+  "accentParts": [
+    "sail"
+  ],
+  "fillableParts": [
+    "sail",
+    "hull"
+  ],
+  "motion": "Colorful vinta sail catches the breeze over waves",
+  "sound": "water",
+  "soundFamily": "filipino"
+}

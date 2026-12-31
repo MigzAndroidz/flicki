@@ -1,0 +1,26 @@
+{
+  "name": "tag",
+  "pascal": "Tag",
+  "category": "commerce-finance",
+  "label": "Price Tag",
+  "tags": [
+    "tag",
+    "price",
+    "label",
+    "sale",
+    "discount"
+  ],
+  "primaryParts": [
+    "tag"
+  ],
+  "accentParts": [
+    "hole"
+  ],
+  "fillableParts": [
+    "tag",
+    "hole"
+  ],
+  "motion": "Price tag swings gently from its eyelet",
+  "sound": "snap",
+  "soundFamily": "commerce-finance"
+}

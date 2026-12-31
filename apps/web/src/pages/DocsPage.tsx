@@ -7,7 +7,8 @@ const PROPS = [
   { name: "size", type: "number", def: "24", desc: "Rendered width and height in pixels." },
   { name: "color", type: "string", def: '"currentColor"', desc: "Primary stroke or fill color." },
   { name: "trigger", type: '"hover" | "click" | "loop" | "mount" | "none"', def: '"hover"', desc: "Interaction that starts spring motion." },
-  { name: "sound", type: "boolean", def: "false", desc: "Plays subtle synthesized Web Audio feedback. Always off by default." },
+  { name: "sound", type: "boolean", def: "false", desc: "Plays each icon's tailored synthesized Web Audio recipe (under 350ms). Always off by default." },
+  { name: "soundPreset", type: "SoundPreset", def: "icon default", desc: "Optional override choosing any of the 24 built in Web Audio recipes (bell, honk, coin, rain, chime, keyclick, and more)." },
   { name: "volume", type: "number", def: "0.35", desc: "Gain level between 0 and 1." },
 ];
 

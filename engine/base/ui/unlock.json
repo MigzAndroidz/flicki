@@ -1,0 +1,24 @@
+{
+  "name": "unlock",
+  "pascal": "Unlock",
+  "category": "ui",
+  "label": "Unlock",
+  "tags": [
+    "unlock",
+    "open",
+    "access",
+    "security"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "shackle"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Padlock shackle springs open cleanly",
+  "sound": "lock",
+  "soundFamily": "ui"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "sorbetes-cart",
+  "pascal": "SorbetesCart",
+  "category": "filipino",
+  "label": "Sorbetes Cart",
+  "tags": [
+    "philippines",
+    "ice cream",
+    "dirty ice cream",
+    "street",
+    "cart"
+  ],
+  "primaryParts": [
+    "cart"
+  ],
+  "accentParts": [
+    "wheels"
+  ],
+  "fillableParts": [
+    "cart",
+    "wheels"
+  ],
+  "motion": "Sorbetes cart rolls forward ringing its little bell",
+  "sound": "bell",
+  "soundFamily": "filipino"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "qr-code",
+  "pascal": "QrCode",
+  "category": "commerce-finance",
+  "label": "QR Code",
+  "tags": [
+    "qr",
+    "scan",
+    "pay",
+    "gcash",
+    "maya"
+  ],
+  "primaryParts": [
+    "finders"
+  ],
+  "accentParts": [
+    "data"
+  ],
+  "fillableParts": [
+    "finders"
+  ],
+  "motion": "QR finder squares lock on with a quick ping",
+  "sound": "ping",
+  "soundFamily": "commerce-finance"
+}

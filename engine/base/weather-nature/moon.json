@@ -1,0 +1,22 @@
+{
+  "name": "moon",
+  "pascal": "Moon",
+  "category": "weather-nature",
+  "label": "Moon",
+  "tags": [
+    "moon",
+    "night",
+    "dark mode",
+    "sleep"
+  ],
+  "primaryParts": [
+    "crescent"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "crescent"
+  ],
+  "motion": "Crescent moon rocks gently in the night sky",
+  "sound": "chime",
+  "soundFamily": "weather-nature"
+}

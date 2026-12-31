@@ -1,0 +1,22 @@
+{
+  "name": "arrow-down",
+  "pascal": "ArrowDown",
+  "category": "ui",
+  "label": "Arrow Down",
+  "tags": [
+    "arrow",
+    "down",
+    "direction",
+    "bottom"
+  ],
+  "primaryParts": [
+    "shaft"
+  ],
+  "accentParts": [
+    "head"
+  ],
+  "fillableParts": [],
+  "motion": "Arrow drops cleanly downward",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

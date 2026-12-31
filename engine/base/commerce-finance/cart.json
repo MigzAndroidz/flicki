@@ -1,0 +1,26 @@
+{
+  "name": "cart",
+  "pascal": "Cart",
+  "category": "commerce-finance",
+  "label": "Shopping Cart",
+  "tags": [
+    "cart",
+    "shop",
+    "ecommerce",
+    "buy",
+    "checkout"
+  ],
+  "primaryParts": [
+    "basket"
+  ],
+  "accentParts": [
+    "wheels"
+  ],
+  "fillableParts": [
+    "basket",
+    "wheels"
+  ],
+  "motion": "Cart basket glides forward on rolling wheels",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

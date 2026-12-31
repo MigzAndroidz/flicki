@@ -1,0 +1,24 @@
+{
+  "name": "code-file",
+  "pascal": "CodeFile",
+  "category": "dev-ai",
+  "label": "Code File",
+  "tags": [
+    "file",
+    "source",
+    "script",
+    "code"
+  ],
+  "primaryParts": [
+    "page"
+  ],
+  "accentParts": [
+    "code"
+  ],
+  "fillableParts": [
+    "page"
+  ],
+  "motion": "Source code chevrons pulse inside document page",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}

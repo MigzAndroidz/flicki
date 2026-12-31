@@ -1,0 +1,25 @@
+{
+  "name": "tree",
+  "pascal": "Tree",
+  "category": "weather-nature",
+  "label": "Tree",
+  "tags": [
+    "tree",
+    "forest",
+    "nature",
+    "eco",
+    "green"
+  ],
+  "primaryParts": [
+    "canopy"
+  ],
+  "accentParts": [
+    "trunk"
+  ],
+  "fillableParts": [
+    "canopy"
+  ],
+  "motion": "Tree canopy sways softly in the breeze",
+  "sound": "wood",
+  "soundFamily": "weather-nature"
+}

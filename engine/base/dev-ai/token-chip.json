@@ -1,0 +1,25 @@
+{
+  "name": "token-chip",
+  "pascal": "TokenChip",
+  "category": "dev-ai",
+  "label": "Token Chip",
+  "tags": [
+    "ai",
+    "token",
+    "chip",
+    "context",
+    "llm"
+  ],
+  "primaryParts": [
+    "chip"
+  ],
+  "accentParts": [
+    "pins"
+  ],
+  "fillableParts": [
+    "chip"
+  ],
+  "motion": "Token microchip pulses with crisp edge pins",
+  "sound": "coin",
+  "soundFamily": "dev-ai"
+}

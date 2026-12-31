@@ -1,0 +1,22 @@
+{
+  "name": "download",
+  "pascal": "Download",
+  "category": "ui",
+  "label": "Download",
+  "tags": [
+    "download",
+    "save",
+    "import",
+    "file"
+  ],
+  "primaryParts": [
+    "tray"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [],
+  "motion": "Download arrow lands neatly into tray",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

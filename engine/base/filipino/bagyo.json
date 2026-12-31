@@ -19,6 +19,7 @@
   "fillableParts": [
     "eye"
   ],
-  "motion": "Typhoon spiral swirls 360° with an energetic wind-gust pulse",
-  "soundFamily": "filipino"
+  "motion": "Typhoon spiral swirls 360\u00b0 with an energetic wind-gust pulse",
+  "soundFamily": "filipino",
+  "sound": "rain"
 }

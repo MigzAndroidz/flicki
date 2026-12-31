@@ -1,0 +1,25 @@
+{
+  "name": "hard-drive",
+  "pascal": "HardDrive",
+  "category": "dev-ai",
+  "label": "Hard Drive",
+  "tags": [
+    "storage",
+    "disk",
+    "ssd",
+    "drive",
+    "hardware"
+  ],
+  "primaryParts": [
+    "case"
+  ],
+  "accentParts": [
+    "led"
+  ],
+  "fillableParts": [
+    "case"
+  ],
+  "motion": "Drive activity LED pulses cleanly",
+  "sound": "tick",
+  "soundFamily": "dev-ai"
+}

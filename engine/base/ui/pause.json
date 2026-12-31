@@ -1,0 +1,22 @@
+{
+  "name": "pause",
+  "pascal": "Pause",
+  "category": "ui",
+  "label": "Pause",
+  "tags": [
+    "pause",
+    "stop",
+    "hold",
+    "media"
+  ],
+  "primaryParts": [
+    "bars"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "bars"
+  ],
+  "motion": "Dual pause bars settle firmly in place",
+  "sound": "tick",
+  "soundFamily": "ui"
+}

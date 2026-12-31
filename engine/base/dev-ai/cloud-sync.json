@@ -1,0 +1,24 @@
+{
+  "name": "cloud-sync",
+  "pascal": "CloudSync",
+  "category": "dev-ai",
+  "label": "Cloud Sync",
+  "tags": [
+    "cloud",
+    "sync",
+    "backup",
+    "network"
+  ],
+  "primaryParts": [
+    "cloud"
+  ],
+  "accentParts": [
+    "sync"
+  ],
+  "fillableParts": [
+    "cloud"
+  ],
+  "motion": "Cloud silhouette floats above rotating sync arrows",
+  "sound": "whoosh",
+  "soundFamily": "dev-ai"
+}

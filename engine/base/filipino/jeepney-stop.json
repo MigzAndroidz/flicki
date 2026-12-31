@@ -1,0 +1,25 @@
+{
+  "name": "jeepney-stop",
+  "pascal": "JeepneyStop",
+  "category": "filipino",
+  "label": "Jeepney Stop",
+  "tags": [
+    "philippines",
+    "para",
+    "sign",
+    "commute",
+    "street"
+  ],
+  "primaryParts": [
+    "sign"
+  ],
+  "accentParts": [
+    "pole"
+  ],
+  "fillableParts": [
+    "sign"
+  ],
+  "motion": "Transit stop sign sways gently on its pole",
+  "sound": "honk",
+  "soundFamily": "filipino"
+}

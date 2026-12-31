@@ -1,0 +1,25 @@
+{
+  "name": "seedling",
+  "pascal": "Seedling",
+  "category": "weather-nature",
+  "label": "Seedling",
+  "tags": [
+    "sprout",
+    "growth",
+    "plant",
+    "nature",
+    "startup"
+  ],
+  "primaryParts": [
+    "stem"
+  ],
+  "accentParts": [
+    "leaves"
+  ],
+  "fillableParts": [
+    "leaves"
+  ],
+  "motion": "Twin sprout leaves unfurl upward",
+  "sound": "pop",
+  "soundFamily": "weather-nature"
+}

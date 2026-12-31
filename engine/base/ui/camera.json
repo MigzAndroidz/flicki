@@ -1,0 +1,25 @@
+{
+  "name": "camera",
+  "pascal": "Camera",
+  "category": "ui",
+  "label": "Camera",
+  "tags": [
+    "camera",
+    "photo",
+    "capture",
+    "snapshot"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "lens"
+  ],
+  "fillableParts": [
+    "body",
+    "lens"
+  ],
+  "motion": "Camera shutter snaps around central lens",
+  "sound": "shutter",
+  "soundFamily": "ui"
+}

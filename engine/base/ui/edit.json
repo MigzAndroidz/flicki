@@ -1,0 +1,25 @@
+{
+  "name": "edit",
+  "pascal": "Edit",
+  "category": "ui",
+  "label": "Edit",
+  "tags": [
+    "edit",
+    "pencil",
+    "write",
+    "compose",
+    "modify"
+  ],
+  "primaryParts": [
+    "pencil"
+  ],
+  "accentParts": [
+    "tip"
+  ],
+  "fillableParts": [
+    "pencil"
+  ],
+  "motion": "Pencil nib glides with a subtle writing tilt",
+  "sound": "keyclick",
+  "soundFamily": "ui"
+}

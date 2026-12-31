@@ -1,0 +1,25 @@
+{
+  "name": "key-api",
+  "pascal": "KeyApi",
+  "category": "dev-ai",
+  "label": "API Key",
+  "tags": [
+    "key",
+    "secret",
+    "auth",
+    "token",
+    "security"
+  ],
+  "primaryParts": [
+    "bow"
+  ],
+  "accentParts": [
+    "blade"
+  ],
+  "fillableParts": [
+    "bow"
+  ],
+  "motion": "API key turns crisply to unlock access",
+  "sound": "lock",
+  "soundFamily": "dev-ai"
+}

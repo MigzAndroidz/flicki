@@ -1,0 +1,24 @@
+{
+  "name": "branch-fork",
+  "pascal": "BranchFork",
+  "category": "dev-ai",
+  "label": "Repo Fork",
+  "tags": [
+    "git",
+    "fork",
+    "repo",
+    "open source"
+  ],
+  "primaryParts": [
+    "nodes"
+  ],
+  "accentParts": [
+    "paths"
+  ],
+  "fillableParts": [
+    "nodes"
+  ],
+  "motion": "Two forks branch cleanly upward from base node",
+  "sound": "snap",
+  "soundFamily": "dev-ai"
+}

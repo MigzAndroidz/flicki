@@ -1,0 +1,24 @@
+{
+  "name": "clock",
+  "pascal": "Clock",
+  "category": "ui",
+  "label": "Clock",
+  "tags": [
+    "clock",
+    "time",
+    "schedule",
+    "timer"
+  ],
+  "primaryParts": [
+    "face"
+  ],
+  "accentParts": [
+    "hands"
+  ],
+  "fillableParts": [
+    "face"
+  ],
+  "motion": "Clock minute hand ticks crisply forward",
+  "sound": "tick",
+  "soundFamily": "ui"
+}

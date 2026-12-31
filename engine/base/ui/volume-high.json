@@ -1,0 +1,24 @@
+{
+  "name": "volume-high",
+  "pascal": "VolumeHigh",
+  "category": "ui",
+  "label": "Volume High",
+  "tags": [
+    "volume",
+    "sound",
+    "audio",
+    "speaker"
+  ],
+  "primaryParts": [
+    "speaker"
+  ],
+  "accentParts": [
+    "waves"
+  ],
+  "fillableParts": [
+    "speaker"
+  ],
+  "motion": "Sound waves radiate outward from speaker cone",
+  "sound": "chime",
+  "soundFamily": "ui"
+}

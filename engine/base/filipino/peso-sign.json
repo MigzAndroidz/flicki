@@ -18,5 +18,6 @@
   ],
   "fillableParts": [],
   "motion": "Double horizontal peso bars sweep across with spring overshoot while the P pops",
-  "soundFamily": "filipino"
+  "soundFamily": "filipino",
+  "sound": "coin"
 }

@@ -1,0 +1,22 @@
+{
+  "name": "eye-off",
+  "pascal": "EyeOff",
+  "category": "ui",
+  "label": "Eye Off",
+  "tags": [
+    "eye off",
+    "hide",
+    "private",
+    "invisible"
+  ],
+  "primaryParts": [
+    "lids"
+  ],
+  "accentParts": [
+    "slash"
+  ],
+  "fillableParts": [],
+  "motion": "Slash sweeps cleanly across hidden eye",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

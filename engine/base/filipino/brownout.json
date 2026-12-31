@@ -20,5 +20,6 @@
     "bulb"
   ],
   "motion": "Lightbulb flickers rapidly like a power dip, then the X pops with spring snap",
-  "soundFamily": "filipino"
+  "soundFamily": "filipino",
+  "sound": "buzz"
 }

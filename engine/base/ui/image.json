@@ -1,0 +1,24 @@
+{
+  "name": "image",
+  "pascal": "Image",
+  "category": "ui",
+  "label": "Image",
+  "tags": [
+    "image",
+    "photo",
+    "picture",
+    "gallery"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "scene"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Landscape frame reveals mountain peaks and sun",
+  "sound": "shutter",
+  "soundFamily": "ui"
+}

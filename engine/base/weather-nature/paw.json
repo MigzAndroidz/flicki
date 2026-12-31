@@ -1,0 +1,26 @@
+{
+  "name": "paw",
+  "pascal": "Paw",
+  "category": "weather-nature",
+  "label": "Paw",
+  "tags": [
+    "paw",
+    "pet",
+    "animal",
+    "dog",
+    "cat"
+  ],
+  "primaryParts": [
+    "pad"
+  ],
+  "accentParts": [
+    "toes"
+  ],
+  "fillableParts": [
+    "pad",
+    "toes"
+  ],
+  "motion": "Paw print pads bounce playfully",
+  "sound": "pop",
+  "soundFamily": "weather-nature"
+}

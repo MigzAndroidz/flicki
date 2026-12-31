@@ -1,0 +1,20 @@
+{
+  "name": "chevron-down",
+  "pascal": "ChevronDown",
+  "category": "ui",
+  "label": "Chevron Down",
+  "tags": [
+    "chevron",
+    "down",
+    "expand",
+    "dropdown"
+  ],
+  "primaryParts": [
+    "chevron"
+  ],
+  "accentParts": [],
+  "fillableParts": [],
+  "motion": "Chevron nudges downward",
+  "sound": "tick",
+  "soundFamily": "ui"
+}

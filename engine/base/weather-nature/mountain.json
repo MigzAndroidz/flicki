@@ -1,0 +1,25 @@
+{
+  "name": "mountain",
+  "pascal": "Mountain",
+  "category": "weather-nature",
+  "label": "Mountain",
+  "tags": [
+    "mountain",
+    "peak",
+    "hiking",
+    "nature",
+    "outdoors"
+  ],
+  "primaryParts": [
+    "peaks"
+  ],
+  "accentParts": [
+    "snow"
+  ],
+  "fillableParts": [
+    "peaks"
+  ],
+  "motion": "Alpine peaks rise cleanly above the ridgeline",
+  "sound": "drum",
+  "soundFamily": "weather-nature"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "bird",
+  "pascal": "Bird",
+  "category": "weather-nature",
+  "label": "Bird",
+  "tags": [
+    "bird",
+    "fly",
+    "chirp",
+    "nature",
+    "wildlife"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "eye"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Bird wing flaps gently in flight",
+  "sound": "chirp",
+  "soundFamily": "weather-nature"
+}

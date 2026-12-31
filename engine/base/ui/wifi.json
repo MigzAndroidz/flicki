@@ -1,0 +1,24 @@
+{
+  "name": "wifi",
+  "pascal": "Wifi",
+  "category": "ui",
+  "label": "Wi-Fi",
+  "tags": [
+    "wifi",
+    "wireless",
+    "internet",
+    "signal"
+  ],
+  "primaryParts": [
+    "arcs"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [
+    "dot"
+  ],
+  "motion": "Signal arcs radiate upward from emitter dot",
+  "sound": "ping",
+  "soundFamily": "ui"
+}

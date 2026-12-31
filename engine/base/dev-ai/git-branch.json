@@ -22,5 +22,6 @@
     "branch-node"
   ],
   "motion": "Branch path draws itself dynamically while the branch commit node pops",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "snap"
 }

@@ -1,0 +1,25 @@
+{
+  "name": "ph-eagle",
+  "pascal": "PhEagle",
+  "category": "filipino",
+  "label": "PH Eagle",
+  "tags": [
+    "philippines",
+    "haribon",
+    "bird",
+    "national",
+    "wildlife"
+  ],
+  "primaryParts": [
+    "wings"
+  ],
+  "accentParts": [
+    "crest"
+  ],
+  "fillableParts": [
+    "wings"
+  ],
+  "motion": "Eagle crest and wings lift proudly",
+  "sound": "chirp",
+  "soundFamily": "filipino"
+}

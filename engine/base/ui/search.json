@@ -19,5 +19,6 @@
     "lens"
   ],
   "motion": "Magnifying glass scans with a playful spring sweep and settles back",
-  "soundFamily": "ui"
+  "soundFamily": "ui",
+  "sound": "ping"
 }

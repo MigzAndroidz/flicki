@@ -1,0 +1,22 @@
+{
+  "name": "trending-down",
+  "pascal": "TrendingDown",
+  "category": "commerce-finance",
+  "label": "Trending Down",
+  "tags": [
+    "decline",
+    "loss",
+    "chart",
+    "down"
+  ],
+  "primaryParts": [
+    "line"
+  ],
+  "accentParts": [
+    "head"
+  ],
+  "fillableParts": [],
+  "motion": "Trend line slopes down to lower right",
+  "sound": "zip",
+  "soundFamily": "commerce-finance"
+}

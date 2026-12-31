@@ -1,0 +1,23 @@
+{
+  "name": "rainbow",
+  "pascal": "Rainbow",
+  "category": "weather-nature",
+  "label": "Rainbow",
+  "tags": [
+    "rainbow",
+    "color",
+    "arc",
+    "sky",
+    "weather"
+  ],
+  "primaryParts": [
+    "arcs"
+  ],
+  "accentParts": [
+    "inner"
+  ],
+  "fillableParts": [],
+  "motion": "Three concentric rainbow arcs shimmer in sequence",
+  "sound": "sparkle",
+  "soundFamily": "weather-nature"
+}

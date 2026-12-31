@@ -1,0 +1,22 @@
+{
+  "name": "star",
+  "pascal": "Star",
+  "category": "ui",
+  "label": "Star",
+  "tags": [
+    "star",
+    "favorite",
+    "rating",
+    "featured"
+  ],
+  "primaryParts": [
+    "star"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "star"
+  ],
+  "motion": "Star scales up with a celebratory sparkle",
+  "sound": "sparkle",
+  "soundFamily": "ui"
+}

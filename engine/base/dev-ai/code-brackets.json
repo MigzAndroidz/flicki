@@ -1,0 +1,23 @@
+{
+  "name": "code-brackets",
+  "pascal": "CodeBrackets",
+  "category": "dev-ai",
+  "label": "Code Brackets",
+  "tags": [
+    "code",
+    "html",
+    "xml",
+    "developer",
+    "syntax"
+  ],
+  "primaryParts": [
+    "brackets"
+  ],
+  "accentParts": [
+    "slash"
+  ],
+  "fillableParts": [],
+  "motion": "Angle brackets expand outward around slash",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}

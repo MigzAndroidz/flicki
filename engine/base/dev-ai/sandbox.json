@@ -1,0 +1,26 @@
+{
+  "name": "sandbox",
+  "pascal": "Sandbox",
+  "category": "dev-ai",
+  "label": "Sandbox",
+  "tags": [
+    "sandbox",
+    "isolated",
+    "test",
+    "preview",
+    "dev"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "inner"
+  ],
+  "fillableParts": [
+    "frame",
+    "inner"
+  ],
+  "motion": "Isolated sandbox cube hovers inside dashed frame",
+  "sound": "pop",
+  "soundFamily": "dev-ai"
+}

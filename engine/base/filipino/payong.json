@@ -1,0 +1,25 @@
+{
+  "name": "payong",
+  "pascal": "Payong",
+  "category": "filipino",
+  "label": "Payong",
+  "tags": [
+    "philippines",
+    "umbrella",
+    "rain",
+    "sun",
+    "weather"
+  ],
+  "primaryParts": [
+    "canopy"
+  ],
+  "accentParts": [
+    "handle"
+  ],
+  "fillableParts": [
+    "canopy"
+  ],
+  "motion": "Umbrella canopy pops open above curved handle",
+  "sound": "whoosh",
+  "soundFamily": "filipino"
+}

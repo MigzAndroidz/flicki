@@ -1,0 +1,21 @@
+{
+  "name": "barcode",
+  "pascal": "Barcode",
+  "category": "commerce-finance",
+  "label": "Barcode",
+  "tags": [
+    "barcode",
+    "scan",
+    "sku",
+    "retail",
+    "inventory"
+  ],
+  "primaryParts": [
+    "bars"
+  ],
+  "accentParts": [],
+  "fillableParts": [],
+  "motion": "Scanner beam sweeps crisply across barcode bars",
+  "sound": "ping",
+  "soundFamily": "commerce-finance"
+}

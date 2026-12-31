@@ -1,0 +1,25 @@
+{
+  "name": "pie-chart",
+  "pascal": "PieChart",
+  "category": "commerce-finance",
+  "label": "Pie Chart",
+  "tags": [
+    "analytics",
+    "chart",
+    "share",
+    "breakdown"
+  ],
+  "primaryParts": [
+    "base"
+  ],
+  "accentParts": [
+    "slice"
+  ],
+  "fillableParts": [
+    "base",
+    "slice"
+  ],
+  "motion": "Highlighted pie slice pops slightly outward",
+  "sound": "pop",
+  "soundFamily": "commerce-finance"
+}

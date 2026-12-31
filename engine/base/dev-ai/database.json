@@ -21,5 +21,6 @@
     "top"
   ],
   "motion": "Cylinder tiers compress and rebound sequentially like a live write/read pulse",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "keyclick"
 }

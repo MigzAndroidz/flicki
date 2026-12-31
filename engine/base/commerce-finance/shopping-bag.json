@@ -1,0 +1,24 @@
+{
+  "name": "shopping-bag",
+  "pascal": "ShoppingBag",
+  "category": "commerce-finance",
+  "label": "Shopping Bag",
+  "tags": [
+    "bag",
+    "retail",
+    "store",
+    "purchase"
+  ],
+  "primaryParts": [
+    "bag"
+  ],
+  "accentParts": [
+    "handle"
+  ],
+  "fillableParts": [
+    "bag"
+  ],
+  "motion": "Shopping bag bounces lightly from its handles",
+  "sound": "pop",
+  "soundFamily": "commerce-finance"
+}

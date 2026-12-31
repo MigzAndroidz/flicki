@@ -1,0 +1,22 @@
+{
+  "name": "folder",
+  "pascal": "Folder",
+  "category": "ui",
+  "label": "Folder",
+  "tags": [
+    "folder",
+    "directory",
+    "files",
+    "storage"
+  ],
+  "primaryParts": [
+    "folder"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "folder"
+  ],
+  "motion": "Folder tab lifts gently to reveal files",
+  "sound": "wood",
+  "soundFamily": "ui"
+}

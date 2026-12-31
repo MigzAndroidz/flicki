@@ -13,6 +13,45 @@ export const STYLES = [
 
 export type StyleName = (typeof STYLES)[number];
 
+export const CATEGORIES = [
+  "filipino",
+  "dev-ai",
+  "ui",
+  "weather-nature",
+  "commerce-finance",
+] as const;
+
+export type CategoryName = (typeof CATEGORIES)[number];
+
+export const SOUND_PRESETS = [
+  "bell",
+  "honk",
+  "buzz",
+  "whoosh",
+  "thump",
+  "keyclick",
+  "rain",
+  "coin",
+  "chime",
+  "crumple",
+  "shutter",
+  "lock",
+  "swoosh",
+  "pop",
+  "sparkle",
+  "water",
+  "wood",
+  "zip",
+  "ping",
+  "tick",
+  "snap",
+  "drum",
+  "chirp",
+  "flick",
+] as const;
+
+export type SoundPreset = (typeof SOUND_PRESETS)[number];
+
 export const WEIGHTS = [
   1.0, 1.2, 1.4, 1.6, 1.75, 2.0, 2.25, 2.5, 2.75, 3.0,
 ] as const;
@@ -21,28 +60,29 @@ export type WeightValue = (typeof WEIGHTS)[number];
 
 export const STYLE_DESCRIPTIONS: Record<StyleName, string> = {
   outline: "Clean monoline stroke on a 24px grid with round caps and joins",
-  solid: "Bold filled silhouette with crisp knockout inner details and contour weight",
+  solid: "Bold filled silhouette with true SVG mask knockout inner details",
   duotone: "Soft translucent tinted fill paired with a sharp primary stroke",
-  kulay: "Vibrant Filipino multicolor palette using Sun Yellow, Royal Blue, and Crimson Red",
-  glass: "Pure SVG frosted translucent gradient with top-left specular sheen",
-  clay: "Soft 3D claymorphism with radial shading, inner highlight, and drop shadow",
-  pixel: "Deterministic 24x24 pixel-art grid rendered as crisp integer rects",
-  sticker: "Die-cut white vinyl outline with soft shadow over vibrant multicolor fills",
-  sketch: "Seeded hand-drawn fountain pen wobble with a subtle double-pass pencil stroke",
-  neon: "Electric cyan and sun-yellow glowing strokes on a dark obsidian badge",
+  kulay: "Vibrant Philippine multicolor fills with adaptive high contrast outlines",
+  glass: "Pure SVG frosted translucent gradient with luminous ice strokes and sheen",
+  clay: "Soft 3D claymorphism with radial shading, inner highlight, and crisp strokes",
+  pixel: "Deterministic 24x24 pixel art grid with crisp 1px default stepping",
+  sticker: "Die cut white vinyl outline with soft shadow over vibrant multicolor fills",
+  sketch: "Seeded hand drawn fountain pen wobble with a subtle double pass pencil stroke",
+  neon: "Electric cyan and sun yellow glowing strokes on a dark obsidian badge",
 };
 
 export interface BaseIconMeta {
   name: string;
   pascal: string;
-  category: "filipino" | "dev-ai" | "ui";
+  category: CategoryName;
   label: string;
   tags: string[];
   primaryParts: string[];
   accentParts: string[];
   fillableParts: string[];
   motion: string;
-  soundFamily: "filipino" | "dev-ai" | "ui";
+  sound?: SoundPreset;
+  soundFamily: CategoryName | "filipino" | "dev-ai" | "ui";
 }
 
 export interface ParsedEl {

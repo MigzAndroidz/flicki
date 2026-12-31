@@ -1,0 +1,27 @@
+{
+  "name": "bangka",
+  "pascal": "Bangka",
+  "category": "filipino",
+  "label": "Bangka",
+  "tags": [
+    "philippines",
+    "boat",
+    "outrigger",
+    "sea",
+    "island"
+  ],
+  "primaryParts": [
+    "hull",
+    "waves"
+  ],
+  "accentParts": [
+    "sail"
+  ],
+  "fillableParts": [
+    "hull",
+    "sail"
+  ],
+  "motion": "Outrigger hull rocks gently over waves",
+  "sound": "water",
+  "soundFamily": "filipino"
+}

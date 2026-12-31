@@ -1,0 +1,22 @@
+{
+  "name": "arrow-up",
+  "pascal": "ArrowUp",
+  "category": "ui",
+  "label": "Arrow Up",
+  "tags": [
+    "arrow",
+    "up",
+    "direction",
+    "top"
+  ],
+  "primaryParts": [
+    "shaft"
+  ],
+  "accentParts": [
+    "head"
+  ],
+  "fillableParts": [],
+  "motion": "Arrow lifts cleanly upward",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

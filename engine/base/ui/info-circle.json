@@ -1,0 +1,24 @@
+{
+  "name": "info-circle",
+  "pascal": "InfoCircle",
+  "category": "ui",
+  "label": "Info Circle",
+  "tags": [
+    "info",
+    "help",
+    "details",
+    "about"
+  ],
+  "primaryParts": [
+    "circle"
+  ],
+  "accentParts": [
+    "info"
+  ],
+  "fillableParts": [
+    "circle"
+  ],
+  "motion": "Info dot pulses softly above stem",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

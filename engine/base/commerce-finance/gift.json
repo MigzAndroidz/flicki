@@ -1,0 +1,26 @@
+{
+  "name": "gift",
+  "pascal": "Gift",
+  "category": "commerce-finance",
+  "label": "Gift",
+  "tags": [
+    "gift",
+    "present",
+    "reward",
+    "bonus",
+    "promo"
+  ],
+  "primaryParts": [
+    "box"
+  ],
+  "accentParts": [
+    "ribbon"
+  ],
+  "fillableParts": [
+    "box",
+    "ribbon"
+  ],
+  "motion": "Gift lid pops upward with ribbon bow",
+  "sound": "sparkle",
+  "soundFamily": "commerce-finance"
+}

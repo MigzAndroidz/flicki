@@ -21,5 +21,6 @@
     "arrow"
   ],
   "motion": "PR merge arrow glides left toward main with crisp spring overshoot",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "chime"
 }

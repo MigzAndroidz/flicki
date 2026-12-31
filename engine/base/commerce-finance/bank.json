@@ -1,0 +1,25 @@
+{
+  "name": "bank",
+  "pascal": "Bank",
+  "category": "commerce-finance",
+  "label": "Bank",
+  "tags": [
+    "bank",
+    "finance",
+    "institution",
+    "vault",
+    "money"
+  ],
+  "primaryParts": [
+    "columns"
+  ],
+  "accentParts": [
+    "roof"
+  ],
+  "fillableParts": [
+    "roof"
+  ],
+  "motion": "Bank pediment and pillars settle solidly",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

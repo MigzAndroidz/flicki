@@ -20,8 +20,10 @@ for (const entry of raw.icons || []) {
   if (!seen.has(entry.name)) {
     seen.set(entry.name, {
       name: entry.name,
+      label: entry.label || entry.name,
       category: entry.category,
       tags: entry.tags || [],
+      sound: entry.sound || "flick",
       defaultWeight: 1.75,
     });
   }
@@ -32,10 +34,10 @@ const weights = raw.weights || [1, 1.2, 1.4, 1.6, 1.75, 2, 2.25, 2.5, 2.75, 3];
 const uniqueIcons = Array.from(seen.values());
 
 const compact = {
-  version: raw.version || "0.3.0",
-  baseCount: raw.counts?.base || uniqueIcons.length,
-  styleCount: raw.counts?.styles || styles.length,
-  weightCount: raw.counts?.weights || weights.length,
+  version: raw.version || "0.4.0",
+  baseCount: raw.counts?.baseCount || uniqueIcons.length,
+  styleCount: raw.counts?.styleCount || styles.length,
+  weightCount: raw.counts?.weightCount || weights.length,
   totalIcons: raw.counts?.total || uniqueIcons.length * styles.length * weights.length,
   styles,
   weights,

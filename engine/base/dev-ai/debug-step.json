@@ -1,0 +1,24 @@
+{
+  "name": "debug-step",
+  "pascal": "DebugStep",
+  "category": "dev-ai",
+  "label": "Debug Step",
+  "tags": [
+    "debug",
+    "step over",
+    "breakpoint",
+    "dev"
+  ],
+  "primaryParts": [
+    "arc"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [
+    "dot"
+  ],
+  "motion": "Execution pointer arcs cleanly over breakpoint",
+  "sound": "tick",
+  "soundFamily": "dev-ai"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "layers",
+  "pascal": "Layers",
+  "category": "ui",
+  "label": "Layers",
+  "tags": [
+    "layers",
+    "stack",
+    "design",
+    "ui"
+  ],
+  "primaryParts": [
+    "top"
+  ],
+  "accentParts": [
+    "stack"
+  ],
+  "fillableParts": [
+    "top"
+  ],
+  "motion": "Stacked layers separate briefly in elevation",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

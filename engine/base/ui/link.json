@@ -1,0 +1,22 @@
+{
+  "name": "link",
+  "pascal": "Link",
+  "category": "ui",
+  "label": "Link",
+  "tags": [
+    "link",
+    "url",
+    "chain",
+    "connect"
+  ],
+  "primaryParts": [
+    "left"
+  ],
+  "accentParts": [
+    "right"
+  ],
+  "fillableParts": [],
+  "motion": "Chain links interlock with a crisp snap",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

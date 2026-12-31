@@ -1,0 +1,24 @@
+{
+  "name": "battery",
+  "pascal": "Battery",
+  "category": "ui",
+  "label": "Battery",
+  "tags": [
+    "battery",
+    "power",
+    "charge",
+    "energy"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "tip"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Battery charge bar fills cleanly",
+  "sound": "zip",
+  "soundFamily": "ui"
+}

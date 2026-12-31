@@ -1,0 +1,24 @@
+{
+  "name": "receipt",
+  "pascal": "Receipt",
+  "category": "commerce-finance",
+  "label": "Receipt",
+  "tags": [
+    "receipt",
+    "bill",
+    "order",
+    "invoice"
+  ],
+  "primaryParts": [
+    "paper"
+  ],
+  "accentParts": [
+    "lines"
+  ],
+  "fillableParts": [
+    "paper"
+  ],
+  "motion": "Printed receipt feeds cleanly upward",
+  "sound": "keyclick",
+  "soundFamily": "commerce-finance"
+}

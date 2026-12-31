@@ -1,0 +1,25 @@
+{
+  "name": "parol",
+  "pascal": "Parol",
+  "category": "filipino",
+  "label": "Parol",
+  "tags": [
+    "philippines",
+    "lantern",
+    "christmas",
+    "star",
+    "pasko"
+  ],
+  "primaryParts": [
+    "star"
+  ],
+  "accentParts": [
+    "tassels"
+  ],
+  "fillableParts": [
+    "star"
+  ],
+  "motion": "Christmas star lantern twinkles with swinging tassels",
+  "sound": "sparkle",
+  "soundFamily": "filipino"
+}

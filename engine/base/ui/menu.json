@@ -18,5 +18,6 @@
   ],
   "fillableParts": [],
   "motion": "Three menu lines slide in a staggered spring wave while the middle dot pops",
-  "soundFamily": "ui"
+  "soundFamily": "ui",
+  "sound": "tick"
 }

@@ -1,0 +1,24 @@
+{
+  "name": "pin",
+  "pascal": "Pin",
+  "category": "ui",
+  "label": "Pin",
+  "tags": [
+    "pin",
+    "tack",
+    "sticky",
+    "save"
+  ],
+  "primaryParts": [
+    "head"
+  ],
+  "accentParts": [
+    "needle"
+  ],
+  "fillableParts": [
+    "head"
+  ],
+  "motion": "Pushpin presses firmly into place",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

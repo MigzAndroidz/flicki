@@ -19,5 +19,6 @@
     "house"
   ],
   "motion": "House lifts gently with spring settle while the signature dot pings warmly",
-  "soundFamily": "ui"
+  "soundFamily": "ui",
+  "sound": "wood"
 }

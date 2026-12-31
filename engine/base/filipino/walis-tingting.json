@@ -1,0 +1,23 @@
+{
+  "name": "walis-tingting",
+  "pascal": "WalisTingting",
+  "category": "filipino",
+  "label": "Walis Tingting",
+  "tags": [
+    "philippines",
+    "broom",
+    "clean",
+    "home",
+    "craft"
+  ],
+  "primaryParts": [
+    "bristles"
+  ],
+  "accentParts": [
+    "bind"
+  ],
+  "fillableParts": [],
+  "motion": "Palm midrib broom sweeps briskly left and right",
+  "sound": "swoosh",
+  "soundFamily": "filipino"
+}

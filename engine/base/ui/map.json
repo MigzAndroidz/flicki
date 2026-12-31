@@ -1,0 +1,22 @@
+{
+  "name": "map",
+  "pascal": "Map",
+  "category": "ui",
+  "label": "Map",
+  "tags": [
+    "map",
+    "navigation",
+    "travel",
+    "directions"
+  ],
+  "primaryParts": [
+    "panels"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "panels"
+  ],
+  "motion": "Folded map panels open slightly",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

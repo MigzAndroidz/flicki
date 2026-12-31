@@ -17,5 +17,6 @@
     "heart"
   ],
   "motion": "Double lub-dub heartbeat pulse with a gentle highlight ping",
-  "soundFamily": "ui"
+  "soundFamily": "ui",
+  "sound": "thump"
 }

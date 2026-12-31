@@ -20,5 +20,6 @@
     "cube"
   ],
   "motion": "Isometric cube tilts slightly while the center vector node pings outward",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "ping"
 }

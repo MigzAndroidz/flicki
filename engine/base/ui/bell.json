@@ -19,5 +19,6 @@
     "body"
   ],
   "motion": "Bell rings with a damped pendulum swing while the clapper lags naturally",
-  "soundFamily": "ui"
+  "soundFamily": "ui",
+  "sound": "bell"
 }

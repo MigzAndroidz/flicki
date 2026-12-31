@@ -1,0 +1,23 @@
+{
+  "name": "flame",
+  "pascal": "Flame",
+  "category": "weather-nature",
+  "label": "Flame",
+  "tags": [
+    "fire",
+    "flame",
+    "hot",
+    "trending",
+    "energy"
+  ],
+  "primaryParts": [
+    "outer"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "outer"
+  ],
+  "motion": "Flame tongue flickers lively upward",
+  "sound": "whoosh",
+  "soundFamily": "weather-nature"
+}

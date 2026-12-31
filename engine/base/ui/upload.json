@@ -1,0 +1,22 @@
+{
+  "name": "upload",
+  "pascal": "Upload",
+  "category": "ui",
+  "label": "Upload",
+  "tags": [
+    "upload",
+    "export",
+    "send",
+    "share"
+  ],
+  "primaryParts": [
+    "tray"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [],
+  "motion": "Upload arrow springs upward out of tray",
+  "sound": "whoosh",
+  "soundFamily": "ui"
+}

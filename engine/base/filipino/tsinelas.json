@@ -1,0 +1,25 @@
+{
+  "name": "tsinelas",
+  "pascal": "Tsinelas",
+  "category": "filipino",
+  "label": "Tsinelas",
+  "tags": [
+    "philippines",
+    "slippers",
+    "flip flops",
+    "beach",
+    "casual"
+  ],
+  "primaryParts": [
+    "sole"
+  ],
+  "accentParts": [
+    "strap"
+  ],
+  "fillableParts": [
+    "sole"
+  ],
+  "motion": "Slipper sole taps crisply",
+  "sound": "snap",
+  "soundFamily": "filipino"
+}

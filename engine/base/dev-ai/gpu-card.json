@@ -1,0 +1,26 @@
+{
+  "name": "gpu-card",
+  "pascal": "GpuCard",
+  "category": "dev-ai",
+  "label": "GPU Card",
+  "tags": [
+    "gpu",
+    "compute",
+    "cuda",
+    "hardware",
+    "ai"
+  ],
+  "primaryParts": [
+    "shroud"
+  ],
+  "accentParts": [
+    "fans"
+  ],
+  "fillableParts": [
+    "shroud",
+    "fans"
+  ],
+  "motion": "Dual GPU cooling fans spin inside the card shroud",
+  "sound": "zip",
+  "soundFamily": "dev-ai"
+}

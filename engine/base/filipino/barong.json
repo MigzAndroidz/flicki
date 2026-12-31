@@ -1,0 +1,25 @@
+{
+  "name": "barong",
+  "pascal": "Barong",
+  "category": "filipino",
+  "label": "Barong",
+  "tags": [
+    "philippines",
+    "formal",
+    "shirt",
+    "heritage",
+    "fashion"
+  ],
+  "primaryParts": [
+    "shirt"
+  ],
+  "accentParts": [
+    "embroidery"
+  ],
+  "fillableParts": [
+    "shirt"
+  ],
+  "motion": "Embroidered barong collar and placket shimmer",
+  "sound": "swoosh",
+  "soundFamily": "filipino"
+}

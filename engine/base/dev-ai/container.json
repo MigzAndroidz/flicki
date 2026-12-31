@@ -1,0 +1,25 @@
+{
+  "name": "container",
+  "pascal": "Container",
+  "category": "dev-ai",
+  "label": "Container",
+  "tags": [
+    "docker",
+    "container",
+    "devops",
+    "box",
+    "cloud"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "bars"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Container blocks stack neatly inside shipping frame",
+  "sound": "wood",
+  "soundFamily": "dev-ai"
+}

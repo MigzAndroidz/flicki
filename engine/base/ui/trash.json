@@ -1,0 +1,24 @@
+{
+  "name": "trash",
+  "pascal": "Trash",
+  "category": "ui",
+  "label": "Trash",
+  "tags": [
+    "trash",
+    "delete",
+    "remove",
+    "bin"
+  ],
+  "primaryParts": [
+    "bin"
+  ],
+  "accentParts": [
+    "lid"
+  ],
+  "fillableParts": [
+    "bin"
+  ],
+  "motion": "Trash lid lifts slightly before snapping shut",
+  "sound": "crumple",
+  "soundFamily": "ui"
+}

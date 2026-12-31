@@ -1,0 +1,25 @@
+{
+  "name": "metrics-pulse",
+  "pascal": "MetricsPulse",
+  "category": "dev-ai",
+  "label": "Metrics Pulse",
+  "tags": [
+    "metrics",
+    "telemetry",
+    "activity",
+    "health",
+    "monitor"
+  ],
+  "primaryParts": [
+    "pulse"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [
+    "dot"
+  ],
+  "motion": "Telemetry waveform sweeps briskly across",
+  "sound": "ping",
+  "soundFamily": "dev-ai"
+}

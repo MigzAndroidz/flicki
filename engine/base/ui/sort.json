@@ -1,0 +1,22 @@
+{
+  "name": "sort",
+  "pascal": "Sort",
+  "category": "ui",
+  "label": "Sort",
+  "tags": [
+    "sort",
+    "order",
+    "ascending",
+    "descending"
+  ],
+  "primaryParts": [
+    "up"
+  ],
+  "accentParts": [
+    "down"
+  ],
+  "fillableParts": [],
+  "motion": "Up and down sort arrows swap gently",
+  "sound": "zip",
+  "soundFamily": "ui"
+}

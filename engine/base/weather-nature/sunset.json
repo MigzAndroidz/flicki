@@ -1,0 +1,24 @@
+{
+  "name": "sunset",
+  "pascal": "Sunset",
+  "category": "weather-nature",
+  "label": "Sunset",
+  "tags": [
+    "sunset",
+    "dusk",
+    "evening",
+    "horizon"
+  ],
+  "primaryParts": [
+    "sun"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [
+    "sun"
+  ],
+  "motion": "Evening sun dips gently toward the horizon",
+  "sound": "chime",
+  "soundFamily": "weather-nature"
+}

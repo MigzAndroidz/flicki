@@ -1,0 +1,24 @@
+{
+  "name": "sliders",
+  "pascal": "Sliders",
+  "category": "ui",
+  "label": "Sliders",
+  "tags": [
+    "sliders",
+    "controls",
+    "preferences",
+    "equalizer"
+  ],
+  "primaryParts": [
+    "rails"
+  ],
+  "accentParts": [
+    "knobs"
+  ],
+  "fillableParts": [
+    "knobs"
+  ],
+  "motion": "Control knobs glide along horizontal rails",
+  "sound": "zip",
+  "soundFamily": "ui"
+}

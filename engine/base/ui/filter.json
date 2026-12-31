@@ -1,0 +1,22 @@
+{
+  "name": "filter",
+  "pascal": "Filter",
+  "category": "ui",
+  "label": "Filter",
+  "tags": [
+    "filter",
+    "funnel",
+    "refine",
+    "query"
+  ],
+  "primaryParts": [
+    "funnel"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "funnel"
+  ],
+  "motion": "Funnel narrows smoothly to focus results",
+  "sound": "zip",
+  "soundFamily": "ui"
+}

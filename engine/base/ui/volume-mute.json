@@ -1,0 +1,24 @@
+{
+  "name": "volume-mute",
+  "pascal": "VolumeMute",
+  "category": "ui",
+  "label": "Volume Mute",
+  "tags": [
+    "mute",
+    "silent",
+    "sound off",
+    "speaker"
+  ],
+  "primaryParts": [
+    "speaker"
+  ],
+  "accentParts": [
+    "cross"
+  ],
+  "fillableParts": [
+    "speaker"
+  ],
+  "motion": "Cross marks crisply beside muted speaker",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

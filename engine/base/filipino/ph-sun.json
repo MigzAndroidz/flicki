@@ -19,6 +19,7 @@
   "fillableParts": [
     "core"
   ],
-  "motion": "Eight Philippine sun rays rotate 45° and pulse outward while the core breathes",
-  "soundFamily": "filipino"
+  "motion": "Eight Philippine sun rays rotate 45\u00b0 and pulse outward while the core breathes",
+  "soundFamily": "filipino",
+  "sound": "sparkle"
 }

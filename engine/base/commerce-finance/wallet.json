@@ -1,0 +1,25 @@
+{
+  "name": "wallet",
+  "pascal": "Wallet",
+  "category": "commerce-finance",
+  "label": "Wallet",
+  "tags": [
+    "wallet",
+    "cash",
+    "money",
+    "finance"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "clasp"
+  ],
+  "fillableParts": [
+    "body",
+    "clasp"
+  ],
+  "motion": "Wallet clasp opens slightly with coin clink",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

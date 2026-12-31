@@ -17,5 +17,6 @@
   ],
   "fillableParts": [],
   "motion": "Checkmark stroke draws itself smoothly with a celebratory dot pop",
-  "soundFamily": "ui"
+  "soundFamily": "ui",
+  "sound": "chime"
 }

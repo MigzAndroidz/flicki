@@ -1,0 +1,26 @@
+{
+  "name": "ai-model",
+  "pascal": "AiModel",
+  "category": "dev-ai",
+  "label": "AI Model",
+  "tags": [
+    "ai",
+    "model",
+    "cube",
+    "weights",
+    "machine learning"
+  ],
+  "primaryParts": [
+    "cube"
+  ],
+  "accentParts": [
+    "core"
+  ],
+  "fillableParts": [
+    "cube",
+    "core"
+  ],
+  "motion": "Isometric model cube pulses with inner core",
+  "sound": "sparkle",
+  "soundFamily": "dev-ai"
+}

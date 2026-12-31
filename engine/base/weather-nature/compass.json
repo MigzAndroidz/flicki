@@ -1,0 +1,25 @@
+{
+  "name": "compass",
+  "pascal": "Compass",
+  "category": "weather-nature",
+  "label": "Compass",
+  "tags": [
+    "compass",
+    "explore",
+    "direction",
+    "navigate"
+  ],
+  "primaryParts": [
+    "ring"
+  ],
+  "accentParts": [
+    "needle"
+  ],
+  "fillableParts": [
+    "ring",
+    "needle"
+  ],
+  "motion": "Compass needle swings cleanly to true north",
+  "sound": "tick",
+  "soundFamily": "weather-nature"
+}

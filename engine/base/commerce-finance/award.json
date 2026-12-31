@@ -1,0 +1,25 @@
+{
+  "name": "award",
+  "pascal": "Award",
+  "category": "commerce-finance",
+  "label": "Award",
+  "tags": [
+    "award",
+    "medal",
+    "badge",
+    "winner",
+    "achievement"
+  ],
+  "primaryParts": [
+    "medal"
+  ],
+  "accentParts": [
+    "ribbons"
+  ],
+  "fillableParts": [
+    "medal"
+  ],
+  "motion": "Award medallion shines above twin ribbons",
+  "sound": "chime",
+  "soundFamily": "commerce-finance"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "carabao",
+  "pascal": "Carabao",
+  "category": "filipino",
+  "label": "Carabao",
+  "tags": [
+    "philippines",
+    "kalabaw",
+    "animal",
+    "farm",
+    "heritage"
+  ],
+  "primaryParts": [
+    "head"
+  ],
+  "accentParts": [
+    "horns"
+  ],
+  "fillableParts": [
+    "head"
+  ],
+  "motion": "Carabao nods head with sweeping curved horns",
+  "sound": "drum",
+  "soundFamily": "filipino"
+}

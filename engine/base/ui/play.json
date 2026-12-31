@@ -1,0 +1,23 @@
+{
+  "name": "play",
+  "pascal": "Play",
+  "category": "ui",
+  "label": "Play",
+  "tags": [
+    "play",
+    "start",
+    "video",
+    "audio",
+    "media"
+  ],
+  "primaryParts": [
+    "triangle"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "triangle"
+  ],
+  "motion": "Play triangle nudges crisply forward",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

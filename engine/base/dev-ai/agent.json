@@ -21,5 +21,6 @@
     "head"
   ],
   "motion": "Antenna wiggles with spring bounce, head tilts warmly, and visor eyes blink",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "sparkle"
 }

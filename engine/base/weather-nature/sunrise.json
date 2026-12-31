@@ -1,0 +1,24 @@
+{
+  "name": "sunrise",
+  "pascal": "Sunrise",
+  "category": "weather-nature",
+  "label": "Sunrise",
+  "tags": [
+    "sunrise",
+    "morning",
+    "dawn",
+    "horizon"
+  ],
+  "primaryParts": [
+    "sun"
+  ],
+  "accentParts": [
+    "rays"
+  ],
+  "fillableParts": [
+    "sun"
+  ],
+  "motion": "Sun rises smoothly above horizon line",
+  "sound": "sparkle",
+  "soundFamily": "weather-nature"
+}

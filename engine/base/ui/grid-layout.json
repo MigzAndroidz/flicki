@@ -1,0 +1,22 @@
+{
+  "name": "grid-layout",
+  "pascal": "GridLayout",
+  "category": "ui",
+  "label": "Grid Layout",
+  "tags": [
+    "grid",
+    "dashboard",
+    "tiles",
+    "layout"
+  ],
+  "primaryParts": [
+    "cells"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "cells"
+  ],
+  "motion": "Four grid tiles pop into crisp alignment",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

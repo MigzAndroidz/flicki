@@ -1,0 +1,25 @@
+{
+  "name": "server",
+  "pascal": "Server",
+  "category": "dev-ai",
+  "label": "Server",
+  "tags": [
+    "server",
+    "rack",
+    "infrastructure",
+    "hosting",
+    "backend"
+  ],
+  "primaryParts": [
+    "rack"
+  ],
+  "accentParts": [
+    "leds"
+  ],
+  "fillableParts": [
+    "rack"
+  ],
+  "motion": "Server rack status LEDs blink cleanly",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}

@@ -22,5 +22,6 @@
     "counter"
   ],
   "motion": "Striped awning bounces open while the counter window pops warmly",
-  "soundFamily": "filipino"
+  "soundFamily": "filipino",
+  "sound": "bell"
 }

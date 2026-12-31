@@ -6,9 +6,9 @@
 
 **Free, open source animated icons for devs. Made in the Philippines.**
 
-Flicki is a developer icon library built around a deterministic Style Engine. Every canonical 24x24 base icon compiles into **10 visual styles** and **10 stroke weights** while preserving named `<g data-part="...">` groups for spring physics animations and optional Web Audio micro sounds.
+Flicki is a developer icon library built around a deterministic Style Engine. Every canonical 24x24 base icon compiles into **10 visual styles** and **10 stroke weights** while preserving named `<g data-part="...">` groups for spring physics animations and 24 tailored per icon Web Audio synthesized sounds (off by default, under 350ms).
 
-**40 base icons x 10 styles x 10 weights = 4,000 icons today** (scaling to **2,500 base = 250,000 icons**).
+**200 base icons x 10 styles x 10 weights = 20,000 icons today** (scaling to **2,500 base = 250,000 icons**).
 
 ![Flicki 10 Styles and Weight Ramp](docs/styles-preview.png)
 
@@ -22,9 +22,9 @@ Flicki is a developer icon library built around a deterministic Style Engine. Ev
 
 ## What Is Included
 
-* **40 Base Icons** across 3 categories: **Filipino** (12), **Dev & AI** (14), and **General UI** (14)
+* **200 Base Icons** across 5 categories: **Filipino** (36), **Dev & AI** (46), **General UI** (70), **Weather & Nature** (24), and **Commerce & Finance** (24)
 * **8 Glossy 3D Hero Icons** (512x512 PNGs in `assets/3d/`)
-* **Deterministic Style Engine** (`engine/`) that validates base icons and compiles 4,000 SVGs in ~320 ms
+* **Deterministic Style Engine** (`engine/`) that validates base icons and compiles 20,000 SVGs in ~1.6 s
 * **Tree Shakeable React Package** (`packages/react/`, `flicki-react`) with zero runtime dependencies, spring physics, Filipino sun yellow flick burst, and Web Audio micro sounds
 
 ## The 10 Styles

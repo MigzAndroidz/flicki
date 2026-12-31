@@ -1,0 +1,25 @@
+{
+  "name": "users",
+  "pascal": "Users",
+  "category": "ui",
+  "label": "Users",
+  "tags": [
+    "users",
+    "team",
+    "group",
+    "people",
+    "community"
+  ],
+  "primaryParts": [
+    "main"
+  ],
+  "accentParts": [
+    "second"
+  ],
+  "fillableParts": [
+    "main"
+  ],
+  "motion": "Team avatars pop gently in unison",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

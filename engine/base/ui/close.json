@@ -16,6 +16,7 @@
     "dot"
   ],
   "fillableParts": [],
-  "motion": "Diagonal X snaps with a quick 90° pinch twist and spring settle",
-  "soundFamily": "ui"
+  "motion": "Diagonal X snaps with a quick 90\u00b0 pinch twist and spring settle",
+  "soundFamily": "ui",
+  "sound": "pop"
 }

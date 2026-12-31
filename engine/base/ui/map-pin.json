@@ -1,0 +1,26 @@
+{
+  "name": "map-pin",
+  "pascal": "MapPin",
+  "category": "ui",
+  "label": "Map Pin",
+  "tags": [
+    "location",
+    "pin",
+    "map",
+    "place",
+    "gps"
+  ],
+  "primaryParts": [
+    "pin"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [
+    "pin",
+    "dot"
+  ],
+  "motion": "Location pin drops with a crisp bounce",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

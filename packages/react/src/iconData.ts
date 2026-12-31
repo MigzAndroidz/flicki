@@ -1,5 +1,6 @@
 import type { PartMotionSpec } from "./spring";
 import type { SoundSpec } from "./sound";
+import type { CategoryName } from "./generatedStyleEngine";
 
 export type SvgElSpec = [string, Record<string, string | number>];
 export interface PartSpec {
@@ -8,10 +9,11 @@ export interface PartSpec {
   fill: SvgElSpec[];
 }
 export interface IconDefinition {
-  category: "filipino" | "dev-ai" | "ui";
+  category: CategoryName;
   name: string;
   pascal: string;
   label: string;
+  tags?: string[];
   motionDesc: string;
   sound: SoundSpec;
   motions: PartMotionSpec[];
@@ -21,637 +23,88 @@ export interface IconDefinition {
 export const ICON_DEFINITIONS: IconDefinition[] = [
   {
     "category": "filipino",
-    "name": "jeepney",
-    "pascal": "Jeepney",
-    "label": "Jeepney",
-    "motionDesc": "Cab bounces on suspension while driving forward and headlights flash",
-    "sound": {
-      "family": "filipino",
-      "pitch": 330,
-      "panStart": -0.35,
-      "panEnd": 0.35,
-      "duration": 0.22,
-      "interval": 1.25
-    },
-    "motions": [
-      {
-        "part": "cab",
-        "kind": "launch",
-        "amount": 2.2,
-        "amountY": -1.4,
-        "duration": 480,
-        "spring": {
-          "stiffness": 320,
-          "damping": 13
-        }
-      },
-      {
-        "part": "lights",
-        "kind": "blink",
-        "duration": 360,
-        "delay": 40
-      },
-      {
-        "part": "wheels",
-        "kind": "translateX",
-        "amount": 2.2,
-        "duration": 480,
-        "spring": {
-          "stiffness": 320,
-          "damping": 13
-        }
-      }
+    "name": "bagyo",
+    "pascal": "Bagyo",
+    "label": "Bagyo",
+    "tags": [
+      "philippines",
+      "weather",
+      "typhoon",
+      "storm",
+      "wind"
     ],
-    "parts": [
-      {
-        "part": "cab",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M12 3.25V5"
-            }
-          ],
-          [
-            "rect",
-            {
-              "x": 5,
-              "y": 5,
-              "width": 14,
-              "height": 13,
-              "rx": 2.5
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M5 11h14"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 5v6"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M3 8.5v2.5h2"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M21 8.5v2.5h-2"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.5 13.75h5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.5 15.75h5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M4 18h16"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12 3.25V5"
-            }
-          ],
-          [
-            "rect",
-            {
-              "x": 5,
-              "y": 5,
-              "width": 14,
-              "height": 13,
-              "rx": 2.5,
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M5 11h14"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 5v6"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M3 8.5v2.5h2"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M21 8.5v2.5h-2"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.5 13.75h5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.5 15.75h5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M4 18h16"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "lights",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 7.5,
-              "cy": 14.75,
-              "r": 0.9
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 16.5,
-              "cy": 14.75,
-              "r": 0.9
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 7.5,
-              "cy": 14.75,
-              "r": 1.1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 16.5,
-              "cy": 14.75,
-              "r": 1.1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "wheels",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M7 18v2.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M17 18v2.5"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M7 18v2.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M17 18v2.5"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "filipino",
-    "name": "tricycle",
-    "pascal": "Tricycle",
-    "label": "Tricycle",
-    "motionDesc": "Both wheels spin while the sidecar canopy tilts and bounces forward",
+    "motionDesc": "Typhoon spiral swirls 360° with an energetic wind-gust pulse",
     "sound": {
-      "family": "filipino",
-      "pitch": 370,
-      "panStart": -0.3,
-      "panEnd": 0.35,
-      "duration": 0.2,
-      "interval": 1.2
+      "preset": "rain",
+      "family": "filipino"
     },
     "motions": [
       {
-        "part": "body",
-        "kind": "launch",
-        "amount": 1.8,
-        "amountY": -1.1,
-        "duration": 460
-      },
-      {
-        "part": "wheel-l",
-        "kind": "spin",
-        "amount": 360,
-        "origin": "center",
-        "duration": 520
-      },
-      {
-        "part": "wheel-r",
-        "kind": "spin",
-        "amount": 360,
-        "origin": "center",
-        "duration": 520
-      }
-    ],
-    "parts": [
-      {
-        "part": "body",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M4 7h10a2 2 0 0 1 2 2v1H4V7z"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M5 10v6h9v-6"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M16 10l2.5 1 1.5 5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M17 8.5l2.5-.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.75 17.5h6.25"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M4 7h10a2 2 0 0 1 2 2v1H4V7z",
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M5 10v6h9v-6",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M16 10l2.5 1 1.5 5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M17 8.5l2.5-.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.75 17.5h6.25"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "wheel-l",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 7.5,
-              "cy": 17.5,
-              "r": 2.25
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 7.5,
-              "cy": 17.5,
-              "r": 2.25,
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "wheel-r",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 18.25,
-              "cy": 17.5,
-              "r": 2.25
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 18.25,
-              "cy": 17.5,
-              "r": 2.25,
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "filipino",
-    "name": "peso-sign",
-    "pascal": "PesoSign",
-    "label": "Peso Sign",
-    "motionDesc": "Double horizontal peso bars sweep across with spring overshoot while the P pops",
-    "sound": {
-      "family": "filipino",
-      "pitch": 587,
-      "panStart": -0.25,
-      "panEnd": 0.25,
-      "duration": 0.2,
-      "interval": 1.33
-    },
-    "motions": [
-      {
-        "part": "stem",
+        "part": "swirl",
         "kind": "scalePulse",
-        "amount": 0.14,
-        "duration": 420
-      },
-      {
-        "part": "bars",
-        "kind": "translateX",
-        "amount": 2.2,
-        "duration": 440,
-        "delay": 40
-      }
-    ],
-    "parts": [
-      {
-        "part": "stem",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M7.5 20V4h5a4.5 4.5 0 0 1 0 9h-5"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "rect",
-            {
-              "x": 3,
-              "y": 3,
-              "width": 18,
-              "height": 18,
-              "rx": 4,
-              "fill": "currentColor",
-              "fillOpacity": "0.18",
-              "stroke": "none"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M8.5 18.5V5.5h4a3.75 3.75 0 0 1 0 7.5h-4"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "bars",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M4.5 7.25h13.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M4.5 10.25h13.5"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M6 8.25h11"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M6 10.75h11"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "filipino",
-    "name": "sari-sari-store",
-    "pascal": "SariSariStore",
-    "label": "Sari-Sari Store",
-    "motionDesc": "Striped awning bounces open while the counter window pops warmly",
-    "sound": {
-      "family": "filipino",
-      "pitch": 440,
-      "panStart": -0.15,
-      "panEnd": 0.15,
-      "duration": 0.22,
-      "interval": 1.25
-    },
-    "motions": [
-      {
-        "part": "awning",
-        "kind": "translateY",
-        "amount": -1.6,
-        "duration": 440,
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
           "stiffness": 360,
-          "damping": 14
+          "damping": 16
         }
       },
       {
-        "part": "counter",
-        "kind": "scalePulse",
-        "amount": 0.14,
-        "duration": 420,
-        "delay": 70
+        "part": "eye",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
       {
-        "part": "awning",
+        "part": "swirl",
         "stroke": [
           [
             "path",
             {
-              "d": "M3 9.5L4.75 4.5h14.5L21 9.5H3z"
+              "d": "M12 9.25C12 5.5 15.5 3.75 19.5 4.75c-2.25 1.5-3 3.75-4.75 7.25"
             }
           ],
           [
             "path",
             {
-              "d": "M8.25 4.5L7.5 9.5"
+              "d": "M12 14.75C12 18.5 8.5 20.25 4.5 19.25c2.25-1.5 3-3.75 4.75-7.25"
             }
           ],
           [
             "path",
             {
-              "d": "M12 4.5v5"
+              "d": "M5.5 9.5A7.25 7.25 0 0 1 11 4.75"
             }
           ],
           [
             "path",
             {
-              "d": "M15.75 4.5l.75 5"
+              "d": "M18.5 14.5A7.25 7.25 0 0 1 13 19.25"
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M3 9.5L4.75 4.5h14.5L21 9.5H3z",
-              "fill": "currentColor"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
-        "part": "store",
+        "part": "eye",
         "stroke": [
           [
-            "path",
+            "circle",
             {
-              "d": "M4.5 9.5V20h15V9.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M6 16.5h12"
+              "cx": 12,
+              "cy": 12,
+              "r": 2.75
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M4.5 9.5V20h15V9.5",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M6 16.5h12"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "counter",
-        "stroke": [
-          [
-            "rect",
-            {
-              "x": 7.5,
-              "y": 12.5,
-              "width": 9,
-              "height": 4,
-              "rx": 1
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "rect",
-            {
-              "x": 7.5,
-              "y": 12.5,
-              "width": 9,
-              "height": 4,
-              "rx": 1,
-              "fill": "currentColor",
-              "fillOpacity": "0.24"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
@@ -660,32 +113,39 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "bahay-kubo",
     "pascal": "BahayKubo",
     "label": "Bahay Kubo",
+    "tags": [
+      "philippines",
+      "house",
+      "hut",
+      "heritage",
+      "home"
+    ],
     "motionDesc": "Thatched roof lifts and settles gently over the stilted hut",
     "sound": {
-      "family": "filipino",
-      "pitch": 392,
-      "panStart": 0,
-      "panEnd": 0,
-      "duration": 0.24,
-      "interval": 1.5
+      "preset": "wood",
+      "family": "filipino"
     },
     "motions": [
       {
         "part": "roof",
-        "kind": "translateY",
-        "amount": -1.8,
-        "duration": 480,
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 300,
-          "damping": 14
+          "stiffness": 360,
+          "damping": 16
         }
       },
       {
         "part": "hut",
-        "kind": "scalePulse",
-        "amount": 0.08,
-        "duration": 420,
-        "delay": 60
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -699,15 +159,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M3 11.5L12 4l9 7.5H3z",
-              "fill": "currentColor"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "hut",
@@ -723,34 +175,13 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             {
               "x": 10,
               "y": 13.5,
-              "width": 4,
+              "width": "4",
               "height": 3.5,
               "rx": 0.5
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M6 11.5V17h12v-5.5",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "rect",
-            {
-              "x": 10,
-              "y": 13.5,
-              "width": 4,
-              "height": 3.5,
-              "rx": 0.5,
-              "fill": "currentColor",
-              "fillOpacity": "0.24"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "stilts",
@@ -786,256 +217,259 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M6.75 17v3.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M10.5 17v3.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M13.5 17v3.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M17.25 17v3.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M4 20.5h16"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
   {
     "category": "filipino",
-    "name": "bagyo",
-    "pascal": "Bagyo",
-    "label": "Bagyo",
-    "motionDesc": "Typhoon spiral swirls 360° with an energetic wind-gust pulse",
+    "name": "balut",
+    "pascal": "Balut",
+    "label": "Balut",
+    "tags": [
+      "philippines",
+      "street food",
+      "egg",
+      "merienda"
+    ],
+    "motionDesc": "Egg wobbles gently on its small salt saucer",
     "sound": {
-      "family": "filipino",
-      "pitch": 294,
-      "panStart": -0.45,
-      "panEnd": 0.45,
-      "duration": 0.28,
-      "interval": 1.18
+      "preset": "wood",
+      "family": "filipino"
     },
     "motions": [
       {
-        "part": "swirl",
-        "kind": "spin",
-        "amount": 360,
-        "origin": "center",
-        "duration": 600,
+        "part": "egg",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 190,
+          "stiffness": 360,
           "damping": 16
         }
       },
       {
-        "part": "eye",
-        "kind": "scalePulse",
-        "amount": 0.22,
-        "duration": 460
-      }
-    ],
-    "parts": [
-      {
-        "part": "swirl",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M12 9.25C12 5.5 15.5 3.75 19.5 4.75c-2.25 1.5-3 3.75-4.75 7.25"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 14.75C12 18.5 8.5 20.25 4.5 19.25c2.25-1.5 3-3.75 4.75-7.25"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M5.5 9.5A7.25 7.25 0 0 1 11 4.75"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M18.5 14.5A7.25 7.25 0 0 1 13 19.25"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12 9.25C12 5.5 15.5 3.75 19.5 4.75c-2.25 1.5-3 3.75-4.75 7.25",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 14.75C12 18.5 8.5 20.25 4.5 19.25c2.25-1.5 3-3.75 4.75-7.25",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M5.5 9.5A7.25 7.25 0 0 1 11 4.75"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M18.5 14.5A7.25 7.25 0 0 1 13 19.25"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "eye",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 12,
-              "r": 2.75
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 12,
-              "r": 3,
-              "fill": "currentColor"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "filipino",
-    "name": "brownout",
-    "pascal": "Brownout",
-    "label": "Brownout",
-    "motionDesc": "Lightbulb flickers rapidly like a power dip, then the X pops with spring snap",
-    "sound": {
-      "family": "filipino",
-      "pitch": 415,
-      "panStart": 0.1,
-      "panEnd": -0.25,
-      "duration": 0.2,
-      "interval": 0.78
-    },
-    "motions": [
-      {
-        "part": "bulb",
-        "kind": "flicker",
-        "duration": 380
-      },
-      {
-        "part": "cross",
-        "kind": "scalePulse",
-        "amount": 0.32,
-        "delay": 160,
+        "part": "crack",
+        "kind": "translateY",
+        "amount": -1.4,
         "duration": 340,
+        "delay": 30,
         "spring": {
-          "stiffness": 460,
-          "damping": 14
+          "stiffness": 380,
+          "damping": 15
         }
       }
     ],
     "parts": [
       {
-        "part": "bulb",
+        "part": "egg",
         "stroke": [
           [
             "path",
             {
-              "d": "M8.5 14.75a5.5 5.5 0 1 1 7 0c-.65.6-1 1.4-1 2.25v.5h-5V17c0-.85-.35-1.65-1-2.25z"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.75 20.25h4.5"
+              "d": "M12 4c3.5 0 6 4.8 6 9a6 6 0 0 1-12 0c0-4.2 2.5-9 6-9Z"
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M8.5 14.75a5.5 5.5 0 1 1 7 0c-.65.6-1 1.4-1 2.25v.5h-5V17c0-.85-.35-1.65-1-2.25z",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.75 20.25h4.5"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
-        "part": "cross",
+        "part": "crack",
         "stroke": [
           [
             "path",
             {
-              "d": "M10 8.5l4 4"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M14 8.5l-4 4"
+              "d": "M7.5 11l2.5 1.5 2-1.5 2.5 1.5 2-1"
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "bangka",
+    "pascal": "Bangka",
+    "label": "Bangka",
+    "tags": [
+      "philippines",
+      "boat",
+      "outrigger",
+      "sea",
+      "island"
+    ],
+    "motionDesc": "Outrigger hull rocks gently over waves",
+    "sound": {
+      "preset": "water",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "hull",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "sail",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "hull",
+        "stroke": [
           [
             "path",
             {
-              "d": "M10 8.5l4 4"
+              "d": "M4 14h16l-2 4H6l-2-4Z"
             }
           ],
           [
             "path",
             {
-              "d": "M14 8.5l-4 4"
+              "d": "M12 6v8"
             }
           ]
-        ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "sail",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 6l5 6h-5V6Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "waves",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 20c2-1 4 1 6 0s4 1 6 0 4 1 6 0"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "banig",
+    "pascal": "Banig",
+    "label": "Banig",
+    "tags": [
+      "philippines",
+      "woven",
+      "mat",
+      "craft",
+      "pattern"
+    ],
+    "motionDesc": "Woven mat frame shifts with crisp diagonal lattice",
+    "sound": {
+      "preset": "wood",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "mat",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "weave",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "mat",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 4,
+              "width": "16",
+              "height": 16,
+              "rx": 2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4 10h16"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4 14h16"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10 4v16"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 4v16"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "weave",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 7l3 3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 14l3 3"
+            }
+          ]
+        ],
+        "fill": []
       }
     ]
   },
@@ -1044,32 +478,39 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "barangay-hall",
     "pascal": "BarangayHall",
     "label": "Barangay Hall",
+    "tags": [
+      "philippines",
+      "civic",
+      "government",
+      "community",
+      "hall"
+    ],
     "motionDesc": "Flag on the rooftop flutters with spring oscillation while the hall stands proud",
     "sound": {
-      "family": "filipino",
-      "pitch": 494,
-      "panStart": -0.1,
-      "panEnd": 0.25,
-      "duration": 0.22,
-      "interval": 1.25
+      "preset": "bell",
+      "family": "filipino"
     },
     "motions": [
       {
         "part": "flag",
-        "kind": "pendulum",
-        "amount": 18,
-        "origin": "left center",
-        "duration": 520,
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 300,
-          "damping": 10
+          "stiffness": 360,
+          "damping": 16
         }
       },
       {
         "part": "hall",
         "kind": "translateY",
-        "amount": -0.8,
-        "duration": 380
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -1089,21 +530,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12 3v3"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 3h3.25l-.75 1.25.75 1.25H12",
-              "fill": "currentColor"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "hall",
@@ -1145,42 +572,694 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "barong",
+    "pascal": "Barong",
+    "label": "Barong",
+    "tags": [
+      "philippines",
+      "formal",
+      "shirt",
+      "heritage",
+      "fashion"
+    ],
+    "motionDesc": "Embroidered barong collar and placket shimmer",
+    "sound": {
+      "preset": "swoosh",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "shirt",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "embroidery",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "shirt",
+        "stroke": [
           [
             "path",
             {
-              "d": "M4 10l8-4 8 4H4z",
-              "fill": "currentColor"
+              "d": "M8 4l4 2 4-2 4 3-2 4-1.5-.8V20h-9v-9.8L6 11 4 7l4-3Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "embroidery",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 6v8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10 9.5h4"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "bilao",
+    "pascal": "Bilao",
+    "label": "Bilao",
+    "tags": [
+      "philippines",
+      "tray",
+      "bamboo",
+      "pancit",
+      "food"
+    ],
+    "motionDesc": "Woven bamboo bilao spins gently",
+    "sound": {
+      "preset": "wood",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "rim",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "weave",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "rim",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "weave",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 12h6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 9v6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "brownout",
+    "pascal": "Brownout",
+    "label": "Brownout",
+    "tags": [
+      "philippines",
+      "power",
+      "outage",
+      "bulb",
+      "electricity"
+    ],
+    "motionDesc": "Lightbulb flickers rapidly like a power dip, then the X pops with spring snap",
+    "sound": {
+      "preset": "buzz",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "bulb",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "cross",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "bulb",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8.5 14.75a5.5 5.5 0 1 1 7 0c-.65.6-1 1.4-1 2.25v.5h-5V17c0-.85-.35-1.65-1-2.25z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.75 20.25h4.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "cross",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10 8.5l4 4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 8.5l-4 4"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "carabao",
+    "pascal": "Carabao",
+    "label": "Carabao",
+    "tags": [
+      "philippines",
+      "kalabaw",
+      "animal",
+      "farm",
+      "heritage"
+    ],
+    "motionDesc": "Carabao nods head with sweeping curved horns",
+    "sound": {
+      "preset": "drum",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "horns",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "head",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "horns",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 8c0-3 3-4 5-2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M20 8c0-3-3-4-5-2"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "head",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8 9h8l1.5 6.5a5.5 5.5 0 0 1-11 0L8 9Z"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 10,
+              "cy": 13,
+              "r": 0.8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 14,
+              "cy": 13,
+              "r": 0.8
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10 17h4"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "e-wallet",
+    "pascal": "EWallet",
+    "label": "E-Wallet",
+    "tags": [
+      "philippines",
+      "fintech",
+      "wallet",
+      "payment",
+      "money"
+    ],
+    "motionDesc": "Wallet clasp slides open and snaps shut while the peso emblem pops",
+    "sound": {
+      "preset": "coin",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "wallet",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "clasp",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "wallet",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 3,
+              "y": 5,
+              "width": "18",
+              "height": 14,
+              "rx": 2.5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "clasp",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M15.5 10H21v4h-5.5a2 2 0 0 1 0-4z"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 17.75,
+              "cy": 12,
+              "r": 0.65,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "peso",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 15.25V9.25h2.5a1.6 1.6 0 0 1 0 3.2H7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6 10.85h4.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "halo-halo",
+    "pascal": "HaloHalo",
+    "label": "Halo Halo",
+    "tags": [
+      "philippines",
+      "dessert",
+      "shaved ice",
+      "merienda",
+      "food"
+    ],
+    "motionDesc": "Dessert glass jiggles with spoon and ube scoop",
+    "sound": {
+      "preset": "water",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "glass",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "scoop",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "glass",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 10h10l-1.5 9a2 2 0 0 1-2 1.8h-3a2 2 0 0 1-2-1.8L7 10Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8 14h8"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "scoop",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8 10a4 4 0 0 1 8 0H8Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 4l-2 6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "jeepney-stop",
+    "pascal": "JeepneyStop",
+    "label": "Jeepney Stop",
+    "tags": [
+      "philippines",
+      "para",
+      "sign",
+      "commute",
+      "street"
+    ],
+    "motionDesc": "Transit stop sign sways gently on its pole",
+    "sound": {
+      "preset": "honk",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "sign",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "pole",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "sign",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 5,
+              "y": 4,
+              "width": "14",
+              "height": 9,
+              "rx": 2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8.5 8.5h7"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "pole",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 13v8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 21h6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "jeepney",
+    "pascal": "Jeepney",
+    "label": "Jeepney",
+    "tags": [
+      "philippines",
+      "transport",
+      "commute",
+      "vehicle"
+    ],
+    "motionDesc": "Cab bounces on suspension while driving forward and headlights flash",
+    "sound": {
+      "preset": "honk",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "cab",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "lights",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cab",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3.25V5"
             }
           ],
           [
             "rect",
             {
-              "x": 5.5,
-              "y": 10,
-              "width": 13,
-              "height": 8,
-              "fill": "currentColor",
-              "fillOpacity": "0.18",
-              "stroke": "none"
+              "x": 5,
+              "y": 5,
+              "width": "14",
+              "height": 13,
+              "rx": 2.5
             }
           ],
           [
             "path",
             {
-              "d": "M6.5 10v8"
+              "d": "M5 11h14"
             }
           ],
           [
             "path",
             {
-              "d": "M12 10v8"
+              "d": "M12 5v6"
             }
           ],
           [
             "path",
             {
-              "d": "M17.5 10v8"
+              "d": "M3 8.5v2.5h2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M21 8.5v2.5h-2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 13.75h5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 15.75h5"
             }
           ],
           [
@@ -1188,14 +1267,960 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             {
               "d": "M4 18h16"
             }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "lights",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 7.5,
+              "cy": 14.75,
+              "r": 0.9
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 16.5,
+              "cy": 14.75,
+              "r": 0.9
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "wheels",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 18v2.5"
+            }
           ],
           [
             "path",
             {
-              "d": "M3 20.5h18"
+              "d": "M17 18v2.5"
             }
           ]
-        ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "kalesa",
+    "pascal": "Kalesa",
+    "label": "Kalesa",
+    "tags": [
+      "philippines",
+      "carriage",
+      "intramuros",
+      "heritage",
+      "transport"
+    ],
+    "motionDesc": "Carriage canopy bounces as spoked wheel rolls",
+    "sound": {
+      "preset": "honk",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "canopy",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "wheel",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "canopy",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 13V9a4 4 0 0 1 4-4h4v8H5Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13 11h6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17 9l2 2"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "wheel",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 10,
+              "cy": 16,
+              "r": 3.5
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 10,
+              "cy": 16,
+              "r": 0.8
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "kubo-lamp",
+    "pascal": "KuboLamp",
+    "label": "Kubo Lamp",
+    "tags": [
+      "philippines",
+      "gasera",
+      "lantern",
+      "light",
+      "warm"
+    ],
+    "motionDesc": "Warm lamp flame flickers inside glass chimney",
+    "sound": {
+      "preset": "sparkle",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "lamp",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "flame",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "lamp",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 6h6l1 7H8l1-7Z"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 7,
+              "y": 13,
+              "width": "10",
+              "height": 6,
+              "rx": 2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "flame",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 9.5,
+              "r": 1.2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 4h6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "mango",
+    "pascal": "Mango",
+    "label": "Mango",
+    "tags": [
+      "philippines",
+      "mangga",
+      "fruit",
+      "tropical",
+      "food"
+    ],
+    "motionDesc": "Mango fruit tilts playfully with leaf flutter",
+    "sound": {
+      "preset": "pop",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "fruit",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "leaf",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "fruit",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M14 6c3.8 0 5.5 3.5 4.2 7.8-1.1 3.7-4.5 6.2-8.2 6.2-2.6 0-4.2-1.8-3.8-4.4C6.8 11.4 9.8 6 14 6Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "leaf",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M13 6c0-2 1.5-3 3.5-3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13 6c-2-1-3.5-.5-4.5.8"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "monument",
+    "pascal": "Monument",
+    "label": "Monument",
+    "tags": [
+      "philippines",
+      "obelisk",
+      "landmark",
+      "heritage",
+      "plaza"
+    ],
+    "motionDesc": "Obelisk rises tall above stepped plaza base",
+    "sound": {
+      "preset": "drum",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "obelisk",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "base",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "obelisk",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10 16l1.2-11L12 3l.8 2L14 16h-4Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "base",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 6,
+              "y": 16,
+              "width": "12",
+              "height": 2.5,
+              "rx": 0.5
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 18.5,
+              "width": "16",
+              "height": 2.5,
+              "rx": 0.5
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "niyog",
+    "pascal": "Niyog",
+    "label": "Niyog",
+    "tags": [
+      "philippines",
+      "coconut",
+      "palm",
+      "tropical",
+      "nature"
+    ],
+    "motionDesc": "Palm fronds sway in a warm tropical breeze while coconuts bob lightly",
+    "sound": {
+      "preset": "wood",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "trunk",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "fronds",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "trunk",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M11.5 20.5c-.5-4 0-8 1.5-11.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7.5 20.5h8.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "fronds",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M13 9c-2-3-5.75-3.5-8.75-1.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13 9c-3-.5-5.75 1-7.25 4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13 9c2-3 5.25-3.5 7.25-1"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13 9c2.75 0 5.25 1.5 6.25 4.25"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "coconuts",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 11,
+              "cy": 11,
+              "r": 1.15
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 14.5,
+              "cy": 11.25,
+              "r": 1.15
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "palengke",
+    "pascal": "Palengke",
+    "label": "Palengke",
+    "tags": [
+      "philippines",
+      "market",
+      "stall",
+      "commerce",
+      "food"
+    ],
+    "motionDesc": "Market awning bounces over produce baskets",
+    "sound": {
+      "preset": "bell",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "stall",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "awning",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "stall",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 9h16v10H4V9Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 19v-5h6v5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "awning",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 9l2-4h14l2 4H3Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "parol",
+    "pascal": "Parol",
+    "label": "Parol",
+    "tags": [
+      "philippines",
+      "lantern",
+      "christmas",
+      "star",
+      "pasko"
+    ],
+    "motionDesc": "Christmas star lantern twinkles with swinging tassels",
+    "sound": {
+      "preset": "sparkle",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "star",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "tassels",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "star",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3l2.1 4.5 4.9.6-3.6 3.3.9 4.8L12 13.8 7.7 16.2l.9-4.8L5 8.1l4.9-.6L12 3Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "tassels",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 17.5v3.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 17.5v3.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "payong",
+    "pascal": "Payong",
+    "label": "Payong",
+    "tags": [
+      "philippines",
+      "umbrella",
+      "rain",
+      "sun",
+      "weather"
+    ],
+    "motionDesc": "Umbrella canopy pops open above curved handle",
+    "sound": {
+      "preset": "whoosh",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "canopy",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "handle",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "canopy",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 12a8 8 0 0 1 16 0H4Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "handle",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 4v14a2 2 0 0 1-4 0"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "peso-sign",
+    "pascal": "PesoSign",
+    "label": "Peso Sign",
+    "tags": [
+      "philippines",
+      "currency",
+      "money",
+      "finance",
+      "php"
+    ],
+    "motionDesc": "Double horizontal peso bars sweep across with spring overshoot while the P pops",
+    "sound": {
+      "preset": "coin",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "stem",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "bars",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "stem",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7.5 20V4h5a4.5 4.5 0 0 1 0 9h-5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "bars",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4.5 7.25h13.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4.5 10.25h13.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "ph-eagle",
+    "pascal": "PhEagle",
+    "label": "PH Eagle",
+    "tags": [
+      "philippines",
+      "haribon",
+      "bird",
+      "national",
+      "wildlife"
+    ],
+    "motionDesc": "Eagle crest and wings lift proudly",
+    "sound": {
+      "preset": "chirp",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "wings",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "crest",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "wings",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 10c3-2 6-1 9 2 3-3 6-4 9-2-2 4-5 6-9 7-4-1-7-3-9-7Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "crest",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10 7l2-3 2 3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 17v3"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "ph-sun",
+    "pascal": "PhSun",
+    "label": "PH Sun",
+    "tags": [
+      "philippines",
+      "sun",
+      "rays",
+      "weather",
+      "light"
+    ],
+    "motionDesc": "Eight Philippine sun rays rotate 45° and pulse outward while the core breathes",
+    "sound": {
+      "preset": "sparkle",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "core",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "rays",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "core",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 4
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "rays",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 2.5V5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 19v2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M2.5 12H5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M19 12h2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5.3 5.3l1.75 1.75"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16.95 16.95l1.75 1.75"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18.7 5.3l-1.75 1.75"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7.05 16.95L5.3 18.7"
+            }
+          ]
+        ],
+        "fill": []
       }
     ]
   },
@@ -1204,34 +2229,38 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "salakot",
     "pascal": "Salakot",
     "label": "Salakot",
+    "tags": [
+      "philippines",
+      "hat",
+      "culture",
+      "heritage"
+    ],
     "motionDesc": "Woven conical hat tips jauntily side to side as the chin cord sways",
     "sound": {
-      "family": "filipino",
-      "pitch": 466,
-      "panStart": -0.25,
-      "panEnd": 0.25,
-      "duration": 0.22,
-      "interval": 1.12
+      "preset": "wood",
+      "family": "filipino"
     },
     "motions": [
       {
         "part": "hat",
-        "kind": "pendulum",
-        "amount": -14,
-        "origin": "center bottom",
-        "duration": 520,
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 260,
-          "damping": 11
+          "stiffness": 360,
+          "damping": 16
         }
       },
       {
         "part": "cord",
-        "kind": "pendulum",
-        "amount": 18,
-        "origin": "center top",
-        "delay": 50,
-        "duration": 520
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -1269,34 +2298,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12 4.25V6"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M3 15.25L12 6l9 9.25c-2.75 2-6 3-9 3s-6.25-1-9-3z",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 6l-3.5 11.25"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 6l3.5 11.25"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "cord",
@@ -1308,467 +2310,1193 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M9.5 18.25c.75 1.4 1.6 2 2.5 2s1.75-.6 2.5-2"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
   {
     "category": "filipino",
-    "name": "niyog",
-    "pascal": "Niyog",
-    "label": "Niyog",
-    "motionDesc": "Palm fronds sway in a warm tropical breeze while coconuts bob lightly",
-    "sound": {
-      "family": "filipino",
-      "pitch": 350,
-      "panStart": -0.3,
-      "panEnd": 0.3,
-      "duration": 0.25,
-      "interval": 1.25
-    },
-    "motions": [
-      {
-        "part": "fronds",
-        "kind": "pendulum",
-        "amount": 14,
-        "origin": "center bottom",
-        "duration": 580,
-        "spring": {
-          "stiffness": 200,
-          "damping": 9
-        }
-      },
-      {
-        "part": "coconuts",
-        "kind": "translateY",
-        "amount": 1.1,
-        "delay": 70,
-        "duration": 420
-      }
+    "name": "sampaguita",
+    "pascal": "Sampaguita",
+    "label": "Sampaguita",
+    "tags": [
+      "philippines",
+      "flower",
+      "national",
+      "garland",
+      "bloom"
     ],
-    "parts": [
-      {
-        "part": "trunk",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M11.5 20.5c-.5-4 0-8 1.5-11.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M7.5 20.5h8.5"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M11.5 20.5c-.5-4 0-8 1.5-11.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M7.5 20.5h8.5"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "fronds",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M13 9c-2-3-5.75-3.5-8.75-1.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M13 9c-3-.5-5.75 1-7.25 4"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M13 9c2-3 5.25-3.5 7.25-1"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M13 9c2.75 0 5.25 1.5 6.25 4.25"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M13 9c-2-3-5.75-3.5-8.75-1.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M13 9c-3-.5-5.75 1-7.25 4"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M13 9c2-3 5.25-3.5 7.25-1"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M13 9c2.75 0 5.25 1.5 6.25 4.25"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "coconuts",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 11,
-              "cy": 11,
-              "r": 1.15
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 14.5,
-              "cy": 11.25,
-              "r": 1.15
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 11,
-              "cy": 11,
-              "r": 1.3,
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 14.5,
-              "cy": 11.25,
-              "r": 1.3,
-              "fill": "currentColor"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "filipino",
-    "name": "ph-sun",
-    "pascal": "PhSun",
-    "label": "PH Sun",
-    "motionDesc": "Eight Philippine sun rays rotate 45° and pulse outward while the core breathes",
+    "motionDesc": "Petals bloom outward softly around the center",
     "sound": {
-      "family": "filipino",
-      "pitch": 523,
-      "panStart": 0,
-      "panEnd": 0,
-      "duration": 0.26,
-      "interval": 1.5
+      "preset": "chirp",
+      "family": "filipino"
     },
     "motions": [
       {
-        "part": "rays",
-        "kind": "rotate",
-        "amount": 45,
-        "origin": "center",
-        "duration": 540,
-        "spring": {
-          "stiffness": 260,
-          "damping": 14
-        }
-      },
-      {
-        "part": "core",
+        "part": "petals",
         "kind": "scalePulse",
-        "amount": 0.2,
-        "duration": 480
-      }
-    ],
-    "parts": [
-      {
-        "part": "core",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 12,
-              "r": 4
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 12,
-              "r": 4.25,
-              "fill": "currentColor"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "rays",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M12 2.5V5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 19v2.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M2.5 12H5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M19 12h2.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M5.3 5.3l1.75 1.75"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M16.95 16.95l1.75 1.75"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M18.7 5.3l-1.75 1.75"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M7.05 16.95L5.3 18.7"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12 2.5V5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 19v2.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M2.5 12H5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M19 12h2.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M5.3 5.3l1.75 1.75"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M16.95 16.95l1.75 1.75"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M18.7 5.3l-1.75 1.75"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M7.05 16.95L5.3 18.7"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "filipino",
-    "name": "e-wallet",
-    "pascal": "EWallet",
-    "label": "E-Wallet",
-    "motionDesc": "Wallet clasp slides open and snaps shut while the peso emblem pops",
-    "sound": {
-      "family": "filipino",
-      "pitch": 554,
-      "panStart": 0.3,
-      "panEnd": -0.15,
-      "duration": 0.19,
-      "interval": 1.25
-    },
-    "motions": [
-      {
-        "part": "clasp",
-        "kind": "translateX",
-        "amount": 2,
-        "duration": 420,
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 400,
+          "stiffness": 360,
           "damping": 16
         }
       },
       {
-        "part": "peso",
-        "kind": "scalePulse",
-        "amount": 0.18,
-        "delay": 60,
-        "duration": 380
+        "part": "core",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
       {
-        "part": "wallet",
+        "part": "petals",
         "stroke": [
           [
-            "rect",
+            "circle",
             {
-              "x": 3,
-              "y": 5,
-              "width": 18,
-              "height": 14,
-              "rx": 2.5
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "rect",
-            {
-              "x": 3,
-              "y": 5,
-              "width": 18,
-              "height": 14,
-              "rx": 2.5,
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "clasp",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M15.5 10H21v4h-5.5a2 2 0 0 1 0-4z"
+              "cx": 12,
+              "cy": 7.5,
+              "r": 2.8
             }
           ],
           [
             "circle",
             {
-              "cx": 17.75,
+              "cx": 16.2,
+              "cy": 10.8,
+              "r": 2.8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 14.6,
+              "cy": 15.8,
+              "r": 2.8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 9.4,
+              "cy": 15.8,
+              "r": 2.8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 7.8,
+              "cy": 10.8,
+              "r": 2.8
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "core",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
               "cy": 12,
-              "r": 0.65,
+              "r": 2.2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "sari-sari-store",
+    "pascal": "SariSariStore",
+    "label": "Sari-Sari Store",
+    "tags": [
+      "philippines",
+      "shop",
+      "retail",
+      "store",
+      "neighborhood"
+    ],
+    "motionDesc": "Striped awning bounces open while the counter window pops warmly",
+    "sound": {
+      "preset": "bell",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "awning",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "store",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "awning",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 9.5L4.75 4.5h14.5L21 9.5H3z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8.25 4.5L7.5 9.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 4.5v5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15.75 4.5l.75 5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "store",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4.5 9.5V20h15V9.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6 16.5h12"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "counter",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 7.5,
+              "y": 12.5,
+              "width": "9",
+              "height": 4,
+              "rx": 1
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "simbahan",
+    "pascal": "Simbahan",
+    "label": "Simbahan",
+    "tags": [
+      "philippines",
+      "church",
+      "heritage",
+      "bell tower",
+      "architecture"
+    ],
+    "motionDesc": "Church belfry chimes softly above arched doorway",
+    "sound": {
+      "preset": "bell",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "facade",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "cross",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "facade",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 20V11l7-5 7 5v9H5Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10 20v-5a2 2 0 0 1 4 0v5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "cross",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 2.5v3.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10.5 4h3"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "sorbetes-cart",
+    "pascal": "SorbetesCart",
+    "label": "Sorbetes Cart",
+    "tags": [
+      "philippines",
+      "ice cream",
+      "dirty ice cream",
+      "street",
+      "cart"
+    ],
+    "motionDesc": "Sorbetes cart rolls forward ringing its little bell",
+    "sound": {
+      "preset": "bell",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "cart",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "wheels",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cart",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 5,
+              "y": 9,
+              "width": "12",
+              "height": 7,
+              "rx": 1.5
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5 9l1.5-4h9L17 9"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17 11h3v2"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "wheels",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 8.5,
+              "cy": 18.5,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 14.5,
+              "cy": 18.5,
+              "r": 2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "tabo",
+    "pascal": "Tabo",
+    "label": "Tabo",
+    "tags": [
+      "philippines",
+      "dipper",
+      "bath",
+      "water",
+      "home"
+    ],
+    "motionDesc": "Water dipper tilts forward with splash drop",
+    "sound": {
+      "preset": "water",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "cup",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "handle",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cup",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 9h10v7a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V9Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "handle",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M15 11h5a1 1 0 0 1 0 2h-5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10 5.5c0 1.2 1 2 1 2s1-.8 1-2"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "tarsier",
+    "pascal": "Tarsier",
+    "label": "Tarsier",
+    "tags": [
+      "philippines",
+      "bohol",
+      "wildlife",
+      "animal",
+      "cute"
+    ],
+    "motionDesc": "Wide tarsier eyes blink curiously",
+    "sound": {
+      "preset": "chirp",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "head",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "eyes",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "head",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 13,
+              "r": 6
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6.5 9.5L4 7.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17.5 9.5L20 7.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "eyes",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 9.6,
+              "cy": 12.5,
+              "r": 1.9
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 14.4,
+              "cy": 12.5,
+              "r": 1.9
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "tricycle",
+    "pascal": "Tricycle",
+    "label": "Tricycle",
+    "tags": [
+      "philippines",
+      "transport",
+      "commute",
+      "sidecar"
+    ],
+    "motionDesc": "Both wheels spin while the sidecar canopy tilts and bounces forward",
+    "sound": {
+      "preset": "honk",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "wheel-l",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 7h10a2 2 0 0 1 2 2v1H4V7z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5 10v6h9v-6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16 10l2.5 1 1.5 5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17 8.5l2.5-.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.75 17.5h6.25"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "wheel-l",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 7.5,
+              "cy": 17.5,
+              "r": 2.25
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "wheel-r",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 18.25,
+              "cy": 17.5,
+              "r": 2.25
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "tsinelas",
+    "pascal": "Tsinelas",
+    "label": "Tsinelas",
+    "tags": [
+      "philippines",
+      "slippers",
+      "flip flops",
+      "beach",
+      "casual"
+    ],
+    "motionDesc": "Slipper sole taps crisply",
+    "sound": {
+      "preset": "snap",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "sole",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "strap",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "sole",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 7,
+              "y": 3.5,
+              "width": "10",
+              "height": 17,
+              "rx": 5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "strap",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8 11l4-3.5 4 3.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "vinta",
+    "pascal": "Vinta",
+    "label": "Vinta",
+    "tags": [
+      "philippines",
+      "mindanao",
+      "zamboanga",
+      "sail",
+      "boat"
+    ],
+    "motionDesc": "Colorful vinta sail catches the breeze over waves",
+    "sound": {
+      "preset": "water",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "sail",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "hull",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "sail",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 14L11 4h7l-3 10H6Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 7.5h7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8 11h7.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "hull",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 16h16l-2 3.5H6L4 16Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "walis-tingting",
+    "pascal": "WalisTingting",
+    "label": "Walis Tingting",
+    "tags": [
+      "philippines",
+      "broom",
+      "clean",
+      "home",
+      "craft"
+    ],
+    "motionDesc": "Palm midrib broom sweeps briskly left and right",
+    "sound": {
+      "preset": "swoosh",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "bristles",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "bind",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "bristles",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 4v6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 10l-5 10"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 10l-2 10"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 10l2 10"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 10l5 10"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "bind",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9.5 10h5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "agent",
+    "pascal": "Agent",
+    "label": "Agent",
+    "tags": [
+      "ai",
+      "bot",
+      "assistant",
+      "automation",
+      "llm"
+    ],
+    "motionDesc": "Antenna wiggles with spring bounce, head tilts warmly, and visor eyes blink",
+    "sound": {
+      "preset": "sparkle",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "antenna",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "head",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "antenna",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 4.5V6.5"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 3.5,
+              "r": 1
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "head",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4.5,
+              "y": 6.5,
+              "width": "15",
+              "height": 12.5,
+              "rx": 3.5
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M2.5 11.25v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M21.5 11.25v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 15.5h5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "eyes",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 9.25,
+              "cy": 12.25,
+              "r": 1,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 14.75,
+              "cy": 12.25,
+              "r": 1,
               "fill": "currentColor",
               "stroke": "none"
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M15.5 10H21v4h-5.5a2 2 0 0 1 0-4z",
-              "fill": "currentColor"
-            }
-          ]
-        ]
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "ai-model",
+    "pascal": "AiModel",
+    "label": "AI Model",
+    "tags": [
+      "ai",
+      "model",
+      "cube",
+      "weights",
+      "machine learning"
+    ],
+    "motionDesc": "Isometric model cube pulses with inner core",
+    "sound": {
+      "preset": "sparkle",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "cube",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
-        "part": "peso",
+        "part": "core",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cube",
         "stroke": [
           [
             "path",
             {
-              "d": "M7 15.25V9.25h2.5a1.6 1.6 0 0 1 0 3.2H7"
+              "d": "M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Z"
             }
           ],
           [
             "path",
             {
-              "d": "M6 10.85h4.5"
+              "d": "M12 12l8-4.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 12L4 7.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 12v9"
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      },
+      {
+        "part": "core",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 1.4
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "api-gateway",
+    "pascal": "ApiGateway",
+    "label": "API Gateway",
+    "tags": [
+      "api",
+      "gateway",
+      "route",
+      "backend",
+      "network"
+    ],
+    "motionDesc": "Requests route cleanly through central gateway hub",
+    "sound": {
+      "preset": "ping",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "hub",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "routes",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "hub",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 8,
+              "y": 6,
+              "width": "8",
+              "height": 12,
+              "rx": 2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "routes",
+        "stroke": [
           [
             "path",
             {
-              "d": "M7 15.25V9.25h2.5a1.6 1.6 0 0 1 0 3.2H7"
+              "d": "M3 9h5"
             }
           ],
           [
             "path",
             {
-              "d": "M6 10.85h4.5"
+              "d": "M3 15h5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16 12h5"
             }
           ]
-        ]
+        ],
+        "fill": []
       }
     ]
   },
@@ -1777,34 +3505,39 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "api",
     "pascal": "Api",
     "label": "API",
+    "tags": [
+      "dev",
+      "code",
+      "endpoint",
+      "rest",
+      "integration"
+    ],
     "motionDesc": "Angle brackets expand outward while the connected endpoint nodes pulse",
     "sound": {
-      "family": "dev-ai",
-      "pitch": 520,
-      "panStart": -0.3,
-      "panEnd": 0.3,
-      "duration": 0.16,
-      "interval": 1.25
+      "preset": "ping",
+      "family": "dev-ai"
     },
     "motions": [
       {
         "part": "left",
-        "kind": "translateX",
-        "amount": -1.8,
-        "duration": 420
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
         "part": "right",
-        "kind": "translateX",
-        "amount": 1.8,
-        "duration": 420
-      },
-      {
-        "part": "nodes",
-        "kind": "scalePulse",
-        "amount": 0.22,
-        "delay": 40,
-        "duration": 400
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -1818,14 +3551,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M6.5 8L3 12l3.5 4"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "right",
@@ -1837,14 +3563,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M17.5 8L21 12l-3.5 4"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "nodes",
@@ -1872,443 +3591,1208 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 9.25,
-              "cy": 12,
-              "r": 1.75,
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 14.75,
-              "cy": 12,
-              "r": 1.75,
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M11 12h2"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
   {
     "category": "dev-ai",
-    "name": "webhook",
-    "pascal": "Webhook",
-    "label": "Webhook",
-    "motionDesc": "Hooked loop rotates with spring overshoot as nodes pulse in sync",
+    "name": "binary",
+    "pascal": "Binary",
+    "label": "Binary",
+    "tags": [
+      "binary",
+      "bits",
+      "zero",
+      "one",
+      "data"
+    ],
+    "motionDesc": "Binary digits toggle cleanly",
     "sound": {
-      "family": "dev-ai",
-      "pitch": 600,
-      "panStart": -0.25,
-      "panEnd": 0.35,
-      "duration": 0.18,
-      "interval": 1.35
+      "preset": "keyclick",
+      "family": "dev-ai"
     },
     "motions": [
       {
-        "part": "loop",
-        "kind": "rotate",
-        "amount": 120,
-        "origin": "center",
-        "duration": 520,
+        "part": "zeros",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 260,
+          "stiffness": 360,
           "damping": 16
         }
+      },
+      {
+        "part": "ones",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
       {
-        "part": "loop",
+        "part": "zeros",
         "stroke": [
           [
-            "circle",
+            "rect",
             {
-              "cx": 12,
-              "cy": 6,
-              "r": 2
+              "x": 5,
+              "y": 4.5,
+              "width": "4.5",
+              "height": 6,
+              "rx": 2
             }
           ],
           [
-            "circle",
+            "rect",
             {
-              "cx": 6.5,
-              "cy": 16.5,
-              "r": 2
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 17.5,
-              "cy": 16.5,
-              "r": 2
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M10.5 7.5L6.5 14.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M13.5 7.5l2.75 4.75a3.25 3.25 0 0 1-1.25 4.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M8.5 16.5h7"
+              "x": 14.5,
+              "y": 13.5,
+              "width": "4.5",
+              "height": 6,
+              "rx": 2
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      },
+      {
+        "part": "ones",
+        "stroke": [
           [
-            "circle",
+            "path",
             {
-              "cx": 12,
-              "cy": 6,
-              "r": 2.25,
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 6.5,
-              "cy": 16.5,
-              "r": 2.25,
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 17.5,
-              "cy": 16.5,
-              "r": 2.25,
-              "fill": "currentColor"
+              "d": "M16.5 4.5v6"
             }
           ],
           [
             "path",
             {
-              "d": "M10.5 7.5L6.5 14.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M13.5 7.5l2.75 4.75a3.25 3.25 0 0 1-1.25 4.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M8.5 16.5h7"
+              "d": "M7.5 13.5v6"
             }
           ]
-        ]
+        ],
+        "fill": []
       }
     ]
   },
   {
     "category": "dev-ai",
-    "name": "agent",
-    "pascal": "Agent",
-    "label": "Agent",
-    "motionDesc": "Antenna wiggles with spring bounce, head tilts warmly, and visor eyes blink",
+    "name": "braces",
+    "pascal": "Braces",
+    "label": "Braces",
+    "tags": [
+      "json",
+      "object",
+      "braces",
+      "code",
+      "syntax"
+    ],
+    "motionDesc": "Curly braces spring gently outward",
     "sound": {
-      "family": "dev-ai",
-      "pitch": 640,
-      "panStart": -0.15,
-      "panEnd": 0.2,
-      "duration": 0.17,
-      "interval": 1.2
+      "preset": "keyclick",
+      "family": "dev-ai"
     },
     "motions": [
       {
-        "part": "antenna",
-        "kind": "pendulum",
-        "amount": 22,
-        "origin": "center bottom",
-        "duration": 500,
+        "part": "left",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 320,
-          "damping": 10
+          "stiffness": 360,
+          "damping": 16
         }
       },
       {
-        "part": "head",
-        "kind": "tilt",
-        "amount": -6,
-        "duration": 460
-      },
-      {
-        "part": "eyes",
-        "kind": "blink",
-        "duration": 360,
-        "delay": 60
+        "part": "right",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
       {
-        "part": "antenna",
+        "part": "left",
         "stroke": [
           [
             "path",
             {
-              "d": "M12 4.5V6.5"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 3.5,
-              "r": 1
+              "d": "M9 4H7.5A1.5 1.5 0 0 0 6 5.5v4A2.5 2.5 0 0 1 3.5 12 2.5 2.5 0 0 1 6 14.5v4A1.5 1.5 0 0 0 7.5 20H9"
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12 4.5V6.5"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 3.5,
-              "r": 1.15,
-              "fill": "currentColor"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
-        "part": "head",
+        "part": "right",
         "stroke": [
           [
-            "rect",
-            {
-              "x": 4.5,
-              "y": 6.5,
-              "width": 15,
-              "height": 12.5,
-              "rx": 3.5
-            }
-          ],
-          [
             "path",
             {
-              "d": "M2.5 11.25v3"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M21.5 11.25v3"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.5 15.5h5"
+              "d": "M15 4h1.5A1.5 1.5 0 0 1 18 5.5v4a2.5 2.5 0 0 0 2.5 2.5A2.5 2.5 0 0 0 18 14.5v4a1.5 1.5 0 0 1-1.5 1.5H15"
             }
           ]
         ],
-        "fill": [
-          [
-            "rect",
-            {
-              "x": 4.5,
-              "y": 6.5,
-              "width": 15,
-              "height": 12.5,
-              "rx": 3.5,
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M2.5 11.25v3"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M21.5 11.25v3"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.5 15.5h5"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "eyes",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 9.25,
-              "cy": 12.25,
-              "r": 1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 14.75,
-              "cy": 12.25,
-              "r": 1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 9.25,
-              "cy": 12.25,
-              "r": 1.2,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 14.75,
-              "cy": 12.25,
-              "r": 1.2,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
   {
     "category": "dev-ai",
-    "name": "prompt",
-    "pascal": "Prompt",
-    "label": "Prompt",
-    "motionDesc": "Chat bubble pops lightly while the chevron nudges and cursor blinks",
+    "name": "branch-fork",
+    "pascal": "BranchFork",
+    "label": "Repo Fork",
+    "tags": [
+      "git",
+      "fork",
+      "repo",
+      "open source"
+    ],
+    "motionDesc": "Two forks branch cleanly upward from base node",
     "sound": {
-      "family": "dev-ai",
-      "pitch": 580,
-      "panStart": -0.2,
-      "panEnd": 0.25,
-      "duration": 0.14,
-      "interval": 1.15
+      "preset": "snap",
+      "family": "dev-ai"
     },
     "motions": [
       {
-        "part": "bubble",
+        "part": "nodes",
         "kind": "scalePulse",
-        "amount": 0.08,
-        "duration": 400
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
-        "part": "chevron",
-        "kind": "translateX",
-        "amount": 1.4,
-        "duration": 380,
-        "delay": 40
-      },
-      {
-        "part": "cursor",
-        "kind": "blink",
-        "duration": 420,
-        "delay": 60
+        "part": "paths",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
       {
-        "part": "bubble",
+        "part": "nodes",
         "stroke": [
           [
-            "path",
+            "circle",
             {
-              "d": "M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H9.25L5 20v-3.1A2.5 2.5 0 0 1 4 14.5v-8z"
+              "cx": 7,
+              "cy": 6,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 17,
+              "cy": 6,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 18,
+              "r": 2
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H9.25L5 20v-3.1A2.5 2.5 0 0 1 4 14.5v-8z",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
-        "part": "chevron",
+        "part": "paths",
         "stroke": [
           [
             "path",
             {
-              "d": "M8 8.5l2.5 2.25L8 13"
+              "d": "M7 8v2a3 3 0 0 0 3 3h4a3 3 0 0 0 3-3V8"
             }
-          ]
-        ],
-        "fill": [
+          ],
           [
             "path",
             {
-              "d": "M8 8.5l2.5 2.25L8 13"
+              "d": "M12 13v3"
             }
           ]
-        ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "bug",
+    "pascal": "Bug",
+    "label": "Bug",
+    "tags": [
+      "dev",
+      "debug",
+      "issue",
+      "beetle",
+      "testing"
+    ],
+    "motionDesc": "Left and right legs scuttle in alternating spring rhythm while antennae wiggle",
+    "sound": {
+      "preset": "buzz",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "head",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
-        "part": "cursor",
+        "part": "body",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "head",
         "stroke": [
           [
             "path",
             {
-              "d": "M12.5 13H16"
+              "d": "M9 7.5a3 3 0 0 1 6 0"
             }
-          ]
-        ],
-        "fill": [
+          ],
           [
             "path",
             {
-              "d": "M12.5 13H16"
+              "d": "M9.5 5L8 3.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14.5 5L16 3.5"
             }
           ]
-        ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 7.5,
+              "y": 7.5,
+              "width": "9",
+              "height": 11.5,
+              "rx": 4.5
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 10.5v8.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "legs-l",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7.5 10.5H4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7.5 13.5H3.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7.5 16.5L4.5 18"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "legs-r",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M16.5 10.5H20"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16.5 13.5H20.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16.5 16.5L19.5 18"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "ci-pipeline",
+    "pascal": "CiPipeline",
+    "label": "CI Pipeline",
+    "tags": [
+      "ci",
+      "cd",
+      "pipeline",
+      "automation",
+      "devops"
+    ],
+    "motionDesc": "Pipeline stages light up sequentially from left to right",
+    "sound": {
+      "preset": "chime",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "nodes",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "links",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "nodes",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 5.5,
+              "cy": 12,
+              "r": 2.2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 2.2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 18.5,
+              "cy": 12,
+              "r": 2.2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "links",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7.7 12h2.1"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14.2 12h2.1"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "cloud-download",
+    "pascal": "CloudDownload",
+    "label": "Cloud Download",
+    "tags": [
+      "cloud",
+      "download",
+      "pull",
+      "sync"
+    ],
+    "motionDesc": "Download arrow drops cleanly from the cloud",
+    "sound": {
+      "preset": "swoosh",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "cloud",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "arrow",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cloud",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6.5 15.5h11a3.5 3.5 0 0 0 .5-6.9A5 5 0 0 0 7.8 7.2a3.5 3.5 0 0 0-1.3 8.3Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "arrow",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 12v7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 16.5L12 19l2.5-2.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "cloud-sync",
+    "pascal": "CloudSync",
+    "label": "Cloud Sync",
+    "tags": [
+      "cloud",
+      "sync",
+      "backup",
+      "network"
+    ],
+    "motionDesc": "Cloud silhouette floats above rotating sync arrows",
+    "sound": {
+      "preset": "whoosh",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "cloud",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "sync",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cloud",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 16h10.5a3.5 3.5 0 0 0 .5-6.9A5 5 0 0 0 8 7.6 3.5 3.5 0 0 0 7 16Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "sync",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10 15l2-2 2 2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 13v6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "cloud-upload",
+    "pascal": "CloudUpload",
+    "label": "Cloud Upload",
+    "tags": [
+      "cloud",
+      "upload",
+      "deploy",
+      "push"
+    ],
+    "motionDesc": "Upload arrow lifts smoothly into the cloud",
+    "sound": {
+      "preset": "whoosh",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "cloud",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "arrow",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cloud",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6.5 15.5h11a3.5 3.5 0 0 0 .5-6.9A5 5 0 0 0 7.8 7.2a3.5 3.5 0 0 0-1.3 8.3Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "arrow",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 19v-7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 14.5L12 12l2.5 2.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "code-brackets",
+    "pascal": "CodeBrackets",
+    "label": "Code Brackets",
+    "tags": [
+      "code",
+      "html",
+      "xml",
+      "developer",
+      "syntax"
+    ],
+    "motionDesc": "Angle brackets expand outward around slash",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "brackets",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "slash",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "brackets",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8 7l-5 5 5 5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16 7l5 5-5 5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "slash",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M13.5 5.5l-3 13"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "code-file",
+    "pascal": "CodeFile",
+    "label": "Code File",
+    "tags": [
+      "file",
+      "source",
+      "script",
+      "code"
+    ],
+    "motionDesc": "Source code chevrons pulse inside document page",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "page",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "code",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "page",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 3h8l4 4v14H6V3Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 3v4h4"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "code",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10 12l-2 2 2 2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 12l2 2-2 2"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "container",
+    "pascal": "Container",
+    "label": "Container",
+    "tags": [
+      "docker",
+      "container",
+      "devops",
+      "box",
+      "cloud"
+    ],
+    "motionDesc": "Container blocks stack neatly inside shipping frame",
+    "sound": {
+      "preset": "wood",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "frame",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "bars",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "frame",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 3,
+              "y": 6,
+              "width": "18",
+              "height": 12,
+              "rx": 2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 6v12"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 6v12"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "bars",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 12h18"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "cpu",
+    "pascal": "Cpu",
+    "label": "CPU",
+    "tags": [
+      "cpu",
+      "processor",
+      "chip",
+      "hardware",
+      "compute"
+    ],
+    "motionDesc": "Processor die glows inside pinned package",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "pins",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 6,
+              "y": 6,
+              "width": "12",
+              "height": 12,
+              "rx": 2
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 9.5,
+              "y": 9.5,
+              "width": "5",
+              "height": 5,
+              "rx": 0.8
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "pins",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 3v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 3v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 18v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 18v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3 9h3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3 15h3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18 9h3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18 15h3"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "database",
+    "pascal": "Database",
+    "label": "Database",
+    "tags": [
+      "dev",
+      "storage",
+      "sql",
+      "data",
+      "cloud"
+    ],
+    "motionDesc": "Cylinder tiers compress and rebound sequentially like a live write/read pulse",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "top",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "walls",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "top",
+        "stroke": [
+          [
+            "ellipse",
+            {
+              "cx": 12,
+              "cy": 6,
+              "rx": 7.5,
+              "ry": 2.75
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "walls",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4.5 6v12c0 1.52 3.36 2.75 7.5 2.75s7.5-1.23 7.5-2.75V6"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "mid",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4.5 12c0 1.52 3.36 2.75 7.5 2.75s7.5-1.23 7.5-2.75"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "debug-step",
+    "pascal": "DebugStep",
+    "label": "Debug Step",
+    "tags": [
+      "debug",
+      "step over",
+      "breakpoint",
+      "dev"
+    ],
+    "motionDesc": "Execution pointer arcs cleanly over breakpoint",
+    "sound": {
+      "preset": "tick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "arc",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "dot",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "arc",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 14a7 7 0 0 1 13-2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 12h3.5V8.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dot",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 17.5,
+              "r": 2
+            }
+          ]
+        ],
+        "fill": []
       }
     ]
   },
@@ -2317,33 +4801,39 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "deploy",
     "pascal": "Deploy",
     "label": "Deploy",
+    "tags": [
+      "dev",
+      "rocket",
+      "launch",
+      "ship",
+      "release"
+    ],
     "motionDesc": "Rocket launches diagonally up-right, exhaust flame flares, and springs back",
     "sound": {
-      "family": "dev-ai",
-      "pitch": 380,
-      "panStart": -0.35,
-      "panEnd": 0.4,
-      "duration": 0.24,
-      "interval": 1.85
+      "preset": "whoosh",
+      "family": "dev-ai"
     },
     "motions": [
       {
         "part": "rocket",
-        "kind": "launch",
-        "amount": 2.8,
-        "amountY": -2.8,
-        "duration": 540,
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 260,
-          "damping": 13
+          "stiffness": 360,
+          "damping": 16
         }
       },
       {
         "part": "flame",
-        "kind": "scalePulse",
-        "amount": 0.45,
-        "origin": "top right",
-        "duration": 420
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -2377,37 +4867,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M13.75 14.25L9.75 10.25c1.5-3.5 5-6 9.5-6.5-.5 4.5-3 8-5.5 10.5z",
-              "fill": "currentColor",
-              "fillOpacity": "0.24"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.75 10.25L6.25 10.75 4.75 13.25l3.25.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M13.75 14.25l-.5 3.5-2.5 1.5-.5-3.25"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 14.5,
-              "cy": 9.5,
-              "r": 1.25,
-              "fill": "currentColor"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "flame",
@@ -2419,121 +4879,86 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M5 19c0-1.8 1.2-3 3-3-.2 1.8-1.2 3-3 3z",
-              "fill": "currentColor"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
   {
     "category": "dev-ai",
-    "name": "database",
-    "pascal": "Database",
-    "label": "Database",
-    "motionDesc": "Cylinder tiers compress and rebound sequentially like a live write/read pulse",
+    "name": "edge-function",
+    "pascal": "EdgeFunction",
+    "label": "Edge Function",
+    "tags": [
+      "dev",
+      "cloud",
+      "serverless",
+      "lightning",
+      "edge"
+    ],
+    "motionDesc": "Edge lightning bolt strikes downward with snappy flash while the globe pulses",
     "sound": {
-      "family": "dev-ai",
-      "pitch": 440,
-      "panStart": 0,
-      "panEnd": 0,
-      "duration": 0.16,
-      "interval": 1.18
+      "preset": "zip",
+      "family": "dev-ai"
     },
     "motions": [
       {
-        "part": "top",
-        "kind": "translateY",
-        "amount": -1.6,
-        "duration": 420
-      },
-      {
-        "part": "mid",
-        "kind": "translateY",
-        "amount": -0.9,
-        "delay": 55,
-        "duration": 400
-      },
-      {
-        "part": "walls",
+        "part": "globe",
         "kind": "scalePulse",
-        "amount": 0.06,
-        "delay": 90,
-        "duration": 380
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "bolt",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
       {
-        "part": "top",
+        "part": "globe",
         "stroke": [
           [
-            "ellipse",
+            "path",
             {
-              "cx": 12,
-              "cy": 6,
-              "rx": 7.5,
-              "ry": 2.75
+              "d": "M12 20.5a8.5 8.5 0 1 1 6.5-14"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3.5 12h6.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 3.5c-2.5 2.5-3.5 5.5-3.5 8.5s1 6 3.5 8.5"
             }
           ]
         ],
-        "fill": [
-          [
-            "ellipse",
-            {
-              "cx": 12,
-              "cy": 6,
-              "rx": 7.5,
-              "ry": 2.75,
-              "fill": "currentColor",
-              "fillOpacity": "0.24"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
-        "part": "walls",
+        "part": "bolt",
         "stroke": [
           [
             "path",
             {
-              "d": "M4.5 6v12c0 1.52 3.36 2.75 7.5 2.75s7.5-1.23 7.5-2.75V6"
+              "d": "M16.5 9.5L13 14.5h3.5L15 20l4.5-6.5H16l.5-4z"
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M4.5 6v12c0 1.52 3.36 2.75 7.5 2.75s7.5-1.23 7.5-2.75V6",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "mid",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M4.5 12c0 1.52 3.36 2.75 7.5 2.75s7.5-1.23 7.5-2.75"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M4.5 12c0 1.52 3.36 2.75 7.5 2.75s7.5-1.23 7.5-2.75"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
@@ -2542,27 +4967,39 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "git-branch",
     "pascal": "GitBranch",
     "label": "Git Branch",
+    "tags": [
+      "dev",
+      "git",
+      "vcs",
+      "branch",
+      "code"
+    ],
     "motionDesc": "Branch path draws itself dynamically while the branch commit node pops",
     "sound": {
-      "family": "dev-ai",
-      "pitch": 490,
-      "panStart": -0.25,
-      "panEnd": 0.3,
-      "duration": 0.19,
-      "interval": 1.33
+      "preset": "snap",
+      "family": "dev-ai"
     },
     "motions": [
       {
-        "part": "curve",
-        "kind": "draw",
-        "duration": 420
+        "part": "main",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
-        "part": "branch-node",
-        "kind": "scalePulse",
-        "amount": 0.32,
-        "delay": 140,
-        "duration": 360
+        "part": "curve",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -2592,32 +5029,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 7,
-              "cy": 6,
-              "r": 2.25,
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 7,
-              "cy": 18,
-              "r": 2.25,
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M7 8v8"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "curve",
@@ -2629,14 +5041,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M17 10a6 6 0 0 1-6 6H9"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "branch-node",
@@ -2650,471 +5055,428 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "git-commit",
+    "pascal": "GitCommit",
+    "label": "Git Commit",
+    "tags": [
+      "git",
+      "commit",
+      "history",
+      "code",
+      "dev"
+    ],
+    "motionDesc": "Commit node pulses along the timeline",
+    "sound": {
+      "preset": "snap",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "line",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "node",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "line",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 12h6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 12h6"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "node",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 3
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "git-merge",
+    "pascal": "GitMerge",
+    "label": "Git Merge",
+    "tags": [
+      "git",
+      "merge",
+      "version control",
+      "code",
+      "dev"
+    ],
+    "motionDesc": "Secondary branch merges smoothly into main trunk",
+    "sound": {
+      "preset": "chime",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "trunk",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "branch",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "trunk",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 7,
+              "cy": 6,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 7,
+              "cy": 18,
+              "r": 2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 8v8"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "branch",
+        "stroke": [
           [
             "circle",
             {
               "cx": 17,
-              "cy": 8,
-              "r": 2.25,
-              "fill": "currentColor"
+              "cy": 14,
+              "r": 2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 8c0 4 3 6 8 6"
             }
           ]
-        ]
+        ],
+        "fill": []
       }
     ]
   },
   {
     "category": "dev-ai",
-    "name": "pull-request",
-    "pascal": "PullRequest",
-    "label": "Pull Request",
-    "motionDesc": "PR merge arrow glides left toward main with crisp spring overshoot",
+    "name": "gpu-card",
+    "pascal": "GpuCard",
+    "label": "GPU Card",
+    "tags": [
+      "gpu",
+      "compute",
+      "cuda",
+      "hardware",
+      "ai"
+    ],
+    "motionDesc": "Dual GPU cooling fans spin inside the card shroud",
     "sound": {
-      "family": "dev-ai",
-      "pitch": 540,
-      "panStart": 0.35,
-      "panEnd": -0.25,
-      "duration": 0.18,
-      "interval": 1.25
+      "preset": "zip",
+      "family": "dev-ai"
     },
     "motions": [
       {
-        "part": "arrow",
-        "kind": "translateX",
-        "amount": -2.2,
-        "duration": 440,
+        "part": "shroud",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
           "stiffness": 360,
-          "damping": 14
+          "damping": 16
         }
       },
       {
-        "part": "left",
-        "kind": "scalePulse",
-        "amount": 0.1,
-        "delay": 90,
-        "duration": 360
-      }
-    ],
-    "parts": [
-      {
-        "part": "left",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 6.5,
-              "cy": 6,
-              "r": 2
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 6.5,
-              "cy": 18,
-              "r": 2
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M6.5 8v8"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 6.5,
-              "cy": 6,
-              "r": 2.25,
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 6.5,
-              "cy": 18,
-              "r": 2.25,
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M6.5 8v8"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "arrow",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 17.5,
-              "cy": 18,
-              "r": 2
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M17.5 16v-5a3 3 0 0 0-3-3h-2.75"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M14 5.75L11.5 8l2.5 2.25"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 17.5,
-              "cy": 18,
-              "r": 2.25,
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M17.5 16v-5a3 3 0 0 0-3-3h-2.75"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M14 5.75L11.5 8l2.5 2.25"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "dev-ai",
-    "name": "terminal",
-    "pascal": "Terminal",
-    "label": "Terminal",
-    "motionDesc": "Prompt chevron nudges right as the underscore cursor blinks twice",
-    "sound": {
-      "family": "dev-ai",
-      "pitch": 720,
-      "panStart": -0.15,
-      "panEnd": 0.2,
-      "duration": 0.11,
-      "interval": 1.08
-    },
-    "motions": [
-      {
-        "part": "chevron",
-        "kind": "translateX",
-        "amount": 1.6,
-        "duration": 360
-      },
-      {
-        "part": "cursor",
-        "kind": "blink",
-        "duration": 440,
-        "delay": 40
-      }
-    ],
-    "parts": [
-      {
-        "part": "frame",
-        "stroke": [
-          [
-            "rect",
-            {
-              "x": 3,
-              "y": 4.5,
-              "width": 18,
-              "height": 15,
-              "rx": 2.5
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "rect",
-            {
-              "x": 3,
-              "y": 4.5,
-              "width": 18,
-              "height": 15,
-              "rx": 2.5,
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "chevron",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M7 9.5l3 2.5-3 2.5"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M7 9.5l3 2.5-3 2.5"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "cursor",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M12.5 14.5H17"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12.5 14.5H17"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "dev-ai",
-    "name": "bug",
-    "pascal": "Bug",
-    "label": "Bug",
-    "motionDesc": "Left and right legs scuttle in alternating spring rhythm while antennae wiggle",
-    "sound": {
-      "family": "dev-ai",
-      "pitch": 480,
-      "panStart": -0.3,
-      "panEnd": 0.3,
-      "duration": 0.16,
-      "interval": 1.15
-    },
-    "motions": [
-      {
-        "part": "legs-l",
-        "kind": "pendulum",
-        "amount": -16,
-        "origin": "right center",
-        "duration": 460,
-        "spring": {
-          "stiffness": 420,
-          "damping": 12
-        }
-      },
-      {
-        "part": "legs-r",
-        "kind": "pendulum",
-        "amount": 16,
-        "origin": "left center",
-        "delay": 45,
-        "duration": 460,
-        "spring": {
-          "stiffness": 420,
-          "damping": 12
-        }
-      },
-      {
-        "part": "head",
+        "part": "fans",
         "kind": "translateY",
-        "amount": -1.1,
-        "duration": 400
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
       {
-        "part": "head",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M9 7.5a3 3 0 0 1 6 0"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.5 5L8 3.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M14.5 5L16 3.5"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M9 7.5a3 3 0 0 1 6 0",
-              "fill": "currentColor"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.5 5L8 3.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M14.5 5L16 3.5"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "body",
+        "part": "shroud",
         "stroke": [
           [
             "rect",
             {
-              "x": 7.5,
-              "y": 7.5,
-              "width": 9,
-              "height": 11.5,
-              "rx": 4.5
+              "x": 3,
+              "y": 6,
+              "width": "18",
+              "height": 11,
+              "rx": 2
             }
           ],
           [
             "path",
             {
-              "d": "M12 10.5v8.5"
+              "d": "M6 17v2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M11 17v2.5"
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      },
+      {
+        "part": "fans",
+        "stroke": [
           [
-            "rect",
+            "circle",
             {
-              "x": 7.5,
-              "y": 7.5,
-              "width": 9,
-              "height": 11.5,
-              "rx": 4.5,
-              "fill": "currentColor",
-              "fillOpacity": "0.24"
+              "cx": 8.5,
+              "cy": 11.5,
+              "r": 2.3
             }
           ],
           [
-            "path",
+            "circle",
             {
-              "d": "M12 10.5v8.5"
+              "cx": 15.5,
+              "cy": 11.5,
+              "r": 2.3
             }
           ]
-        ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "hard-drive",
+    "pascal": "HardDrive",
+    "label": "Hard Drive",
+    "tags": [
+      "storage",
+      "disk",
+      "ssd",
+      "drive",
+      "hardware"
+    ],
+    "motionDesc": "Drive activity LED pulses cleanly",
+    "sound": {
+      "preset": "tick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "case",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
-        "part": "legs-l",
+        "part": "led",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "case",
         "stroke": [
           [
             "path",
             {
-              "d": "M7.5 10.5H4"
+              "d": "M4 13l2-7h12l2 7v6a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-6Z"
             }
           ],
           [
             "path",
             {
-              "d": "M7.5 13.5H3.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M7.5 16.5L4.5 18"
+              "d": "M4 13h16"
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M7.5 10.5H4"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M7.5 13.5H3.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M7.5 16.5L4.5 18"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
-        "part": "legs-r",
+        "part": "led",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 8,
+              "cy": 16.5,
+              "r": 0.9
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13 16.5h4"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "key-api",
+    "pascal": "KeyApi",
+    "label": "API Key",
+    "tags": [
+      "key",
+      "secret",
+      "auth",
+      "token",
+      "security"
+    ],
+    "motionDesc": "API key turns crisply to unlock access",
+    "sound": {
+      "preset": "lock",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "bow",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "blade",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "bow",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 8,
+              "cy": 12,
+              "r": 4
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "blade",
         "stroke": [
           [
             "path",
             {
-              "d": "M16.5 10.5H20"
+              "d": "M12 12h8"
             }
           ],
           [
             "path",
             {
-              "d": "M16.5 13.5H20.5"
+              "d": "M17 12v3"
             }
           ],
           [
             "path",
             {
-              "d": "M16.5 16.5L19.5 18"
+              "d": "M20 12v2.5"
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M16.5 10.5H20"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M16.5 13.5H20.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M16.5 16.5L19.5 18"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
@@ -3123,35 +5485,39 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "llm-sparkles",
     "pascal": "LlmSparkles",
     "label": "LLM Sparkles",
+    "tags": [
+      "ai",
+      "llm",
+      "magic",
+      "generate",
+      "stars"
+    ],
     "motionDesc": "Main star rotates and scales while the two companion sparkles twinkle in sequence",
     "sound": {
-      "family": "dev-ai",
-      "pitch": 760,
-      "panStart": -0.2,
-      "panEnd": 0.35,
-      "duration": 0.22,
-      "interval": 1.4
+      "preset": "sparkle",
+      "family": "dev-ai"
     },
     "motions": [
       {
         "part": "main",
         "kind": "scalePulse",
-        "amount": 0.22,
-        "duration": 440
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
         "part": "s1",
-        "kind": "scalePulse",
-        "amount": 0.42,
-        "delay": 90,
-        "duration": 360
-      },
-      {
-        "part": "s2",
-        "kind": "scalePulse",
-        "amount": 0.42,
-        "delay": 170,
-        "duration": 360
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -3165,15 +5531,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M10.5 3.5L12.25 8.75 17.5 10.5 12.25 12.25 10.5 17.5 8.75 12.25 3.5 10.5 8.75 8.75z",
-              "fill": "currentColor"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "s1",
@@ -3185,15 +5543,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M18.25 3.75l.65 1.6 1.6.65-1.6.65-.65 1.6-.65-1.6-1.6-.65 1.6-.65z",
-              "fill": "currentColor"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "s2",
@@ -3205,15 +5555,1247 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "logs",
+    "pascal": "Logs",
+    "label": "Logs",
+    "tags": [
+      "logs",
+      "stdout",
+      "console",
+      "trace",
+      "debug"
+    ],
+    "motionDesc": "Log stream lines scroll smoothly",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "frame",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "lines",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "frame",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 4,
+              "width": "16",
+              "height": 16,
+              "rx": 2.5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "lines",
+        "stroke": [
           [
             "path",
             {
-              "d": "M17.5 15.75l.55 1.2 1.2.55-1.2.55-.55 1.2-.55-1.2-1.2-.55 1.2-.55z",
-              "fill": "currentColor"
+              "d": "M8 9h8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8 12.5h6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8 16h4"
             }
           ]
-        ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "memory-ram",
+    "pascal": "MemoryRam",
+    "label": "Memory RAM",
+    "tags": [
+      "ram",
+      "memory",
+      "hardware",
+      "sticks"
+    ],
+    "motionDesc": "Memory module slots click firmly into place",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "stick",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "pins",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "stick",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 3,
+              "y": 7,
+              "width": "18",
+              "height": 9,
+              "rx": 1.5
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 10v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 10v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17 10v3"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "pins",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 16v2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10 16v2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 16v2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18 16v2.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "metrics-pulse",
+    "pascal": "MetricsPulse",
+    "label": "Metrics Pulse",
+    "tags": [
+      "metrics",
+      "telemetry",
+      "activity",
+      "health",
+      "monitor"
+    ],
+    "motionDesc": "Telemetry waveform sweeps briskly across",
+    "sound": {
+      "preset": "ping",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "pulse",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "dot",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "pulse",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 12h4l2.5-6 4 12 2.5-6h5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dot",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 19.5,
+              "cy": 12,
+              "r": 1.2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "network-nodes",
+    "pascal": "NetworkNodes",
+    "label": "Network Nodes",
+    "tags": [
+      "network",
+      "mesh",
+      "cluster",
+      "distributed"
+    ],
+    "motionDesc": "Cluster nodes ping around central hub",
+    "sound": {
+      "preset": "ping",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "edges",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "nodes",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "edges",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 12L6 6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 12l6-6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 12v7"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "nodes",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 2.2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 5.5,
+              "cy": 5.5,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 18.5,
+              "cy": 5.5,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 19.5,
+              "r": 2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "neural-net",
+    "pascal": "NeuralNet",
+    "label": "Neural Net",
+    "tags": [
+      "neural",
+      "network",
+      "deep learning",
+      "ai",
+      "graph"
+    ],
+    "motionDesc": "Signals fire across connected neural layers",
+    "sound": {
+      "preset": "sparkle",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "edges",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "nodes",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "edges",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 7l5 5 5-5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 17l5-5 5 5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 7l10 10"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "nodes",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 6,
+              "cy": 7,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 6,
+              "cy": 17,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 18,
+              "cy": 7,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 18,
+              "cy": 17,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "package-box",
+    "pascal": "PackageBox",
+    "label": "Package Box",
+    "tags": [
+      "npm",
+      "package",
+      "bundle",
+      "library",
+      "module"
+    ],
+    "motionDesc": "Package box pops open slightly to reveal contents",
+    "sound": {
+      "preset": "wood",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "box",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "tape",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "box",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3l8 4.2v9.6L12 21l-8-4.2V7.2L12 3Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4 7.2L12 11.5l8-4.3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 11.5V21"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "tape",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8 5.1l8 4.3"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "prompt",
+    "pascal": "Prompt",
+    "label": "Prompt",
+    "tags": [
+      "ai",
+      "chat",
+      "command",
+      "input",
+      "llm"
+    ],
+    "motionDesc": "Chat bubble pops lightly while the chevron nudges and cursor blinks",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "bubble",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "chevron",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "bubble",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H9.25L5 20v-3.1A2.5 2.5 0 0 1 4 14.5v-8z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "chevron",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8 8.5l2.5 2.25L8 13"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "cursor",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12.5 13H16"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "pull-request",
+    "pascal": "PullRequest",
+    "label": "Pull Request",
+    "tags": [
+      "dev",
+      "git",
+      "pr",
+      "merge",
+      "review"
+    ],
+    "motionDesc": "PR merge arrow glides left toward main with crisp spring overshoot",
+    "sound": {
+      "preset": "chime",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "left",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "arrow",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "left",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 6.5,
+              "cy": 6,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 6.5,
+              "cy": 18,
+              "r": 2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6.5 8v8"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "arrow",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 17.5,
+              "cy": 18,
+              "r": 2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17.5 16v-5a3 3 0 0 0-3-3h-2.75"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 5.75L11.5 8l2.5 2.25"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "regex",
+    "pascal": "Regex",
+    "label": "Regex",
+    "tags": [
+      "regex",
+      "pattern",
+      "search",
+      "code",
+      "match"
+    ],
+    "motionDesc": "Wildcard asterisk spins beside match dot",
+    "sound": {
+      "preset": "ping",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "star",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "dot",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "star",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M15 5v10"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10.7 7.5l8.6 5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M19.3 7.5l-8.6 5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dot",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 6.5,
+              "cy": 17.5,
+              "r": 2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "sandbox",
+    "pascal": "Sandbox",
+    "label": "Sandbox",
+    "tags": [
+      "sandbox",
+      "isolated",
+      "test",
+      "preview",
+      "dev"
+    ],
+    "motionDesc": "Isolated sandbox cube hovers inside dashed frame",
+    "sound": {
+      "preset": "pop",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "frame",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "inner",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "frame",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 4,
+              "width": "16",
+              "height": 16,
+              "rx": 3
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "inner",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 8.5,
+              "y": 8.5,
+              "width": "7",
+              "height": 7,
+              "rx": 1.5
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "server",
+    "pascal": "Server",
+    "label": "Server",
+    "tags": [
+      "server",
+      "rack",
+      "infrastructure",
+      "hosting",
+      "backend"
+    ],
+    "motionDesc": "Server rack status LEDs blink cleanly",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "rack",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "leds",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "rack",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 4,
+              "width": "16",
+              "height": 6.5,
+              "rx": 1.5
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 13.5,
+              "width": "16",
+              "height": 6.5,
+              "rx": 1.5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "leds",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 7.5,
+              "cy": 7.25,
+              "r": 0.9
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 7.5,
+              "cy": 16.75,
+              "r": 0.9
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 7.25h5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 16.75h5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "shield-code",
+    "pascal": "ShieldCode",
+    "label": "Shield Code",
+    "tags": [
+      "security",
+      "appsec",
+      "shield",
+      "safe",
+      "dev"
+    ],
+    "motionDesc": "Security shield locks around code check",
+    "sound": {
+      "preset": "lock",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "shield",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "check",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "shield",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3l7 3v5.5c0 4.5-3 7.8-7 9.5-4-1.7-7-5-7-9.5V6l7-3Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "check",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9.5 12l1.8 1.8 3.5-3.8"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "terminal",
+    "pascal": "Terminal",
+    "label": "Terminal",
+    "tags": [
+      "dev",
+      "cli",
+      "shell",
+      "console",
+      "code"
+    ],
+    "motionDesc": "Prompt chevron nudges right as the underscore cursor blinks twice",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "frame",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "chevron",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "frame",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 3,
+              "y": 4.5,
+              "width": "18",
+              "height": 15,
+              "rx": 2.5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "chevron",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 9.5l3 2.5-3 2.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "cursor",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12.5 14.5H17"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "token-chip",
+    "pascal": "TokenChip",
+    "label": "Token Chip",
+    "tags": [
+      "ai",
+      "token",
+      "chip",
+      "context",
+      "llm"
+    ],
+    "motionDesc": "Token microchip pulses with crisp edge pins",
+    "sound": {
+      "preset": "coin",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "chip",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "pins",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "chip",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 6,
+              "y": 6,
+              "width": "12",
+              "height": 12,
+              "rx": 2.5
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 9.5h5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 9.5v5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "pins",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 3v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 3v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 18v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 18v3"
+            }
+          ]
+        ],
+        "fill": []
       }
     ]
   },
@@ -3222,33 +6804,39 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "token",
     "pascal": "Token",
     "label": "Token",
+    "tags": [
+      "ai",
+      "llm",
+      "auth",
+      "hex",
+      "key"
+    ],
     "motionDesc": "Hexagonal shell turns 60° with spring overshoot while the inner T core pops",
     "sound": {
-      "family": "dev-ai",
-      "pitch": 660,
-      "panStart": 0,
-      "panEnd": 0,
-      "duration": 0.16,
-      "interval": 1.25
+      "preset": "coin",
+      "family": "dev-ai"
     },
     "motions": [
       {
         "part": "hex",
-        "kind": "rotate",
-        "amount": 60,
-        "origin": "center",
-        "duration": 480,
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 300,
-          "damping": 15
+          "stiffness": 360,
+          "damping": 16
         }
       },
       {
         "part": "core",
-        "kind": "scalePulse",
-        "amount": 0.2,
-        "delay": 50,
-        "duration": 380
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -3262,16 +6850,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12 3l7.5 4.33v9.34L12 21l-7.5-4.33V7.33L12 3z",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "core",
@@ -3289,131 +6868,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M9 9.5h6"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 9.5v6"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "dev-ai",
-    "name": "edge-function",
-    "pascal": "EdgeFunction",
-    "label": "Edge Function",
-    "motionDesc": "Edge lightning bolt strikes downward with snappy flash while the globe pulses",
-    "sound": {
-      "family": "dev-ai",
-      "pitch": 820,
-      "panStart": 0.25,
-      "panEnd": -0.1,
-      "duration": 0.14,
-      "interval": 0.68
-    },
-    "motions": [
-      {
-        "part": "bolt",
-        "kind": "launch",
-        "amount": -0.9,
-        "amountY": 1.8,
-        "duration": 380,
-        "spring": {
-          "stiffness": 460,
-          "damping": 15
-        }
-      },
-      {
-        "part": "globe",
-        "kind": "scalePulse",
-        "amount": 0.08,
-        "delay": 50,
-        "duration": 400
-      }
-    ],
-    "parts": [
-      {
-        "part": "globe",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M12 20.5a8.5 8.5 0 1 1 6.5-14"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M3.5 12h6.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 3.5c-2.5 2.5-3.5 5.5-3.5 8.5s1 6 3.5 8.5"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 12,
-              "r": 8.5,
-              "fill": "currentColor",
-              "fillOpacity": "0.18",
-              "stroke": "none"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 20.5a8.5 8.5 0 1 1 6.5-14"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M3.5 12h6.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 3.5c-2.5 2.5-3.5 5.5-3.5 8.5s1 6 3.5 8.5"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "bolt",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M16.5 9.5L13 14.5h3.5L15 20l4.5-6.5H16l.5-4z"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M16.5 9.5L13 14.5h3.5L15 20l4.5-6.5H16l.5-4z",
-              "fill": "currentColor"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
@@ -3422,28 +6877,39 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "vector-db",
     "pascal": "VectorDb",
     "label": "Vector DB",
+    "tags": [
+      "ai",
+      "embeddings",
+      "database",
+      "3d",
+      "cube"
+    ],
     "motionDesc": "Isometric cube tilts slightly while the center vector node pings outward",
     "sound": {
-      "family": "dev-ai",
-      "pitch": 510,
-      "panStart": -0.2,
-      "panEnd": 0.2,
-      "duration": 0.19,
-      "interval": 1.33
+      "preset": "ping",
+      "family": "dev-ai"
     },
     "motions": [
       {
         "part": "cube",
-        "kind": "tilt",
-        "amount": 10,
-        "duration": 480
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
         "part": "node",
-        "kind": "scalePulse",
-        "amount": 0.5,
-        "delay": 60,
-        "duration": 400
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -3475,34 +6941,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12 3.5l7.5 4.25v8.5L12 20.5 4.5 16.25v-8.5L12 3.5z",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 12V3.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 12l7.5 4.25"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 12l-7.5 4.25"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "node",
@@ -3518,18 +6957,2332 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "vector-grid",
+    "pascal": "VectorGrid",
+    "label": "Vector Grid",
+    "tags": [
+      "vector",
+      "embedding",
+      "matrix",
+      "ai",
+      "math"
+    ],
+    "motionDesc": "Embedding points align cleanly in vector space",
+    "sound": {
+      "preset": "ping",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "frame",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "points",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "frame",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 4,
+              "width": "16",
+              "height": 16,
+              "rx": 2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "points",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 8.5,
+              "cy": 9,
+              "r": 1.1
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 15.5,
+              "cy": 8.5,
+              "r": 1.1
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 14.5,
+              "r": 1.1
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8.5 9l3.5 5.5 3.5-6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "webhook",
+    "pascal": "Webhook",
+    "label": "Webhook",
+    "tags": [
+      "dev",
+      "event",
+      "callback",
+      "automation",
+      "api"
+    ],
+    "motionDesc": "Hooked loop rotates with spring overshoot as nodes pulse in sync",
+    "sound": {
+      "preset": "ping",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "loop",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "loop",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 6,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 6.5,
+              "cy": 16.5,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 17.5,
+              "cy": 16.5,
+              "r": 2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10.5 7.5L6.5 14.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13.5 7.5l2.75 4.75a3.25 3.25 0 0 1-1.25 4.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8.5 16.5h7"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "workflow",
+    "pascal": "Workflow",
+    "label": "Workflow",
+    "tags": [
+      "workflow",
+      "automation",
+      "nodes",
+      "flow",
+      "n8n"
+    ],
+    "motionDesc": "Automation steps connect from trigger to action",
+    "sound": {
+      "preset": "zip",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "boxes",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "wire",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "boxes",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 4,
+              "width": "6",
+              "height": 6,
+              "rx": 1.5
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 14,
+              "y": 14,
+              "width": "6",
+              "height": 6,
+              "rx": 1.5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "wire",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10 7h3a2 2 0 0 1 2 2v5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13 12l2 2 2-2"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "alert-triangle",
+    "pascal": "AlertTriangle",
+    "label": "Alert Triangle",
+    "tags": [
+      "alert",
+      "warning",
+      "caution",
+      "error"
+    ],
+    "motionDesc": "Warning triangle shakes subtly to draw attention",
+    "sound": {
+      "preset": "buzz",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "triangle",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "mark",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "triangle",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 4l8.5 15.5a1 1 0 0 1-.9 1.5H4.4a1 1 0 0 1-.9-1.5L12 4Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "mark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 10v4.2"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 17.2,
+              "r": 0.8
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "arrow-down",
+    "pascal": "ArrowDown",
+    "label": "Arrow Down",
+    "tags": [
+      "arrow",
+      "down",
+      "direction",
+      "bottom"
+    ],
+    "motionDesc": "Arrow drops cleanly downward",
+    "sound": {
+      "preset": "swoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "shaft",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "head",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "shaft",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 5v14"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "head",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 13l6 6 6-6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "arrow-left",
+    "pascal": "ArrowLeft",
+    "label": "Arrow Left",
+    "tags": [
+      "arrow",
+      "left",
+      "back",
+      "previous"
+    ],
+    "motionDesc": "Arrow glides cleanly left",
+    "sound": {
+      "preset": "swoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "shaft",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "head",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "shaft",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M19 12H5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "head",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M11 6l-6 6 6 6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "arrow-right",
+    "pascal": "ArrowRight",
+    "label": "Arrow Right",
+    "tags": [
+      "ui",
+      "next",
+      "forward",
+      "direction"
+    ],
+    "motionDesc": "Arrow shaft and tip nudge right with spring overshoot while the trailing dot follows",
+    "sound": {
+      "preset": "swoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "arrow",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "dot",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "arrow",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 12h12"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 7l5 5-5 5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dot",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 4.25,
+              "cy": 12,
+              "r": 0.95,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "arrow-up",
+    "pascal": "ArrowUp",
+    "label": "Arrow Up",
+    "tags": [
+      "arrow",
+      "up",
+      "direction",
+      "top"
+    ],
+    "motionDesc": "Arrow lifts cleanly upward",
+    "sound": {
+      "preset": "swoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "shaft",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "head",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "shaft",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 19V5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "head",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 11l6-6 6 6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "battery",
+    "pascal": "Battery",
+    "label": "Battery",
+    "tags": [
+      "battery",
+      "power",
+      "charge",
+      "energy"
+    ],
+    "motionDesc": "Battery charge bar fills cleanly",
+    "sound": {
+      "preset": "zip",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "tip",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 3,
+              "y": 7,
+              "width": "16",
+              "height": 10,
+              "rx": 2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 10.5v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10.5 10.5v3"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "tip",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M21 10.5v3"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "bell",
+    "pascal": "Bell",
+    "label": "Bell",
+    "tags": [
+      "ui",
+      "notification",
+      "alert",
+      "ring"
+    ],
+    "motionDesc": "Bell rings with a damped pendulum swing while the clapper lags naturally",
+    "sound": {
+      "preset": "bell",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "clapper",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6.5 10a5.5 5.5 0 0 1 11 0c0 3.5 1.5 5 2 5.75H4.5c.5-.75 2-2.25 2-5.75z"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12.5,
+              "r": 0.95,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "clapper",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9.75 18.75a2.5 2.5 0 0 0 4.5 0"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "bookmark",
+    "pascal": "Bookmark",
+    "label": "Bookmark",
+    "tags": [
+      "ui",
+      "save",
+      "ribbon",
+      "pin"
+    ],
+    "motionDesc": "Ribbon drops down briefly and snaps back up like clipping a page",
+    "sound": {
+      "preset": "snap",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "ribbon",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "dot",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "ribbon",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 5.5A2.5 2.5 0 0 1 8.5 3h7A2.5 2.5 0 0 1 18 5.5V20l-6-3.75L6 20V5.5z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dot",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 8.5,
+              "r": 0.95,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "calendar",
+    "pascal": "Calendar",
+    "label": "Calendar",
+    "tags": [
+      "ui",
+      "date",
+      "schedule",
+      "event"
+    ],
+    "motionDesc": "Top binding pins bounce and today's signature date dot pings",
+    "sound": {
+      "preset": "tick",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "frame",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "pins",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "frame",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 3.5,
+              "y": 5,
+              "width": "17",
+              "height": 15.5,
+              "rx": 2.75
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3.5 10h17"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "pins",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8 3v3.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16 3v3.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dot",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 15,
+              "r": 1.2,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "camera",
+    "pascal": "Camera",
+    "label": "Camera",
+    "tags": [
+      "camera",
+      "photo",
+      "capture",
+      "snapshot"
+    ],
+    "motionDesc": "Camera shutter snaps around central lens",
+    "sound": {
+      "preset": "shutter",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "lens",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 8.5A2 2 0 0 1 6 6.5h2l1.5-2h5l1.5 2h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-9Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "lens",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 13,
+              "r": 3.2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "chat",
+    "pascal": "Chat",
+    "label": "Chat",
+    "tags": [
+      "chat",
+      "message",
+      "comment",
+      "bubble"
+    ],
+    "motionDesc": "Chat bubble pops with typing dots",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "bubble",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "dots",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "bubble",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 3v-3H6.5A2.5 2.5 0 0 1 4 14.5v-8Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dots",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 9,
+              "cy": 10.5,
+              "r": 0.9
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 10.5,
+              "r": 0.9
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 15,
+              "cy": 10.5,
+              "r": 0.9
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "check-circle",
+    "pascal": "CheckCircle",
+    "label": "Check Circle",
+    "tags": [
+      "check",
+      "success",
+      "done",
+      "verified"
+    ],
+    "motionDesc": "Success checkmark draws crisply inside circle",
+    "sound": {
+      "preset": "chime",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "circle",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "check",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "circle",
+        "stroke": [
           [
             "circle",
             {
               "cx": 12,
               "cy": 12,
-              "r": 2,
+              "r": 8.5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "check",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8.5 12.2l2.3 2.3 4.7-5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "check",
+    "pascal": "Check",
+    "label": "Check",
+    "tags": [
+      "ui",
+      "done",
+      "success",
+      "confirm"
+    ],
+    "motionDesc": "Checkmark stroke draws itself smoothly with a celebratory dot pop",
+    "sound": {
+      "preset": "chime",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "tick",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "dot",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "tick",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 12.5l4.75 4.75L19 7.25"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dot",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 18.25,
+              "cy": 16.5,
+              "r": 0.95,
               "fill": "currentColor",
               "stroke": "none"
             }
           ]
-        ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "chevron-down",
+    "pascal": "ChevronDown",
+    "label": "Chevron Down",
+    "tags": [
+      "chevron",
+      "down",
+      "expand",
+      "dropdown"
+    ],
+    "motionDesc": "Chevron nudges downward",
+    "sound": {
+      "preset": "tick",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "chevron",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "chevron",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 9l6 6 6-6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "chevron-left",
+    "pascal": "ChevronLeft",
+    "label": "Chevron Left",
+    "tags": [
+      "chevron",
+      "left",
+      "back",
+      "previous"
+    ],
+    "motionDesc": "Chevron nudges left",
+    "sound": {
+      "preset": "tick",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "chevron",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "chevron",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M15 6l-6 6 6 6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "chevron-right",
+    "pascal": "ChevronRight",
+    "label": "Chevron Right",
+    "tags": [
+      "chevron",
+      "right",
+      "next",
+      "forward"
+    ],
+    "motionDesc": "Chevron nudges right",
+    "sound": {
+      "preset": "tick",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "chevron",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "chevron",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 6l6 6-6 6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "chevron-up",
+    "pascal": "ChevronUp",
+    "label": "Chevron Up",
+    "tags": [
+      "chevron",
+      "up",
+      "collapse",
+      "direction"
+    ],
+    "motionDesc": "Chevron nudges upward",
+    "sound": {
+      "preset": "tick",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "chevron",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "chevron",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 15l6-6 6 6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "clock",
+    "pascal": "Clock",
+    "label": "Clock",
+    "tags": [
+      "clock",
+      "time",
+      "schedule",
+      "timer"
+    ],
+    "motionDesc": "Clock minute hand ticks crisply forward",
+    "sound": {
+      "preset": "tick",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "face",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "hands",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "face",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 8.5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "hands",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 7.5V12l3.2 2"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "close",
+    "pascal": "Close",
+    "label": "Close",
+    "tags": [
+      "ui",
+      "dismiss",
+      "cancel",
+      "remove"
+    ],
+    "motionDesc": "Diagonal X snaps with a quick 90° pinch twist and spring settle",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "x",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "dot",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "x",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6.5 6.5l11 11"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17.5 6.5l-11 11"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dot",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 5.5,
+              "r": 0.95,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "copy",
+    "pascal": "Copy",
+    "label": "Copy",
+    "tags": [
+      "copy",
+      "duplicate",
+      "clipboard",
+      "clone"
+    ],
+    "motionDesc": "Front card lifts crisply off backing card",
+    "sound": {
+      "preset": "snap",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "front",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "back",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "front",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 9,
+              "y": 9,
+              "width": "11",
+              "height": 11,
+              "rx": 2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "back",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "download",
+    "pascal": "Download",
+    "label": "Download",
+    "tags": [
+      "download",
+      "save",
+      "import",
+      "file"
+    ],
+    "motionDesc": "Download arrow lands neatly into tray",
+    "sound": {
+      "preset": "swoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "tray",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "arrow",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "tray",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "arrow",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 4v11"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8 11l4 4 4-4"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "edit",
+    "pascal": "Edit",
+    "label": "Edit",
+    "tags": [
+      "edit",
+      "pencil",
+      "write",
+      "compose",
+      "modify"
+    ],
+    "motionDesc": "Pencil nib glides with a subtle writing tilt",
+    "sound": {
+      "preset": "keyclick",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "pencil",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "tip",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "pencil",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M15.5 4.5l4 4-10.5 10.5H5v-4L15.5 4.5Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "tip",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M13 7l4 4"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "external-link",
+    "pascal": "ExternalLink",
+    "label": "External Link",
+    "tags": [
+      "external",
+      "open",
+      "new tab",
+      "outbound"
+    ],
+    "motionDesc": "Outbound arrow launches out of top right corner",
+    "sound": {
+      "preset": "swoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "box",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "arrow",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "box",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M14 5H6a1.5 1.5 0 0 0-1.5 1.5v11A1.5 1.5 0 0 0 6 19h11a1.5 1.5 0 0 0 1.5-1.5V10"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "arrow",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M11 13l8.5-8.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14.5 4.5h5v5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "eye-off",
+    "pascal": "EyeOff",
+    "label": "Eye Off",
+    "tags": [
+      "eye off",
+      "hide",
+      "private",
+      "invisible"
+    ],
+    "motionDesc": "Slash sweeps cleanly across hidden eye",
+    "sound": {
+      "preset": "swoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "lids",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "slash",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "lids",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9.5 6.3C10.3 6.1 11.1 6 12 6c5.5 0 8.8 6 8.8 6a13 13 0 0 1-3 3.6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6.4 7.7C4.5 9.3 3.2 12 3.2 12s3.3 6 8.8 6c1.5 0 2.8-.3 4-.9"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "slash",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 4l16 16"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "eye",
+    "pascal": "Eye",
+    "label": "Eye",
+    "tags": [
+      "eye",
+      "view",
+      "visible",
+      "preview",
+      "watch"
+    ],
+    "motionDesc": "Eye pupil dilates smoothly inside iris",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "lids",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "pupil",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "lids",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "pupil",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 2.6
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "file-text",
+    "pascal": "FileText",
+    "label": "File Text",
+    "tags": [
+      "file",
+      "document",
+      "notes",
+      "page",
+      "text"
+    ],
+    "motionDesc": "Document lines shimmer inside folded page",
+    "sound": {
+      "preset": "keyclick",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "page",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "lines",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "page",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 3.5h8l4 4V20a.5.5 0 0 1-.5.5h-11A.5.5 0 0 1 6 20V3.5Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 3.5v4h4"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "lines",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 12h6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 15.5h4.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "filter",
+    "pascal": "Filter",
+    "label": "Filter",
+    "tags": [
+      "filter",
+      "funnel",
+      "refine",
+      "query"
+    ],
+    "motionDesc": "Funnel narrows smoothly to focus results",
+    "sound": {
+      "preset": "zip",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "funnel",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "funnel",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 5h16l-6 7.5V19l-4-2v-4.5L4 5Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "flag",
+    "pascal": "Flag",
+    "label": "Flag",
+    "tags": [
+      "flag",
+      "report",
+      "milestone",
+      "bookmark"
+    ],
+    "motionDesc": "Flag banner waves gently on vertical staff",
+    "sound": {
+      "preset": "whoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "banner",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "pole",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "banner",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 4.5h12l-2.5 4.5L18 13.5H6v-9Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "pole",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 4v16.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "folder",
+    "pascal": "Folder",
+    "label": "Folder",
+    "tags": [
+      "folder",
+      "directory",
+      "files",
+      "storage"
+    ],
+    "motionDesc": "Folder tab lifts gently to reveal files",
+    "sound": {
+      "preset": "wood",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "folder",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "folder",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3.5 6.5A1.5 1.5 0 0 1 5 5h4.5l2 2H19a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5v-11Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "grid-layout",
+    "pascal": "GridLayout",
+    "label": "Grid Layout",
+    "tags": [
+      "grid",
+      "dashboard",
+      "tiles",
+      "layout"
+    ],
+    "motionDesc": "Four grid tiles pop into crisp alignment",
+    "sound": {
+      "preset": "snap",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "cells",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cells",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 4,
+              "width": "6.5",
+              "height": 6.5,
+              "rx": 1.5
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 13.5,
+              "y": 4,
+              "width": "6.5",
+              "height": 6.5,
+              "rx": 1.5
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 13.5,
+              "width": "6.5",
+              "height": 6.5,
+              "rx": 1.5
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 13.5,
+              "y": 13.5,
+              "width": "6.5",
+              "height": 6.5,
+              "rx": 1.5
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "heart",
+    "pascal": "Heart",
+    "label": "Heart",
+    "tags": [
+      "ui",
+      "like",
+      "favorite",
+      "love"
+    ],
+    "motionDesc": "Double lub-dub heartbeat pulse with a gentle highlight ping",
+    "sound": {
+      "preset": "thump",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "heart",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "heart",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 19.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.4 4.5 4.5 0 0 1 19.5 9.5c0 5.4-7.5 10-7.5 10z"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 8.75,
+              "cy": 9.25,
+              "r": 0.95,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ]
+        ],
+        "fill": []
       }
     ]
   },
@@ -3538,28 +9291,38 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "home",
     "pascal": "Home",
     "label": "Home",
+    "tags": [
+      "ui",
+      "house",
+      "start",
+      "dashboard"
+    ],
     "motionDesc": "House lifts gently with spring settle while the signature dot pings warmly",
     "sound": {
-      "family": "ui",
-      "pitch": 560,
-      "panStart": 0,
-      "panEnd": 0,
-      "duration": 0.11,
-      "interval": 0.72
+      "preset": "wood",
+      "family": "ui"
     },
     "motions": [
       {
         "part": "house",
-        "kind": "translateY",
-        "amount": -1.6,
-        "duration": 420
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
         "part": "dot",
-        "kind": "scalePulse",
-        "amount": 0.5,
-        "delay": 60,
-        "duration": 360
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -3579,22 +9342,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M4 10.5L10.75 4.8a2 2 0 0 1 2.5 0L20 10.5v7A2.5 2.5 0 0 1 17.5 20h-11A2.5 2.5 0 0 1 4 17.5v-7z",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M9.5 20v-4.5a2.5 2.5 0 0 1 5 0V20"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "dot",
@@ -3610,18 +9358,1459 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "image",
+    "pascal": "Image",
+    "label": "Image",
+    "tags": [
+      "image",
+      "photo",
+      "picture",
+      "gallery"
+    ],
+    "motionDesc": "Landscape frame reveals mountain peaks and sun",
+    "sound": {
+      "preset": "shutter",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "frame",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "scene",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "frame",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 4.5,
+              "width": "16",
+              "height": 15,
+              "rx": 2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "scene",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 9,
+              "cy": 9,
+              "r": 1.3
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4.5 17l4.5-4.5 3.5 3.5 3-3 4 4"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "info-circle",
+    "pascal": "InfoCircle",
+    "label": "Info Circle",
+    "tags": [
+      "info",
+      "help",
+      "details",
+      "about"
+    ],
+    "motionDesc": "Info dot pulses softly above stem",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "circle",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "info",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "circle",
+        "stroke": [
           [
             "circle",
             {
               "cx": 12,
-              "cy": 9.5,
-              "r": 1.1,
+              "cy": 12,
+              "r": 8.5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "info",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 11.5v4.5"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 8.2,
+              "r": 0.8
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "layers",
+    "pascal": "Layers",
+    "label": "Layers",
+    "tags": [
+      "layers",
+      "stack",
+      "design",
+      "ui"
+    ],
+    "motionDesc": "Stacked layers separate briefly in elevation",
+    "sound": {
+      "preset": "snap",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "top",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "stack",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "top",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 4l8 4.2-8 4.2-8-4.2L12 4Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "stack",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 12.2l8 4.2 8-4.2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4 16l8 4.2 8-4.2"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "link",
+    "pascal": "Link",
+    "label": "Link",
+    "tags": [
+      "link",
+      "url",
+      "chain",
+      "connect"
+    ],
+    "motionDesc": "Chain links interlock with a crisp snap",
+    "sound": {
+      "preset": "snap",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "left",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "right",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "left",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10 14a3.5 3.5 0 0 1 0-5l2-2a3.5 3.5 0 0 1 5 5l-1 1"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "right",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M14 10a3.5 3.5 0 0 1 0 5l-2 2a3.5 3.5 0 0 1-5-5l1-1"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "list-layout",
+    "pascal": "ListLayout",
+    "label": "List Layout",
+    "tags": [
+      "list",
+      "rows",
+      "items",
+      "feed"
+    ],
+    "motionDesc": "List rows stagger in smoothly",
+    "sound": {
+      "preset": "tick",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "dots",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "lines",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "dots",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 5.5,
+              "cy": 7,
+              "r": 1
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 5.5,
+              "cy": 12,
+              "r": 1
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 5.5,
+              "cy": 17,
+              "r": 1
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "lines",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9.5 7H20"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 12H20"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 17H20"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "lock",
+    "pascal": "Lock",
+    "label": "Lock",
+    "tags": [
+      "lock",
+      "secure",
+      "private",
+      "password"
+    ],
+    "motionDesc": "Padlock shackle clicks shut over body",
+    "sound": {
+      "preset": "lock",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "shackle",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 5,
+              "y": 10.5,
+              "width": "14",
+              "height": 10,
+              "rx": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 15.5,
+              "r": 1.1
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "shackle",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8 10.5V7.5a4 4 0 0 1 8 0v3"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "mail",
+    "pascal": "Mail",
+    "label": "Mail",
+    "tags": [
+      "mail",
+      "email",
+      "inbox",
+      "message",
+      "envelope"
+    ],
+    "motionDesc": "Envelope flap folds cleanly with send swoosh",
+    "sound": {
+      "preset": "swoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "envelope",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "flap",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "envelope",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 3.5,
+              "y": 5.5,
+              "width": "17",
+              "height": 13,
+              "rx": 2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "flap",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4.5 6.5L12 12.5l7.5-6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "map-pin",
+    "pascal": "MapPin",
+    "label": "Map Pin",
+    "tags": [
+      "location",
+      "pin",
+      "map",
+      "place",
+      "gps"
+    ],
+    "motionDesc": "Location pin drops with a crisp bounce",
+    "sound": {
+      "preset": "snap",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "pin",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "dot",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "pin",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 20.5s6.5-5.6 6.5-10.5a6.5 6.5 0 1 0-13 0c0 4.9 6.5 10.5 6.5 10.5Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dot",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 10,
+              "r": 2.2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "map",
+    "pascal": "Map",
+    "label": "Map",
+    "tags": [
+      "map",
+      "navigation",
+      "travel",
+      "directions"
+    ],
+    "motionDesc": "Folded map panels open slightly",
+    "sound": {
+      "preset": "swoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "panels",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "panels",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3.5 6.5l5.5-2 6 2 5.5-2v13l-5.5 2-6-2-5.5 2v-13Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 4.5v13"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 6.5v13"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "maximize",
+    "pascal": "Maximize",
+    "label": "Maximize",
+    "tags": [
+      "maximize",
+      "fullscreen",
+      "expand",
+      "zoom"
+    ],
+    "motionDesc": "Four corner brackets expand outward",
+    "sound": {
+      "preset": "zip",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "corners",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "corners",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 9V4h5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M20 9V4h-5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4 15v5h5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M20 15v5h-5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "menu",
+    "pascal": "Menu",
+    "label": "Menu",
+    "tags": [
+      "ui",
+      "navigation",
+      "hamburger",
+      "list"
+    ],
+    "motionDesc": "Three menu lines slide in a staggered spring wave while the middle dot pops",
+    "sound": {
+      "preset": "tick",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "top",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "mid",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "top",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4.5 7h15"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "mid",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4.5 12h11.5"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 19,
+              "cy": 12,
+              "r": 1,
               "fill": "currentColor",
               "stroke": "none"
             }
           ]
-        ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "bot",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4.5 17h15"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "mic",
+    "pascal": "Mic",
+    "label": "Microphone",
+    "tags": [
+      "mic",
+      "audio",
+      "voice",
+      "record",
+      "podcast"
+    ],
+    "motionDesc": "Microphone capsule bounces smoothly on stand",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "capsule",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "stand",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "capsule",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 9,
+              "y": 3.5,
+              "width": "6",
+              "height": 10,
+              "rx": 3
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "stand",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 11a6 6 0 0 0 12 0"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 17v3.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 20.5h6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "minimize",
+    "pascal": "Minimize",
+    "label": "Minimize",
+    "tags": [
+      "minimize",
+      "shrink",
+      "exit fullscreen"
+    ],
+    "motionDesc": "Four corner brackets pull inward",
+    "sound": {
+      "preset": "zip",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "corners",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "corners",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 4v5H4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 4v5h5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 20v-5H4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15 20v-5h5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "minus",
+    "pascal": "Minus",
+    "label": "Minus",
+    "tags": [
+      "minus",
+      "remove",
+      "subtract",
+      "dash"
+    ],
+    "motionDesc": "Minus bar pulses gently",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "bar",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "bar",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 12h14"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "more-horizontal",
+    "pascal": "MoreHorizontal",
+    "label": "More Horizontal",
+    "tags": [
+      "more",
+      "ellipsis",
+      "options",
+      "menu"
+    ],
+    "motionDesc": "Three option dots bounce in sequence",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "dots",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "dots",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 6,
+              "cy": 12,
+              "r": 1.5
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 1.5
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 18,
+              "cy": 12,
+              "r": 1.5
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "paperclip",
+    "pascal": "Paperclip",
+    "label": "Paperclip",
+    "tags": [
+      "attach",
+      "paperclip",
+      "file",
+      "upload"
+    ],
+    "motionDesc": "Paperclip bends gently with metallic snap",
+    "sound": {
+      "preset": "snap",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "clip",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "clip",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M18.5 10.5l-7.8 7.8a4.2 4.2 0 0 1-6-6l8.5-8.5a2.8 2.8 0 0 1 4 4l-8.2 8.2a1.4 1.4 0 0 1-2-2l7.2-7.2"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "pause",
+    "pascal": "Pause",
+    "label": "Pause",
+    "tags": [
+      "pause",
+      "stop",
+      "hold",
+      "media"
+    ],
+    "motionDesc": "Dual pause bars settle firmly in place",
+    "sound": {
+      "preset": "tick",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "bars",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "bars",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 6,
+              "y": 5,
+              "width": "4",
+              "height": 14,
+              "rx": 1
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 14,
+              "y": 5,
+              "width": "4",
+              "height": 14,
+              "rx": 1
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "phone",
+    "pascal": "Phone",
+    "label": "Phone",
+    "tags": [
+      "phone",
+      "call",
+      "contact",
+      "mobile"
+    ],
+    "motionDesc": "Handset vibrates briefly like an incoming ring",
+    "sound": {
+      "preset": "bell",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "handset",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "handset",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6.5 4h3l1.5 4-2 1.8a11 11 0 0 0 5.2 5.2l1.8-2 4 1.5v3a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4.5 6.2 2 2 0 0 1 6.5 4Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "pin",
+    "pascal": "Pin",
+    "label": "Pin",
+    "tags": [
+      "pin",
+      "tack",
+      "sticky",
+      "save"
+    ],
+    "motionDesc": "Pushpin presses firmly into place",
+    "sound": {
+      "preset": "snap",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "head",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "needle",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "head",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 4h6l-1 5 3 3H7l3-3-1-5Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "needle",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 12v8"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "play",
+    "pascal": "Play",
+    "label": "Play",
+    "tags": [
+      "play",
+      "start",
+      "video",
+      "audio",
+      "media"
+    ],
+    "motionDesc": "Play triangle nudges crisply forward",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "triangle",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "triangle",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 5.2l12 6.8-12 6.8V5.2Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "plus",
+    "pascal": "Plus",
+    "label": "Plus",
+    "tags": [
+      "ui",
+      "add",
+      "create",
+      "new"
+    ],
+    "motionDesc": "Cross rotates 90° with snappy spring overshoot while the corner dot pops",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "cross",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "dot",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cross",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 5v14"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5 12h14"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dot",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 17.5,
+              "cy": 6.5,
+              "r": 0.95,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "refresh",
+    "pascal": "Refresh",
+    "label": "Refresh",
+    "tags": [
+      "refresh",
+      "reload",
+      "sync",
+      "retry"
+    ],
+    "motionDesc": "Circular arrow rotates briskly 360 degrees",
+    "sound": {
+      "preset": "whoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "arc",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "head",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "arc",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M19.5 12a7.5 7.5 0 1 1-2.2-5.3"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "head",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M19.5 4.5v4.2h-4.2"
+            }
+          ]
+        ],
+        "fill": []
       }
     ]
   },
@@ -3630,33 +10819,38 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "search",
     "pascal": "Search",
     "label": "Search",
+    "tags": [
+      "ui",
+      "find",
+      "magnifier",
+      "lookup"
+    ],
     "motionDesc": "Magnifying glass scans with a playful spring sweep and settles back",
     "sound": {
-      "family": "ui",
-      "pitch": 640,
-      "panStart": -0.3,
-      "panEnd": 0.3,
-      "duration": 0.12,
-      "interval": 0.78
+      "preset": "ping",
+      "family": "ui"
     },
     "motions": [
       {
         "part": "lens",
-        "kind": "tilt",
-        "amount": -16,
-        "origin": "bottom right",
-        "duration": 480,
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 280,
-          "damping": 12
+          "stiffness": 360,
+          "damping": 16
         }
       },
       {
         "part": "dot",
-        "kind": "scalePulse",
-        "amount": 0.45,
-        "delay": 80,
-        "duration": 340
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -3678,24 +10872,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 10.75,
-              "cy": 10.75,
-              "r": 6.75,
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M16 16l4.25 4.25"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "dot",
@@ -3711,18 +10888,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 8.5,
-              "cy": 8.5,
-              "r": 1.1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
@@ -3731,25 +10897,26 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "settings",
     "pascal": "Settings",
     "label": "Settings",
+    "tags": [
+      "ui",
+      "gear",
+      "preferences",
+      "config"
+    ],
     "motionDesc": "Gear rotates 90° with crisp mechanical spring overshoot",
     "sound": {
-      "family": "ui",
-      "pitch": 500,
-      "panStart": -0.15,
-      "panEnd": 0.15,
-      "duration": 0.13,
-      "interval": 0.85
+      "preset": "tick",
+      "family": "ui"
     },
     "motions": [
       {
         "part": "gear",
-        "kind": "rotate",
-        "amount": 90,
-        "origin": "center",
-        "duration": 500,
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 280,
-          "damping": 14
+          "stiffness": 360,
+          "damping": 16
         }
       }
     ],
@@ -3824,439 +10991,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 12,
-              "r": 5.25,
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 3.5V5.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M12 18.5v2"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M3.5 12H5.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M18.5 12h2"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M6 6l1.5 1.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M16.5 16.5L18 18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M18 6l-1.5 1.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M7.5 16.5L6 18"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 12,
-              "r": 1.6,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "ui",
-    "name": "user",
-    "pascal": "User",
-    "label": "User",
-    "motionDesc": "Head nods gently while shoulders lift and the signature dot pings",
-    "sound": {
-      "family": "ui",
-      "pitch": 580,
-      "panStart": 0,
-      "panEnd": 0.15,
-      "duration": 0.11,
-      "interval": 0.7
-    },
-    "motions": [
-      {
-        "part": "head",
-        "kind": "translateY",
-        "amount": -1.4,
-        "duration": 400
-      },
-      {
-        "part": "shoulders",
-        "kind": "translateY",
-        "amount": -0.7,
-        "delay": 45,
-        "duration": 380
-      },
-      {
-        "part": "dot",
-        "kind": "scalePulse",
-        "amount": 0.5,
-        "delay": 80,
-        "duration": 340
-      }
-    ],
-    "parts": [
-      {
-        "part": "head",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 8,
-              "r": 3.75
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 8,
-              "r": 3.75,
-              "fill": "currentColor",
-              "fillOpacity": "0.24"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "shoulders",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M5 19.5c.8-3.25 3.6-5 7-5s6.2 1.75 7 5"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M5 19.5c.8-3.25 3.6-5 7-5s6.2 1.75 7 5",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "dot",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 18.25,
-              "cy": 6.25,
-              "r": 0.95,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 18.25,
-              "cy": 6.25,
-              "r": 1.1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "ui",
-    "name": "bell",
-    "pascal": "Bell",
-    "label": "Bell",
-    "motionDesc": "Bell rings with a damped pendulum swing while the clapper lags naturally",
-    "sound": {
-      "family": "ui",
-      "pitch": 880,
-      "panStart": -0.35,
-      "panEnd": 0.35,
-      "duration": 0.18,
-      "interval": 1.02
-    },
-    "motions": [
-      {
-        "part": "body",
-        "kind": "pendulum",
-        "amount": 20,
-        "origin": "center top",
-        "duration": 580,
-        "spring": {
-          "stiffness": 300,
-          "damping": 9
-        }
-      },
-      {
-        "part": "clapper",
-        "kind": "translateX",
-        "amount": 2.2,
-        "delay": 35,
-        "duration": 520,
-        "spring": {
-          "stiffness": 280,
-          "damping": 10
-        }
-      }
-    ],
-    "parts": [
-      {
-        "part": "body",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M6.5 10a5.5 5.5 0 0 1 11 0c0 3.5 1.5 5 2 5.75H4.5c.5-.75 2-2.25 2-5.75z"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 12.5,
-              "r": 0.95,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M6.5 10a5.5 5.5 0 0 1 11 0c0 3.5 1.5 5 2 5.75H4.5c.5-.75 2-2.25 2-5.75z",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 12.5,
-              "r": 1.1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "clapper",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M9.75 18.75a2.5 2.5 0 0 0 4.5 0"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M9.75 18.75a2.5 2.5 0 0 0 4.5 0"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "ui",
-    "name": "heart",
-    "pascal": "Heart",
-    "label": "Heart",
-    "motionDesc": "Double lub-dub heartbeat pulse with a gentle highlight ping",
-    "sound": {
-      "family": "ui",
-      "pitch": 480,
-      "panStart": 0,
-      "panEnd": 0,
-      "duration": 0.14,
-      "interval": 0.65
-    },
-    "motions": [
-      {
-        "part": "heart",
-        "kind": "heartbeat",
-        "origin": "center",
-        "duration": 560
-      }
-    ],
-    "parts": [
-      {
-        "part": "heart",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M12 19.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.4 4.5 4.5 0 0 1 19.5 9.5c0 5.4-7.5 10-7.5 10z"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 8.75,
-              "cy": 9.25,
-              "r": 0.95,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12 19.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.4 4.5 4.5 0 0 1 19.5 9.5c0 5.4-7.5 10-7.5 10z",
-              "fill": "currentColor",
-              "fillOpacity": "0.24"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 8.75,
-              "cy": 9.25,
-              "r": 1.1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "ui",
-    "name": "bookmark",
-    "pascal": "Bookmark",
-    "label": "Bookmark",
-    "motionDesc": "Ribbon drops down briefly and snaps back up like clipping a page",
-    "sound": {
-      "family": "ui",
-      "pitch": 600,
-      "panStart": 0,
-      "panEnd": 0,
-      "duration": 0.1,
-      "interval": 0.65
-    },
-    "motions": [
-      {
-        "part": "ribbon",
-        "kind": "translateY",
-        "amount": 2,
-        "duration": 420,
-        "spring": {
-          "stiffness": 380,
-          "damping": 14
-        }
-      },
-      {
-        "part": "dot",
-        "kind": "scalePulse",
-        "amount": 0.45,
-        "delay": 70,
-        "duration": 340
-      }
-    ],
-    "parts": [
-      {
-        "part": "ribbon",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M6 5.5A2.5 2.5 0 0 1 8.5 3h7A2.5 2.5 0 0 1 18 5.5V20l-6-3.75L6 20V5.5z"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M6 5.5A2.5 2.5 0 0 1 8.5 3h7A2.5 2.5 0 0 1 18 5.5V20l-6-3.75L6 20V5.5z",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "dot",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 8.5,
-              "r": 0.95,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 8.5,
-              "r": 1.1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
@@ -4265,32 +11000,38 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
     "name": "share",
     "pascal": "Share",
     "label": "Share",
+    "tags": [
+      "ui",
+      "export",
+      "upload",
+      "send"
+    ],
     "motionDesc": "Upward share arrow launches cleanly out of the tray and springs back",
     "sound": {
-      "family": "ui",
-      "pitch": 520,
-      "panStart": 0,
-      "panEnd": 0,
-      "duration": 0.13,
-      "interval": 1.45
+      "preset": "swoosh",
+      "family": "ui"
     },
     "motions": [
       {
         "part": "arrow",
-        "kind": "translateY",
-        "amount": -2.6,
-        "duration": 460,
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
-          "stiffness": 340,
-          "damping": 13
+          "stiffness": 360,
+          "damping": 16
         }
       },
       {
         "part": "tray",
         "kind": "translateY",
-        "amount": 0.6,
-        "delay": 40,
-        "duration": 360
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
@@ -4310,20 +11051,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12 14.5V4"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M8.5 7.5L12 4l3.5 3.5"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
         "part": "tray",
@@ -4345,321 +11073,569 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M5 13v4.5A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5V13",
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 17.25,
-              "r": 1.1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
   {
     "category": "ui",
-    "name": "plus",
-    "pascal": "Plus",
-    "label": "Plus",
-    "motionDesc": "Cross rotates 90° with snappy spring overshoot while the corner dot pops",
+    "name": "shield",
+    "pascal": "Shield",
+    "label": "Shield",
+    "tags": [
+      "shield",
+      "protect",
+      "security",
+      "trust"
+    ],
+    "motionDesc": "Protective shield pulses solidly",
     "sound": {
-      "family": "ui",
-      "pitch": 680,
-      "panStart": 0,
-      "panEnd": 0.15,
-      "duration": 0.09,
-      "interval": 1.2
+      "preset": "lock",
+      "family": "ui"
     },
     "motions": [
       {
-        "part": "cross",
-        "kind": "rotate",
-        "amount": 90,
-        "origin": "center",
-        "duration": 420,
+        "part": "shield",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "shield",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3l7.5 3v5.5c0 4.6-3.1 7.9-7.5 9.5-4.4-1.6-7.5-4.9-7.5-9.5V6L12 3Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "sliders",
+    "pascal": "Sliders",
+    "label": "Sliders",
+    "tags": [
+      "sliders",
+      "controls",
+      "preferences",
+      "equalizer"
+    ],
+    "motionDesc": "Control knobs glide along horizontal rails",
+    "sound": {
+      "preset": "zip",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "rails",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "knobs",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
         "spring": {
           "stiffness": 380,
-          "damping": 16
+          "damping": 15
         }
-      },
-      {
-        "part": "dot",
-        "kind": "scalePulse",
-        "amount": 0.5,
-        "delay": 60,
-        "duration": 320
       }
     ],
     "parts": [
       {
-        "part": "bg",
-        "stroke": [],
-        "fill": [
-          [
-            "rect",
-            {
-              "x": 3.5,
-              "y": 3.5,
-              "width": 17,
-              "height": 17,
-              "rx": 4.5,
-              "fill": "currentColor",
-              "fillOpacity": "0.18",
-              "stroke": "none"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "cross",
+        "part": "rails",
         "stroke": [
           [
             "path",
             {
-              "d": "M12 5v14"
+              "d": "M4 7h16"
             }
           ],
           [
             "path",
             {
-              "d": "M5 12h14"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M12 7.5v9"
+              "d": "M4 12h16"
             }
           ],
           [
             "path",
             {
-              "d": "M7.5 12h9"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "dot",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 17.5,
-              "cy": 6.5,
-              "r": 0.95,
-              "fill": "currentColor",
-              "stroke": "none"
+              "d": "M4 17h16"
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      },
+      {
+        "part": "knobs",
+        "stroke": [
           [
             "circle",
             {
-              "cx": 16.5,
-              "cy": 7.5,
-              "r": 1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "ui",
-    "name": "close",
-    "pascal": "Close",
-    "label": "Close",
-    "motionDesc": "Diagonal X snaps with a quick 90° pinch twist and spring settle",
-    "sound": {
-      "family": "ui",
-      "pitch": 540,
-      "panStart": 0.15,
-      "panEnd": -0.15,
-      "duration": 0.09,
-      "interval": 0.65
-    },
-    "motions": [
-      {
-        "part": "x",
-        "kind": "rotate",
-        "amount": 90,
-        "origin": "center",
-        "duration": 380,
-        "spring": {
-          "stiffness": 420,
-          "damping": 16
-        }
-      },
-      {
-        "part": "dot",
-        "kind": "scalePulse",
-        "amount": 0.45,
-        "delay": 50,
-        "duration": 300
-      }
-    ],
-    "parts": [
-      {
-        "part": "bg",
-        "stroke": [],
-        "fill": [
-          [
-            "rect",
-            {
-              "x": 3.5,
-              "y": 3.5,
-              "width": 17,
-              "height": 17,
-              "rx": 4.5,
-              "fill": "currentColor",
-              "fillOpacity": "0.18",
-              "stroke": "none"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "x",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M6.5 6.5l11 11"
+              "cx": 9,
+              "cy": 7,
+              "r": 1.8
             }
           ],
           [
-            "path",
-            {
-              "d": "M17.5 6.5l-11 11"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M8.5 8.5l7 7"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M15.5 8.5l-7 7"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "dot",
-        "stroke": [
-          [
             "circle",
             {
-              "cx": 12,
-              "cy": 5.5,
-              "r": 0.95,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 6.25,
-              "r": 0.95,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
-      }
-    ]
-  },
-  {
-    "category": "ui",
-    "name": "check",
-    "pascal": "Check",
-    "label": "Check",
-    "motionDesc": "Checkmark stroke draws itself smoothly with a celebratory dot pop",
-    "sound": {
-      "family": "ui",
-      "pitch": 620,
-      "panStart": -0.2,
-      "panEnd": 0.25,
-      "duration": 0.13,
-      "interval": 1.35
-    },
-    "motions": [
-      {
-        "part": "tick",
-        "kind": "draw",
-        "duration": 380
-      },
-      {
-        "part": "dot",
-        "kind": "scalePulse",
-        "amount": 0.55,
-        "delay": 160,
-        "duration": 320
-      }
-    ],
-    "parts": [
-      {
-        "part": "bg",
-        "stroke": [],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 12,
+              "cx": 15,
               "cy": 12,
-              "r": 8.5,
-              "fill": "currentColor",
-              "fillOpacity": "0.18",
-              "stroke": "none"
+              "r": 1.8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 10,
+              "cy": 17,
+              "r": 1.8
             }
           ]
-        ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "sort",
+    "pascal": "Sort",
+    "label": "Sort",
+    "tags": [
+      "sort",
+      "order",
+      "ascending",
+      "descending"
+    ],
+    "motionDesc": "Up and down sort arrows swap gently",
+    "sound": {
+      "preset": "zip",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "up",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
-        "part": "tick",
+        "part": "down",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "up",
         "stroke": [
           [
             "path",
             {
-              "d": "M5 12.5l4.75 4.75L19 7.25"
+              "d": "M8 19V5"
             }
-          ]
-        ],
-        "fill": [
+          ],
           [
             "path",
             {
-              "d": "M7.5 12.25l3 3 6-6.5"
+              "d": "M5 8l3-3 3 3"
             }
           ]
-        ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "down",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M16 5v14"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13 16l3 3 3-3"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "star",
+    "pascal": "Star",
+    "label": "Star",
+    "tags": [
+      "star",
+      "favorite",
+      "rating",
+      "featured"
+    ],
+    "motionDesc": "Star scales up with a celebratory sparkle",
+    "sound": {
+      "preset": "sparkle",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "star",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "star",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3.5l2.6 5.3 5.9.8-4.3 4.1 1 5.8L12 16.7l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8L12 3.5Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "trash",
+    "pascal": "Trash",
+    "label": "Trash",
+    "tags": [
+      "trash",
+      "delete",
+      "remove",
+      "bin"
+    ],
+    "motionDesc": "Trash lid lifts slightly before snapping shut",
+    "sound": {
+      "preset": "crumple",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "bin",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "lid",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "bin",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 7h12l-1 13a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 20L6 7Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10 11v6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 11v6"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "lid",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 7h16"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 7V4.5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1V7"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "unlock",
+    "pascal": "Unlock",
+    "label": "Unlock",
+    "tags": [
+      "unlock",
+      "open",
+      "access",
+      "security"
+    ],
+    "motionDesc": "Padlock shackle springs open cleanly",
+    "sound": {
+      "preset": "lock",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "shackle",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 5,
+              "y": 10.5,
+              "width": "14",
+              "height": 10,
+              "rx": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 15.5,
+              "r": 1.1
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "shackle",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8 10.5V7.5a4 4 0 0 1 7.6-1.6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "upload",
+    "pascal": "Upload",
+    "label": "Upload",
+    "tags": [
+      "upload",
+      "export",
+      "send",
+      "share"
+    ],
+    "motionDesc": "Upload arrow springs upward out of tray",
+    "sound": {
+      "preset": "whoosh",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "tray",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "arrow",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "tray",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "arrow",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 15V4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8 8l4-4 4 4"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "user",
+    "pascal": "User",
+    "label": "User",
+    "tags": [
+      "ui",
+      "profile",
+      "account",
+      "person"
+    ],
+    "motionDesc": "Head nods gently while shoulders lift and the signature dot pings",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "head",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "shoulders",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "head",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 8,
+              "r": 3.75
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "shoulders",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 19.5c.8-3.25 3.6-5 7-5s6.2 1.75 7 5"
+            }
+          ]
+        ],
+        "fill": []
       },
       {
         "part": "dot",
@@ -4668,78 +11644,1753 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             "circle",
             {
               "cx": 18.25,
-              "cy": 16.5,
+              "cy": 6.25,
               "r": 0.95,
               "fill": "currentColor",
               "stroke": "none"
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "users",
+    "pascal": "Users",
+    "label": "Users",
+    "tags": [
+      "users",
+      "team",
+      "group",
+      "people",
+      "community"
+    ],
+    "motionDesc": "Team avatars pop gently in unison",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "main",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "second",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "main",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 9.5,
+              "cy": 8.5,
+              "r": 3
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3.5 19.5a6 6 0 0 1 12 0"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "second",
+        "stroke": [
           [
             "circle",
             {
               "cx": 16.5,
-              "cy": 16,
-              "r": 0.95,
-              "fill": "currentColor",
-              "stroke": "none"
+              "cy": 9.5,
+              "r": 2.2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16.5 14a4.5 4.5 0 0 1 4 4.5"
             }
           ]
-        ]
+        ],
+        "fill": []
       }
     ]
   },
   {
     "category": "ui",
-    "name": "arrow-right",
-    "pascal": "ArrowRight",
-    "label": "Arrow Right",
-    "motionDesc": "Arrow shaft and tip nudge right with spring overshoot while the trailing dot follows",
+    "name": "video",
+    "pascal": "Video",
+    "label": "Video",
+    "tags": [
+      "video",
+      "film",
+      "record",
+      "camera",
+      "media"
+    ],
+    "motionDesc": "Video camera lens pulses while recording",
     "sound": {
-      "family": "ui",
-      "pitch": 600,
-      "panStart": -0.35,
-      "panEnd": 0.35,
-      "duration": 0.11,
-      "interval": 1.2
+      "preset": "shutter",
+      "family": "ui"
     },
     "motions": [
       {
-        "part": "arrow",
-        "kind": "translateX",
-        "amount": 2.6,
-        "duration": 420,
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
         "spring": {
           "stiffness": 360,
-          "damping": 14
+          "damping": 16
+        }
+      },
+      {
+        "part": "lens",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 3.5,
+              "y": 6.5,
+              "width": "12.5",
+              "height": 11,
+              "rx": 2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "lens",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M16 10l4.5-2.5v9L16 14v-4Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "volume-high",
+    "pascal": "VolumeHigh",
+    "label": "Volume High",
+    "tags": [
+      "volume",
+      "sound",
+      "audio",
+      "speaker"
+    ],
+    "motionDesc": "Sound waves radiate outward from speaker cone",
+    "sound": {
+      "preset": "chime",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "speaker",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "waves",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "speaker",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "waves",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M15.5 9a4.5 4.5 0 0 1 0 6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18 6.5a8 8 0 0 1 0 11"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "volume-mute",
+    "pascal": "VolumeMute",
+    "label": "Volume Mute",
+    "tags": [
+      "mute",
+      "silent",
+      "sound off",
+      "speaker"
+    ],
+    "motionDesc": "Cross marks crisply beside muted speaker",
+    "sound": {
+      "preset": "pop",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "speaker",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "cross",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "speaker",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 9.5h3.5L12 5.5v13l-4.5-4H4v-5Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "cross",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M16 9.5l4 5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M20 9.5l-4 5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "ui",
+    "name": "wifi",
+    "pascal": "Wifi",
+    "label": "Wi-Fi",
+    "tags": [
+      "wifi",
+      "wireless",
+      "internet",
+      "signal"
+    ],
+    "motionDesc": "Signal arcs radiate upward from emitter dot",
+    "sound": {
+      "preset": "ping",
+      "family": "ui"
+    },
+    "motions": [
+      {
+        "part": "arcs",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
         }
       },
       {
         "part": "dot",
-        "kind": "translateX",
-        "amount": 1.8,
-        "delay": 50,
-        "duration": 400
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
       {
-        "part": "bg",
-        "stroke": [],
-        "fill": [
+        "part": "arcs",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3.5 9.5a13 13 0 0 1 17 0"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6.8 13a8.2 8.2 0 0 1 10.4 0"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10 16.2a3.5 3.5 0 0 1 4 0"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dot",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 19,
+              "r": 1.1
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "bird",
+    "pascal": "Bird",
+    "label": "Bird",
+    "tags": [
+      "bird",
+      "fly",
+      "chirp",
+      "nature",
+      "wildlife"
+    ],
+    "motionDesc": "Bird wing flaps gently in flight",
+    "sound": {
+      "preset": "chirp",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "eye",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M16 7a3 3 0 0 0-3 3v1c-3.5 0-6.5-1.5-9-4 0 5 2.5 9.5 7.5 11 4.5 0 7.5-3 7.5-7.5V9l2-1.5L19 7h-3Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "eye",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 15.5,
+              "cy": 9.2,
+              "r": 0.8
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "cloud",
+    "pascal": "Cloud",
+    "label": "Cloud",
+    "tags": [
+      "cloud",
+      "sky",
+      "overcast",
+      "weather"
+    ],
+    "motionDesc": "Cloud drifts smoothly across the sky",
+    "sound": {
+      "preset": "whoosh",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "cloud",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cloud",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 18h10.5a4 4 0 0 0 .5-7.9A5.5 5.5 0 0 0 7.2 8.5 4 4 0 0 0 7 18Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "compass",
+    "pascal": "Compass",
+    "label": "Compass",
+    "tags": [
+      "compass",
+      "explore",
+      "direction",
+      "navigate"
+    ],
+    "motionDesc": "Compass needle swings cleanly to true north",
+    "sound": {
+      "preset": "tick",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "ring",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "needle",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "ring",
+        "stroke": [
           [
             "circle",
             {
               "cx": 12,
               "cy": 12,
-              "r": 8.5,
-              "fill": "currentColor",
-              "fillOpacity": "0.18",
-              "stroke": "none"
+              "r": 8.5
             }
           ]
-        ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "needle",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M15.2 8.8l-1.8 4.6-4.6 1.8 1.8-4.6 4.6-1.8Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "droplet",
+    "pascal": "Droplet",
+    "label": "Droplet",
+    "tags": [
+      "water",
+      "drop",
+      "rain",
+      "hydration"
+    ],
+    "motionDesc": "Water droplet ripples softly upon landing",
+    "sound": {
+      "preset": "water",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "drop",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "drop",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3.5s6.5 6.8 6.5 11.2a6.5 6.5 0 1 1-13 0C5.5 10.3 12 3.5 12 3.5Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "fish",
+    "pascal": "Fish",
+    "label": "Fish",
+    "tags": [
+      "fish",
+      "ocean",
+      "sea",
+      "aquatic",
+      "nature"
+    ],
+    "motionDesc": "Fish tail wags smoothly forward",
+    "sound": {
+      "preset": "water",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "eye",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 12c2.8-4 7-5.5 11.5-3.5L20 6v12l-4.5-2.5C11 17.5 6.8 16 4 12Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "eye",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 8.5,
+              "cy": 11.2,
+              "r": 0.9
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "flame",
+    "pascal": "Flame",
+    "label": "Flame",
+    "tags": [
+      "fire",
+      "flame",
+      "hot",
+      "trending",
+      "energy"
+    ],
+    "motionDesc": "Flame tongue flickers lively upward",
+    "sound": {
+      "preset": "whoosh",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "outer",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "outer",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3.5c3.5 3.5 6 6.8 6 10.5a6 6 0 1 1-12 0c0-2.5 1.2-4.8 3-6.8.2 1.8 1.2 2.8 2 2.8.5-2.5 1-4.8 1-6.5Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "flower",
+    "pascal": "Flower",
+    "label": "Flower",
+    "tags": [
+      "flower",
+      "bloom",
+      "garden",
+      "spring",
+      "nature"
+    ],
+    "motionDesc": "Blossom spins gently around center pistil",
+    "sound": {
+      "preset": "chirp",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "petals",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "center",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "petals",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 7,
+              "r": 2.6
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 17,
+              "cy": 12,
+              "r": 2.6
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 17,
+              "r": 2.6
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 7,
+              "cy": 12,
+              "r": 2.6
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "center",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 2.4
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "globe",
+    "pascal": "Globe",
+    "label": "Globe",
+    "tags": [
+      "globe",
+      "earth",
+      "world",
+      "web",
+      "planet"
+    ],
+    "motionDesc": "World meridians rotate smoothly",
+    "sound": {
+      "preset": "ping",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "sphere",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "grid",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "sphere",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 8.5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "grid",
+        "stroke": [
+          [
+            "ellipse",
+            {
+              "cx": 12,
+              "cy": 12,
+              "rx": 4,
+              "ry": 8.5
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3.8 12h16.4"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "leaf",
+    "pascal": "Leaf",
+    "label": "Leaf",
+    "tags": [
+      "leaf",
+      "eco",
+      "plant",
+      "nature",
+      "organic"
+    ],
+    "motionDesc": "Leaf flutters gently on its stem",
+    "sound": {
+      "preset": "swoosh",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "blade",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "vein",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "blade",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 19c1-8.5 6.5-14 14.5-14.5C19 12.5 13.5 18 5 19Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "vein",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 19l8.5-8.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "moon",
+    "pascal": "Moon",
+    "label": "Moon",
+    "tags": [
+      "moon",
+      "night",
+      "dark mode",
+      "sleep"
+    ],
+    "motionDesc": "Crescent moon rocks gently in the night sky",
+    "sound": {
+      "preset": "chime",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "crescent",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "crescent",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "mountain",
+    "pascal": "Mountain",
+    "label": "Mountain",
+    "tags": [
+      "mountain",
+      "peak",
+      "hiking",
+      "nature",
+      "outdoors"
+    ],
+    "motionDesc": "Alpine peaks rise cleanly above the ridgeline",
+    "sound": {
+      "preset": "drum",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "peaks",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "snow",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "peaks",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 19l6.5-11 4 6.5L16 11l5 8H3Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "snow",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7.5 11.5l2 1.2 2-1.2"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "paw",
+    "pascal": "Paw",
+    "label": "Paw",
+    "tags": [
+      "paw",
+      "pet",
+      "animal",
+      "dog",
+      "cat"
+    ],
+    "motionDesc": "Paw print pads bounce playfully",
+    "sound": {
+      "preset": "pop",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "pad",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "toes",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "pad",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 12.5c2.5 0 4.5 2.2 4.5 4.2a2.5 2.5 0 0 1-2.5 2.5h-4a2.5 2.5 0 0 1-2.5-2.5c0-2 2-4.2 4.5-4.2Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "toes",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 7,
+              "cy": 9.5,
+              "r": 1.4
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 10.2,
+              "cy": 7,
+              "r": 1.4
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 13.8,
+              "cy": 7,
+              "r": 1.4
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 17,
+              "cy": 9.5,
+              "r": 1.4
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "rain",
+    "pascal": "Rain",
+    "label": "Rain",
+    "tags": [
+      "rain",
+      "shower",
+      "drops",
+      "weather"
+    ],
+    "motionDesc": "Raindrops fall steadily beneath cloud",
+    "sound": {
+      "preset": "rain",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "cloud",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "drops",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cloud",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6.5 15h11a3.2 3.2 0 0 0 .4-6.4A4.5 4.5 0 0 0 8.2 7.4a3.2 3.2 0 0 0-1.7 7.6Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "drops",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8.5 17.5l-1 3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12.5 17.5l-1 3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16.5 17.5l-1 3"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "rainbow",
+    "pascal": "Rainbow",
+    "label": "Rainbow",
+    "tags": [
+      "rainbow",
+      "color",
+      "arc",
+      "sky",
+      "weather"
+    ],
+    "motionDesc": "Three concentric rainbow arcs shimmer in sequence",
+    "sound": {
+      "preset": "sparkle",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "arcs",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "inner",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "arcs",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3.5 17.5a8.5 8.5 0 0 1 17 0"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6.5 17.5a5.5 5.5 0 0 1 11 0"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "inner",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9.5 17.5a2.5 2.5 0 0 1 5 0"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "seedling",
+    "pascal": "Seedling",
+    "label": "Seedling",
+    "tags": [
+      "sprout",
+      "growth",
+      "plant",
+      "nature",
+      "startup"
+    ],
+    "motionDesc": "Twin sprout leaves unfurl upward",
+    "sound": {
+      "preset": "pop",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "stem",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "leaves",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "stem",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 20V10"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 20h10"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "leaves",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 11c0-4 3-6.5 7-6.5 0 4-3 6.5-7 6.5Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 13c0-3.5-2.5-5.5-6-5.5 0 3.5 2.5 5.5 6 5.5Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "snowflake",
+    "pascal": "Snowflake",
+    "label": "Snowflake",
+    "tags": [
+      "snow",
+      "cold",
+      "winter",
+      "frost",
+      "ice"
+    ],
+    "motionDesc": "Crystalline snowflake spins delicately",
+    "sound": {
+      "preset": "sparkle",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "axes",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "tips",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "axes",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3.5v17"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4.6 7.8l14.8 8.4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M19.4 7.8L4.6 16.2"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "tips",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10 5.5l2 2 2-2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10 18.5l2-2 2 2"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "sun",
+    "pascal": "Sun",
+    "label": "Sun",
+    "tags": [
+      "sun",
+      "day",
+      "light",
+      "bright",
+      "weather"
+    ],
+    "motionDesc": "Sun rays rotate warmly around glowing core",
+    "sound": {
+      "preset": "sparkle",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "core",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "rays",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "core",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 4
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "rays",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3v2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 19v2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3 12h2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M19 12h2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5.6 5.6l1.4 1.4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17 17l1.4 1.4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18.4 5.6L17 7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 17l-1.4 1.4"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "sunrise",
+    "pascal": "Sunrise",
+    "label": "Sunrise",
+    "tags": [
+      "sunrise",
+      "morning",
+      "dawn",
+      "horizon"
+    ],
+    "motionDesc": "Sun rises smoothly above horizon line",
+    "sound": {
+      "preset": "sparkle",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "sun",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "rays",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "sun",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7.5 15a4.5 4.5 0 0 1 9 0h-9Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3.5 15h17"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5.5 18.5h13"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "rays",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 5v3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6.5 9.5l1.5 1.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17.5 9.5L16 11"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "sunset",
+    "pascal": "Sunset",
+    "label": "Sunset",
+    "tags": [
+      "sunset",
+      "dusk",
+      "evening",
+      "horizon"
+    ],
+    "motionDesc": "Evening sun dips gently toward the horizon",
+    "sound": {
+      "preset": "chime",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "sun",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "arrow",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "sun",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7.5 15a4.5 4.5 0 0 1 9 0h-9Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3.5 15h17"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6.5 18.5h11"
+            }
+          ]
+        ],
+        "fill": []
       },
       {
         "part": "arrow",
@@ -4747,336 +13398,2258 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
           [
             "path",
             {
-              "d": "M7 12h12"
+              "d": "M12 5v5"
             }
           ],
           [
             "path",
             {
-              "d": "M14 7l5 5-5 5"
+              "d": "M9.5 7.5L12 10l2.5-2.5"
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M8.5 12h8"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M13 8.5L16.5 12 13 15.5"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "dot",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 4.25,
-              "cy": 12,
-              "r": 0.95,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 6.25,
-              "cy": 12,
-              "r": 0.95,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
   {
-    "category": "ui",
-    "name": "menu",
-    "pascal": "Menu",
-    "label": "Menu",
-    "motionDesc": "Three menu lines slide in a staggered spring wave while the middle dot pops",
+    "category": "weather-nature",
+    "name": "thermometer",
+    "pascal": "Thermometer",
+    "label": "Thermometer",
+    "tags": [
+      "temperature",
+      "heat",
+      "cold",
+      "weather"
+    ],
+    "motionDesc": "Mercury bulb warms and rises inside tube",
     "sound": {
-      "family": "ui",
-      "pitch": 580,
-      "panStart": -0.25,
-      "panEnd": 0.25,
-      "duration": 0.12,
-      "interval": 1.12
+      "preset": "zip",
+      "family": "weather-nature"
     },
     "motions": [
       {
-        "part": "top",
-        "kind": "translateX",
-        "amount": 1.6,
-        "duration": 380
+        "part": "tube",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
-        "part": "mid",
-        "kind": "translateX",
-        "amount": 2.2,
-        "delay": 50,
-        "duration": 380
-      },
-      {
-        "part": "bot",
-        "kind": "translateX",
-        "amount": 1.6,
-        "delay": 100,
-        "duration": 380
+        "part": "mercury",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
       {
-        "part": "bg",
-        "stroke": [],
-        "fill": [
+        "part": "tube",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M14 14.5V5.5a2 2 0 1 0-4 0v9a3.5 3.5 0 1 0 4 0Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "mercury",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 17.2,
+              "r": 1.3
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 11v5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "thunderstorm",
+    "pascal": "Thunderstorm",
+    "label": "Thunderstorm",
+    "tags": [
+      "storm",
+      "lightning",
+      "thunder",
+      "weather"
+    ],
+    "motionDesc": "Lightning bolt flashes beneath storm cloud",
+    "sound": {
+      "preset": "rain",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "cloud",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "bolt",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cloud",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6.5 14.5h11a3.2 3.2 0 0 0 .4-6.4A4.5 4.5 0 0 0 8.2 7a3.2 3.2 0 0 0-1.7 7.5Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "bolt",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M13 13l-2.5 4.5h3L11.5 21"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "tree",
+    "pascal": "Tree",
+    "label": "Tree",
+    "tags": [
+      "tree",
+      "forest",
+      "nature",
+      "eco",
+      "green"
+    ],
+    "motionDesc": "Tree canopy sways softly in the breeze",
+    "sound": {
+      "preset": "wood",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "canopy",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "trunk",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "canopy",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3.5l6 7.5h-2.5l3 5.5H5.5l3-5.5H6l6-7.5Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "trunk",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 16.5v4"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "waves",
+    "pascal": "Waves",
+    "label": "Waves",
+    "tags": [
+      "ocean",
+      "sea",
+      "water",
+      "surf",
+      "nature"
+    ],
+    "motionDesc": "Ocean waves roll smoothly across",
+    "sound": {
+      "preset": "water",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "waves",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "crest",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "waves",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 8.5c2-1.5 4 1.5 6 0s4 1.5 6 0 4 1.5 6 0"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3 13c2-1.5 4 1.5 6 0s4 1.5 6 0 4 1.5 6 0"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "crest",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 17.5c2-1.5 4 1.5 6 0s4 1.5 6 0 4 1.5 6 0"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "weather-nature",
+    "name": "wind",
+    "pascal": "Wind",
+    "label": "Wind",
+    "tags": [
+      "wind",
+      "breeze",
+      "air",
+      "gust",
+      "weather"
+    ],
+    "motionDesc": "Wind gusts curl smoothly to the right",
+    "sound": {
+      "preset": "whoosh",
+      "family": "weather-nature"
+    },
+    "motions": [
+      {
+        "part": "gusts",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "gusts",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3.5 9h11a2.5 2.5 0 1 0-2.5-2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3.5 13h14a2.5 2.5 0 1 1-2.5 2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3.5 17h7.5a2 2 0 1 1-2 2"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "award",
+    "pascal": "Award",
+    "label": "Award",
+    "tags": [
+      "award",
+      "medal",
+      "badge",
+      "winner",
+      "achievement"
+    ],
+    "motionDesc": "Award medallion shines above twin ribbons",
+    "sound": {
+      "preset": "chime",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "medal",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "ribbons",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "medal",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 9.5,
+              "r": 5.5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "ribbons",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 14.2L7.5 20.5 12 18.2l4.5 2.3L15 14.2"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "bank",
+    "pascal": "Bank",
+    "label": "Bank",
+    "tags": [
+      "bank",
+      "finance",
+      "institution",
+      "vault",
+      "money"
+    ],
+    "motionDesc": "Bank pediment and pillars settle solidly",
+    "sound": {
+      "preset": "coin",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "roof",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "columns",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "roof",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3.5 9L12 4l8.5 5h-17Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "columns",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 9v8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10 9v8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 9v8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18 9v8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4 17h16"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3 20h18"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "bar-chart",
+    "pascal": "BarChart",
+    "label": "Bar Chart",
+    "tags": [
+      "chart",
+      "analytics",
+      "stats",
+      "revenue"
+    ],
+    "motionDesc": "Chart bars spring up in staggered height",
+    "sound": {
+      "preset": "zip",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "axis",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "bars",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "axis",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 19.5h16"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "bars",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 5.5,
+              "y": 12,
+              "width": "3",
+              "height": 7.5,
+              "rx": 0.8
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 10.5,
+              "y": 8,
+              "width": "3",
+              "height": 11.5,
+              "rx": 0.8
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 15.5,
+              "y": 4.5,
+              "width": "3",
+              "height": 15,
+              "rx": 0.8
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "barcode",
+    "pascal": "Barcode",
+    "label": "Barcode",
+    "tags": [
+      "barcode",
+      "scan",
+      "sku",
+      "retail",
+      "inventory"
+    ],
+    "motionDesc": "Scanner beam sweeps crisply across barcode bars",
+    "sound": {
+      "preset": "ping",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "bars",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "bars",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 6v12"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7.5 6v12"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M11 6v12"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 6v12"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17.5 6v12"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M20 6v12"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "briefcase",
+    "pascal": "Briefcase",
+    "label": "Briefcase",
+    "tags": [
+      "business",
+      "work",
+      "job",
+      "portfolio",
+      "pro"
+    ],
+    "motionDesc": "Briefcase latch clicks neatly shut",
+    "sound": {
+      "preset": "lock",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "case",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "handle",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "case",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 3.5,
+              "y": 7.5,
+              "width": "17",
+              "height": 12,
+              "rx": 2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "handle",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 7.5V5.5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5.5v2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3.5 12.5h17"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "calculator",
+    "pascal": "Calculator",
+    "label": "Calculator",
+    "tags": [
+      "calculator",
+      "math",
+      "budget",
+      "accounting"
+    ],
+    "motionDesc": "Keypad clicks beneath crisp numeric display",
+    "sound": {
+      "preset": "keyclick",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "keys",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 5,
+              "y": 3.5,
+              "width": "14",
+              "height": 17,
+              "rx": 2
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 8,
+              "y": 6.5,
+              "width": "8",
+              "height": 3,
+              "rx": 0.8
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "keys",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 8.5,
+              "cy": 13,
+              "r": 0.8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 13,
+              "r": 0.8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 15.5,
+              "cy": 13,
+              "r": 0.8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 8.5,
+              "cy": 16.8,
+              "r": 0.8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 16.8,
+              "r": 0.8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 15.5,
+              "cy": 16.8,
+              "r": 0.8
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "cart",
+    "pascal": "Cart",
+    "label": "Shopping Cart",
+    "tags": [
+      "cart",
+      "shop",
+      "ecommerce",
+      "buy",
+      "checkout"
+    ],
+    "motionDesc": "Cart basket glides forward on rolling wheels",
+    "sound": {
+      "preset": "coin",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "basket",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "wheels",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "basket",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3.5 5h2.5l1.2 2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7.2 7.5H20.5l-2 7H8.5l-1.3-7Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "wheels",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 9.5,
+              "cy": 18.5,
+              "r": 1.5
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 17,
+              "cy": 18.5,
+              "r": 1.5
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "coins",
+    "pascal": "Coins",
+    "label": "Coins",
+    "tags": [
+      "coins",
+      "money",
+      "currency",
+      "savings"
+    ],
+    "motionDesc": "Stacked coins clink brightly together",
+    "sound": {
+      "preset": "coin",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "front",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "back",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "front",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 9.5,
+              "cy": 13.5,
+              "r": 5.5
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "back",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M14.5 5a5.5 5.5 0 0 1 4.5 8.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "credit-card",
+    "pascal": "CreditCard",
+    "label": "Credit Card",
+    "tags": [
+      "card",
+      "payment",
+      "pay",
+      "checkout",
+      "bank"
+    ],
+    "motionDesc": "Card tilts crisply showing magnetic stripe",
+    "sound": {
+      "preset": "snap",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "card",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "stripe",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "card",
+        "stroke": [
           [
             "rect",
             {
               "x": 3,
-              "y": 4,
-              "width": 18,
-              "height": 16,
-              "rx": 4,
-              "fill": "currentColor",
-              "fillOpacity": "0.18",
-              "stroke": "none"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "top",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M4.5 7h15"
+              "y": 5.5,
+              "width": "18",
+              "height": 13,
+              "rx": 2
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M6.5 8.5h11"
-            }
-          ]
-        ]
+        "fill": []
       },
       {
-        "part": "mid",
+        "part": "stripe",
         "stroke": [
           [
             "path",
             {
-              "d": "M4.5 12h11.5"
+              "d": "M3 10h18"
             }
           ],
           [
-            "circle",
+            "path",
             {
-              "cx": 19,
-              "cy": 12,
-              "r": 1,
-              "fill": "currentColor",
-              "stroke": "none"
+              "d": "M7 14.5h4"
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M6.5 12h8"
-            }
-          ],
-          [
-            "circle",
-            {
-              "cx": 17.25,
-              "cy": 12,
-              "r": 1,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "bot",
-        "stroke": [
-          [
-            "path",
-            {
-              "d": "M4.5 17h15"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M6.5 15.5h11"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   },
   {
-    "category": "ui",
-    "name": "calendar",
-    "pascal": "Calendar",
-    "label": "Calendar",
-    "motionDesc": "Top binding pins bounce and today's signature date dot pings",
+    "category": "commerce-finance",
+    "name": "dollar-sign",
+    "pascal": "DollarSign",
+    "label": "Dollar Sign",
+    "tags": [
+      "dollar",
+      "usd",
+      "money",
+      "price",
+      "currency"
+    ],
+    "motionDesc": "Currency mark rings with a crisp metallic clink",
     "sound": {
-      "family": "ui",
-      "pitch": 640,
-      "panStart": 0,
-      "panEnd": 0,
-      "duration": 0.11,
-      "interval": 0.75
+      "preset": "coin",
+      "family": "commerce-finance"
     },
     "motions": [
       {
-        "part": "pins",
-        "kind": "translateY",
-        "amount": -1.6,
-        "duration": 400
+        "part": "s",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
       },
       {
-        "part": "dot",
-        "kind": "scalePulse",
-        "amount": 0.55,
-        "delay": 70,
-        "duration": 360
+        "part": "bar",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
       }
     ],
     "parts": [
       {
-        "part": "frame",
+        "part": "s",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M16 7.5a3.5 3.5 0 0 0-3.5-2.5h-1a3 3 0 0 0 0 6h1a3 3 0 0 1 0 6h-1.5A3.5 3.5 0 0 1 7.5 15"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "bar",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 3v18"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "gift",
+    "pascal": "Gift",
+    "label": "Gift",
+    "tags": [
+      "gift",
+      "present",
+      "reward",
+      "bonus",
+      "promo"
+    ],
+    "motionDesc": "Gift lid pops upward with ribbon bow",
+    "sound": {
+      "preset": "sparkle",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "box",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "ribbon",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "box",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 10,
+              "width": "16",
+              "height": 10,
+              "rx": 1.5
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 10v10"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "ribbon",
         "stroke": [
           [
             "rect",
             {
               "x": 3.5,
-              "y": 5,
-              "width": 17,
-              "height": 15.5,
-              "rx": 2.75
+              "y": 7,
+              "width": "17",
+              "height": 3,
+              "rx": 1
             }
           ],
           [
             "path",
             {
-              "d": "M3.5 10h17"
+              "d": "M12 7c-2.5 0-4-1.2-4-2.5S9.5 3 12 7Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 7c2.5 0 4-1.2 4-2.5S14.5 3 12 7Z"
             }
           ]
         ],
-        "fill": [
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "invoice",
+    "pascal": "Invoice",
+    "label": "Invoice",
+    "tags": [
+      "invoice",
+      "billing",
+      "statement",
+      "finance"
+    ],
+    "motionDesc": "Invoice document stamps paid",
+    "sound": {
+      "preset": "keyclick",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "doc",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "rows",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "doc",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 5,
+              "y": 3.5,
+              "width": "14",
+              "height": 17,
+              "rx": 2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "rows",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8.5 8.5h4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8.5 12.5h7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8.5 16h5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "percent",
+    "pascal": "Percent",
+    "label": "Percent",
+    "tags": [
+      "percent",
+      "discount",
+      "promo",
+      "rate",
+      "tax"
+    ],
+    "motionDesc": "Percentage circles pop around diagonal slash",
+    "sound": {
+      "preset": "coin",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "slash",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "dots",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "slash",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M18.5 5.5l-13 13"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "dots",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 7.5,
+              "cy": 7.5,
+              "r": 2.2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 16.5,
+              "cy": 16.5,
+              "r": 2.2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "pie-chart",
+    "pascal": "PieChart",
+    "label": "Pie Chart",
+    "tags": [
+      "analytics",
+      "chart",
+      "share",
+      "breakdown"
+    ],
+    "motionDesc": "Highlighted pie slice pops slightly outward",
+    "sound": {
+      "preset": "pop",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "base",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "slice",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "base",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M20 13a8 8 0 1 1-9-9v9h9Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "slice",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M14 4a7 7 0 0 1 6 6h-6V4Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "piggy-bank",
+    "pascal": "PiggyBank",
+    "label": "Piggy Bank",
+    "tags": [
+      "savings",
+      "piggy bank",
+      "finance",
+      "deposit"
+    ],
+    "motionDesc": "Coin drops neatly into piggy bank slot",
+    "sound": {
+      "preset": "coin",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "slot",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 13a6 6 0 0 1 6-6h3a5.5 5.5 0 0 1 5.5 5.5V14l1.5 1-1.5 1.5A5.5 5.5 0 0 1 14 19H9.5A4.5 4.5 0 0 1 5 14.5V13Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "slot",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M11 9.5h3"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 16.2,
+              "cy": 12,
+              "r": 0.8
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "qr-code",
+    "pascal": "QrCode",
+    "label": "QR Code",
+    "tags": [
+      "qr",
+      "scan",
+      "pay",
+      "gcash",
+      "maya"
+    ],
+    "motionDesc": "QR finder squares lock on with a quick ping",
+    "sound": {
+      "preset": "ping",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "finders",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "data",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "finders",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 4,
+              "width": "6",
+              "height": 6,
+              "rx": 1
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 14,
+              "y": 4,
+              "width": "6",
+              "height": 6,
+              "rx": 1
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 4,
+              "y": 14,
+              "width": "6",
+              "height": 6,
+              "rx": 1
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "data",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M14 14h2.5v2.5H14"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M19 14v5h-3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14 19h1"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "receipt",
+    "pascal": "Receipt",
+    "label": "Receipt",
+    "tags": [
+      "receipt",
+      "bill",
+      "order",
+      "invoice"
+    ],
+    "motionDesc": "Printed receipt feeds cleanly upward",
+    "sound": {
+      "preset": "keyclick",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "paper",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "lines",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "paper",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 3.5h12v17l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5v-17Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "lines",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 8.5h6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 12h6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 15.5h3.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "shopping-bag",
+    "pascal": "ShoppingBag",
+    "label": "Shopping Bag",
+    "tags": [
+      "bag",
+      "retail",
+      "store",
+      "purchase"
+    ],
+    "motionDesc": "Shopping bag bounces lightly from its handles",
+    "sound": {
+      "preset": "pop",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "bag",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "handle",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "bag",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 8h14l-1 12H6L5 8Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "handle",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9 8V6.5a3 3 0 0 1 6 0V8"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "storefront",
+    "pascal": "Storefront",
+    "label": "Storefront",
+    "tags": [
+      "shop",
+      "store",
+      "retail",
+      "merchant"
+    ],
+    "motionDesc": "Shop door bell chimes as awning bounces",
+    "sound": {
+      "preset": "bell",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "shop",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "awning",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "shop",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4.5 9.5h15v10h-15v-10Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 19.5v-5.5h5v5.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "awning",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3.5 9.5l1.5-5h14l1.5 5h-17Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "tag",
+    "pascal": "Tag",
+    "label": "Price Tag",
+    "tags": [
+      "tag",
+      "price",
+      "label",
+      "sale",
+      "discount"
+    ],
+    "motionDesc": "Price tag swings gently from its eyelet",
+    "sound": {
+      "preset": "snap",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "tag",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "hole",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "tag",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 11.5V5.5A1.5 1.5 0 0 1 5.5 4h6l8 8-6.5 6.5-9-7Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "hole",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 8.2,
+              "cy": 8.2,
+              "r": 1.2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "trending-down",
+    "pascal": "TrendingDown",
+    "label": "Trending Down",
+    "tags": [
+      "decline",
+      "loss",
+      "chart",
+      "down"
+    ],
+    "motionDesc": "Trend line slopes down to lower right",
+    "sound": {
+      "preset": "zip",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "line",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "head",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "line",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3.5 7.5l5.5 5.5 3.5-3.5 7.5 7.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "head",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M15 17h5v-5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "trending-up",
+    "pascal": "TrendingUp",
+    "label": "Trending Up",
+    "tags": [
+      "growth",
+      "chart",
+      "profit",
+      "stocks",
+      "up"
+    ],
+    "motionDesc": "Growth line climbs briskly to upper right",
+    "sound": {
+      "preset": "chime",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "line",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "head",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "line",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3.5 16.5l5.5-5.5 3.5 3.5 7.5-7.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "head",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M15 7h5v5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "truck-delivery",
+    "pascal": "TruckDelivery",
+    "label": "Delivery Truck",
+    "tags": [
+      "shipping",
+      "delivery",
+      "truck",
+      "logistics"
+    ],
+    "motionDesc": "Delivery truck rolls forward with soft bounce",
+    "sound": {
+      "preset": "honk",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "cargo",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "wheels",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cargo",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 3,
+              "y": 6.5,
+              "width": "11.5",
+              "height": 9.5,
+              "rx": 1.5
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14.5 9.5h4l2.5 3v3.5h-6.5v-6.5Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "wheels",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 7.5,
+              "cy": 17.5,
+              "r": 2
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 17.5,
+              "cy": 17.5,
+              "r": 2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "commerce-finance",
+    "name": "wallet",
+    "pascal": "Wallet",
+    "label": "Wallet",
+    "tags": [
+      "wallet",
+      "cash",
+      "money",
+      "finance"
+    ],
+    "motionDesc": "Wallet clasp opens slightly with coin clink",
+    "sound": {
+      "preset": "coin",
+      "family": "commerce-finance"
+    },
+    "motions": [
+      {
+        "part": "body",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 360,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "clasp",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "body",
+        "stroke": [
           [
             "rect",
             {
               "x": 3.5,
-              "y": 5,
-              "width": 17,
-              "height": 15.5,
-              "rx": 2.75,
-              "fill": "currentColor",
-              "fillOpacity": "0.18"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M3.5 7.75A2.75 2.75 0 0 1 6.25 5h11.5a2.75 2.75 0 0 1 2.75 2.75V10h-17V7.75z",
-              "fill": "currentColor",
-              "fillOpacity": "0.24",
-              "stroke": "none"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M3.5 10h17"
+              "y": 5.5,
+              "width": "17",
+              "height": 13,
+              "rx": 2.5
             }
           ]
-        ]
+        ],
+        "fill": []
       },
       {
-        "part": "pins",
+        "part": "clasp",
         "stroke": [
           [
             "path",
             {
-              "d": "M8 3v3.5"
+              "d": "M15 10h5.5v4H15a2 2 0 0 1 0-4Z"
             }
           ],
           [
-            "path",
+            "circle",
             {
-              "d": "M16 3v3.5"
+              "cx": 16.8,
+              "cy": 12,
+              "r": 0.8
             }
           ]
         ],
-        "fill": [
-          [
-            "path",
-            {
-              "d": "M8 3v3.5"
-            }
-          ],
-          [
-            "path",
-            {
-              "d": "M16 3v3.5"
-            }
-          ]
-        ]
-      },
-      {
-        "part": "dot",
-        "stroke": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 15,
-              "r": 1.2,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ],
-        "fill": [
-          [
-            "circle",
-            {
-              "cx": 12,
-              "cy": 15,
-              "r": 1.35,
-              "fill": "currentColor",
-              "stroke": "none"
-            }
-          ]
-        ]
+        "fill": []
       }
     ]
   }
-] as unknown as IconDefinition[];
+];
 
 export const ICON_BY_NAME: Record<string, IconDefinition> = Object.fromEntries(
   ICON_DEFINITIONS.map((d) => [d.name, d])

@@ -1,0 +1,25 @@
+{
+  "name": "ci-pipeline",
+  "pascal": "CiPipeline",
+  "category": "dev-ai",
+  "label": "CI Pipeline",
+  "tags": [
+    "ci",
+    "cd",
+    "pipeline",
+    "automation",
+    "devops"
+  ],
+  "primaryParts": [
+    "nodes"
+  ],
+  "accentParts": [
+    "links"
+  ],
+  "fillableParts": [
+    "nodes"
+  ],
+  "motion": "Pipeline stages light up sequentially from left to right",
+  "sound": "chime",
+  "soundFamily": "dev-ai"
+}

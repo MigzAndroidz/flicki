@@ -1,0 +1,25 @@
+{
+  "name": "bilao",
+  "pascal": "Bilao",
+  "category": "filipino",
+  "label": "Bilao",
+  "tags": [
+    "philippines",
+    "tray",
+    "bamboo",
+    "pancit",
+    "food"
+  ],
+  "primaryParts": [
+    "rim"
+  ],
+  "accentParts": [
+    "weave"
+  ],
+  "fillableParts": [
+    "rim"
+  ],
+  "motion": "Woven bamboo bilao spins gently",
+  "sound": "wood",
+  "soundFamily": "filipino"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "dollar-sign",
+  "pascal": "DollarSign",
+  "category": "commerce-finance",
+  "label": "Dollar Sign",
+  "tags": [
+    "dollar",
+    "usd",
+    "money",
+    "price",
+    "currency"
+  ],
+  "primaryParts": [
+    "s"
+  ],
+  "accentParts": [
+    "bar"
+  ],
+  "fillableParts": [],
+  "motion": "Currency mark rings with a crisp metallic clink",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

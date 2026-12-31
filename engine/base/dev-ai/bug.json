@@ -22,5 +22,6 @@
     "body"
   ],
   "motion": "Left and right legs scuttle in alternating spring rhythm while antennae wiggle",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "buzz"
 }

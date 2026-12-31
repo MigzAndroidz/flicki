@@ -1,0 +1,20 @@
+{
+  "name": "maximize",
+  "pascal": "Maximize",
+  "category": "ui",
+  "label": "Maximize",
+  "tags": [
+    "maximize",
+    "fullscreen",
+    "expand",
+    "zoom"
+  ],
+  "primaryParts": [
+    "corners"
+  ],
+  "accentParts": [],
+  "fillableParts": [],
+  "motion": "Four corner brackets expand outward",
+  "sound": "zip",
+  "soundFamily": "ui"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "kubo-lamp",
+  "pascal": "KuboLamp",
+  "category": "filipino",
+  "label": "Kubo Lamp",
+  "tags": [
+    "philippines",
+    "gasera",
+    "lantern",
+    "light",
+    "warm"
+  ],
+  "primaryParts": [
+    "lamp"
+  ],
+  "accentParts": [
+    "flame"
+  ],
+  "fillableParts": [
+    "lamp",
+    "flame"
+  ],
+  "motion": "Warm lamp flame flickers inside glass chimney",
+  "sound": "sparkle",
+  "soundFamily": "filipino"
+}

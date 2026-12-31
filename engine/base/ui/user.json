@@ -20,5 +20,6 @@
     "head"
   ],
   "motion": "Head nods gently while shoulders lift and the signature dot pings",
-  "soundFamily": "ui"
+  "soundFamily": "ui",
+  "sound": "pop"
 }

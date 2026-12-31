@@ -1,0 +1,24 @@
+{
+  "name": "network-nodes",
+  "pascal": "NetworkNodes",
+  "category": "dev-ai",
+  "label": "Network Nodes",
+  "tags": [
+    "network",
+    "mesh",
+    "cluster",
+    "distributed"
+  ],
+  "primaryParts": [
+    "nodes"
+  ],
+  "accentParts": [
+    "edges"
+  ],
+  "fillableParts": [
+    "nodes"
+  ],
+  "motion": "Cluster nodes ping around central hub",
+  "sound": "ping",
+  "soundFamily": "dev-ai"
+}

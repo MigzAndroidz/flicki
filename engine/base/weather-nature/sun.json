@@ -1,0 +1,25 @@
+{
+  "name": "sun",
+  "pascal": "Sun",
+  "category": "weather-nature",
+  "label": "Sun",
+  "tags": [
+    "sun",
+    "day",
+    "light",
+    "bright",
+    "weather"
+  ],
+  "primaryParts": [
+    "core"
+  ],
+  "accentParts": [
+    "rays"
+  ],
+  "fillableParts": [
+    "core"
+  ],
+  "motion": "Sun rays rotate warmly around glowing core",
+  "sound": "sparkle",
+  "soundFamily": "weather-nature"
+}

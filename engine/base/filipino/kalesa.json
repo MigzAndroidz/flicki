@@ -1,0 +1,26 @@
+{
+  "name": "kalesa",
+  "pascal": "Kalesa",
+  "category": "filipino",
+  "label": "Kalesa",
+  "tags": [
+    "philippines",
+    "carriage",
+    "intramuros",
+    "heritage",
+    "transport"
+  ],
+  "primaryParts": [
+    "canopy"
+  ],
+  "accentParts": [
+    "wheel"
+  ],
+  "fillableParts": [
+    "canopy",
+    "wheel"
+  ],
+  "motion": "Carriage canopy bounces as spoked wheel rolls",
+  "sound": "honk",
+  "soundFamily": "filipino"
+}

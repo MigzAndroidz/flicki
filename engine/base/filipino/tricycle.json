@@ -22,5 +22,6 @@
     "wheel-r"
   ],
   "motion": "Both wheels spin while the sidecar canopy tilts and bounces forward",
-  "soundFamily": "filipino"
+  "soundFamily": "filipino",
+  "sound": "honk"
 }

@@ -1,0 +1,25 @@
+{
+  "name": "thermometer",
+  "pascal": "Thermometer",
+  "category": "weather-nature",
+  "label": "Thermometer",
+  "tags": [
+    "temperature",
+    "heat",
+    "cold",
+    "weather"
+  ],
+  "primaryParts": [
+    "tube"
+  ],
+  "accentParts": [
+    "mercury"
+  ],
+  "fillableParts": [
+    "tube",
+    "mercury"
+  ],
+  "motion": "Mercury bulb warms and rises inside tube",
+  "sound": "zip",
+  "soundFamily": "weather-nature"
+}

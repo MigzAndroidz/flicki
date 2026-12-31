@@ -1,0 +1,26 @@
+{
+  "name": "flower",
+  "pascal": "Flower",
+  "category": "weather-nature",
+  "label": "Flower",
+  "tags": [
+    "flower",
+    "bloom",
+    "garden",
+    "spring",
+    "nature"
+  ],
+  "primaryParts": [
+    "petals"
+  ],
+  "accentParts": [
+    "center"
+  ],
+  "fillableParts": [
+    "petals",
+    "center"
+  ],
+  "motion": "Blossom spins gently around center pistil",
+  "sound": "chirp",
+  "soundFamily": "weather-nature"
+}

@@ -19,5 +19,6 @@
     "ribbon"
   ],
   "motion": "Ribbon drops down briefly and snaps back up like clipping a page",
-  "soundFamily": "ui"
+  "soundFamily": "ui",
+  "sound": "snap"
 }

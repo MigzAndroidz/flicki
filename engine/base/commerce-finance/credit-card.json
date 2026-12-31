@@ -1,0 +1,25 @@
+{
+  "name": "credit-card",
+  "pascal": "CreditCard",
+  "category": "commerce-finance",
+  "label": "Credit Card",
+  "tags": [
+    "card",
+    "payment",
+    "pay",
+    "checkout",
+    "bank"
+  ],
+  "primaryParts": [
+    "card"
+  ],
+  "accentParts": [
+    "stripe"
+  ],
+  "fillableParts": [
+    "card"
+  ],
+  "motion": "Card tilts crisply showing magnetic stripe",
+  "sound": "snap",
+  "soundFamily": "commerce-finance"
+}

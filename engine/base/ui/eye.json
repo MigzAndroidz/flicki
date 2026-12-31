@@ -1,0 +1,26 @@
+{
+  "name": "eye",
+  "pascal": "Eye",
+  "category": "ui",
+  "label": "Eye",
+  "tags": [
+    "eye",
+    "view",
+    "visible",
+    "preview",
+    "watch"
+  ],
+  "primaryParts": [
+    "lids"
+  ],
+  "accentParts": [
+    "pupil"
+  ],
+  "fillableParts": [
+    "lids",
+    "pupil"
+  ],
+  "motion": "Eye pupil dilates smoothly inside iris",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "git-commit",
+  "pascal": "GitCommit",
+  "category": "dev-ai",
+  "label": "Git Commit",
+  "tags": [
+    "git",
+    "commit",
+    "history",
+    "code",
+    "dev"
+  ],
+  "primaryParts": [
+    "line"
+  ],
+  "accentParts": [
+    "node"
+  ],
+  "fillableParts": [
+    "node"
+  ],
+  "motion": "Commit node pulses along the timeline",
+  "sound": "snap",
+  "soundFamily": "dev-ai"
+}

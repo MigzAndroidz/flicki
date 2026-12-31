@@ -1,0 +1,25 @@
+{
+  "name": "simbahan",
+  "pascal": "Simbahan",
+  "category": "filipino",
+  "label": "Simbahan",
+  "tags": [
+    "philippines",
+    "church",
+    "heritage",
+    "bell tower",
+    "architecture"
+  ],
+  "primaryParts": [
+    "facade"
+  ],
+  "accentParts": [
+    "cross"
+  ],
+  "fillableParts": [
+    "facade"
+  ],
+  "motion": "Church belfry chimes softly above arched doorway",
+  "sound": "bell",
+  "soundFamily": "filipino"
+}

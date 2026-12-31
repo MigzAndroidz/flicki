@@ -1,0 +1,23 @@
+{
+  "name": "braces",
+  "pascal": "Braces",
+  "category": "dev-ai",
+  "label": "Braces",
+  "tags": [
+    "json",
+    "object",
+    "braces",
+    "code",
+    "syntax"
+  ],
+  "primaryParts": [
+    "left"
+  ],
+  "accentParts": [
+    "right"
+  ],
+  "fillableParts": [],
+  "motion": "Curly braces spring gently outward",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}

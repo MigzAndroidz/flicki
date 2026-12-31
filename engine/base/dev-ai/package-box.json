@@ -1,0 +1,25 @@
+{
+  "name": "package-box",
+  "pascal": "PackageBox",
+  "category": "dev-ai",
+  "label": "Package Box",
+  "tags": [
+    "npm",
+    "package",
+    "bundle",
+    "library",
+    "module"
+  ],
+  "primaryParts": [
+    "box"
+  ],
+  "accentParts": [
+    "tape"
+  ],
+  "fillableParts": [
+    "box"
+  ],
+  "motion": "Package box pops open slightly to reveal contents",
+  "sound": "wood",
+  "soundFamily": "dev-ai"
+}

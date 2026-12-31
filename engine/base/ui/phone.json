@@ -1,0 +1,22 @@
+{
+  "name": "phone",
+  "pascal": "Phone",
+  "category": "ui",
+  "label": "Phone",
+  "tags": [
+    "phone",
+    "call",
+    "contact",
+    "mobile"
+  ],
+  "primaryParts": [
+    "handset"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "handset"
+  ],
+  "motion": "Handset vibrates briefly like an incoming ring",
+  "sound": "bell",
+  "soundFamily": "ui"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "file-text",
+  "pascal": "FileText",
+  "category": "ui",
+  "label": "File Text",
+  "tags": [
+    "file",
+    "document",
+    "notes",
+    "page",
+    "text"
+  ],
+  "primaryParts": [
+    "page"
+  ],
+  "accentParts": [
+    "lines"
+  ],
+  "fillableParts": [
+    "page"
+  ],
+  "motion": "Document lines shimmer inside folded page",
+  "sound": "keyclick",
+  "soundFamily": "ui"
+}

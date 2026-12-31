@@ -17,5 +17,6 @@
   ],
   "fillableParts": [],
   "motion": "Upward share arrow launches cleanly out of the tray and springs back",
-  "soundFamily": "ui"
+  "soundFamily": "ui",
+  "sound": "swoosh"
 }

@@ -1,0 +1,22 @@
+{
+  "name": "arrow-left",
+  "pascal": "ArrowLeft",
+  "category": "ui",
+  "label": "Arrow Left",
+  "tags": [
+    "arrow",
+    "left",
+    "back",
+    "previous"
+  ],
+  "primaryParts": [
+    "shaft"
+  ],
+  "accentParts": [
+    "head"
+  ],
+  "fillableParts": [],
+  "motion": "Arrow glides cleanly left",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

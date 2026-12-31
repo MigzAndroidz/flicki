@@ -1,0 +1,26 @@
+{
+  "name": "halo-halo",
+  "pascal": "HaloHalo",
+  "category": "filipino",
+  "label": "Halo Halo",
+  "tags": [
+    "philippines",
+    "dessert",
+    "shaved ice",
+    "merienda",
+    "food"
+  ],
+  "primaryParts": [
+    "glass"
+  ],
+  "accentParts": [
+    "scoop"
+  ],
+  "fillableParts": [
+    "glass",
+    "scoop"
+  ],
+  "motion": "Dessert glass jiggles with spoon and ube scoop",
+  "sound": "water",
+  "soundFamily": "filipino"
+}

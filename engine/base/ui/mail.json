@@ -1,0 +1,25 @@
+{
+  "name": "mail",
+  "pascal": "Mail",
+  "category": "ui",
+  "label": "Mail",
+  "tags": [
+    "mail",
+    "email",
+    "inbox",
+    "message",
+    "envelope"
+  ],
+  "primaryParts": [
+    "envelope"
+  ],
+  "accentParts": [
+    "flap"
+  ],
+  "fillableParts": [
+    "envelope"
+  ],
+  "motion": "Envelope flap folds cleanly with send swoosh",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

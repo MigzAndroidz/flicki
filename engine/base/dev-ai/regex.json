@@ -1,0 +1,25 @@
+{
+  "name": "regex",
+  "pascal": "Regex",
+  "category": "dev-ai",
+  "label": "Regex",
+  "tags": [
+    "regex",
+    "pattern",
+    "search",
+    "code",
+    "match"
+  ],
+  "primaryParts": [
+    "star"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [
+    "dot"
+  ],
+  "motion": "Wildcard asterisk spins beside match dot",
+  "sound": "ping",
+  "soundFamily": "dev-ai"
+}

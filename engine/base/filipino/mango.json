@@ -1,0 +1,25 @@
+{
+  "name": "mango",
+  "pascal": "Mango",
+  "category": "filipino",
+  "label": "Mango",
+  "tags": [
+    "philippines",
+    "mangga",
+    "fruit",
+    "tropical",
+    "food"
+  ],
+  "primaryParts": [
+    "fruit"
+  ],
+  "accentParts": [
+    "leaf"
+  ],
+  "fillableParts": [
+    "fruit"
+  ],
+  "motion": "Mango fruit tilts playfully with leaf flutter",
+  "sound": "pop",
+  "soundFamily": "filipino"
+}

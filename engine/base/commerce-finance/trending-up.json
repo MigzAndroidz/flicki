@@ -1,0 +1,23 @@
+{
+  "name": "trending-up",
+  "pascal": "TrendingUp",
+  "category": "commerce-finance",
+  "label": "Trending Up",
+  "tags": [
+    "growth",
+    "chart",
+    "profit",
+    "stocks",
+    "up"
+  ],
+  "primaryParts": [
+    "line"
+  ],
+  "accentParts": [
+    "head"
+  ],
+  "fillableParts": [],
+  "motion": "Growth line climbs briskly to upper right",
+  "sound": "chime",
+  "soundFamily": "commerce-finance"
+}

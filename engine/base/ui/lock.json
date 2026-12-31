@@ -1,0 +1,24 @@
+{
+  "name": "lock",
+  "pascal": "Lock",
+  "category": "ui",
+  "label": "Lock",
+  "tags": [
+    "lock",
+    "secure",
+    "private",
+    "password"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "shackle"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Padlock shackle clicks shut over body",
+  "sound": "lock",
+  "soundFamily": "ui"
+}

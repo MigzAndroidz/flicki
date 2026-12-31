@@ -1,0 +1,20 @@
+{
+  "name": "chevron-right",
+  "pascal": "ChevronRight",
+  "category": "ui",
+  "label": "Chevron Right",
+  "tags": [
+    "chevron",
+    "right",
+    "next",
+    "forward"
+  ],
+  "primaryParts": [
+    "chevron"
+  ],
+  "accentParts": [],
+  "fillableParts": [],
+  "motion": "Chevron nudges right",
+  "sound": "tick",
+  "soundFamily": "ui"
+}

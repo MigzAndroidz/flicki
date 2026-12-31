@@ -1,0 +1,24 @@
+{
+  "name": "rain",
+  "pascal": "Rain",
+  "category": "weather-nature",
+  "label": "Rain",
+  "tags": [
+    "rain",
+    "shower",
+    "drops",
+    "weather"
+  ],
+  "primaryParts": [
+    "cloud"
+  ],
+  "accentParts": [
+    "drops"
+  ],
+  "fillableParts": [
+    "cloud"
+  ],
+  "motion": "Raindrops fall steadily beneath cloud",
+  "sound": "rain",
+  "soundFamily": "weather-nature"
+}

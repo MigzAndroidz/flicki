@@ -1,0 +1,24 @@
+{
+  "name": "check-circle",
+  "pascal": "CheckCircle",
+  "category": "ui",
+  "label": "Check Circle",
+  "tags": [
+    "check",
+    "success",
+    "done",
+    "verified"
+  ],
+  "primaryParts": [
+    "circle"
+  ],
+  "accentParts": [
+    "check"
+  ],
+  "fillableParts": [
+    "circle"
+  ],
+  "motion": "Success checkmark draws crisply inside circle",
+  "sound": "chime",
+  "soundFamily": "ui"
+}

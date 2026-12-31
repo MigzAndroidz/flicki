@@ -1,0 +1,20 @@
+{
+  "name": "paperclip",
+  "pascal": "Paperclip",
+  "category": "ui",
+  "label": "Paperclip",
+  "tags": [
+    "attach",
+    "paperclip",
+    "file",
+    "upload"
+  ],
+  "primaryParts": [
+    "clip"
+  ],
+  "accentParts": [],
+  "fillableParts": [],
+  "motion": "Paperclip bends gently with metallic snap",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

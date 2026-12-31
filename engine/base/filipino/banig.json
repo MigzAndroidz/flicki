@@ -1,0 +1,25 @@
+{
+  "name": "banig",
+  "pascal": "Banig",
+  "category": "filipino",
+  "label": "Banig",
+  "tags": [
+    "philippines",
+    "woven",
+    "mat",
+    "craft",
+    "pattern"
+  ],
+  "primaryParts": [
+    "mat"
+  ],
+  "accentParts": [
+    "weave"
+  ],
+  "fillableParts": [
+    "mat"
+  ],
+  "motion": "Woven mat frame shifts with crisp diagonal lattice",
+  "sound": "wood",
+  "soundFamily": "filipino"
+}

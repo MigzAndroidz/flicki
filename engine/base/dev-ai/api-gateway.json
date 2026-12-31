@@ -1,0 +1,25 @@
+{
+  "name": "api-gateway",
+  "pascal": "ApiGateway",
+  "category": "dev-ai",
+  "label": "API Gateway",
+  "tags": [
+    "api",
+    "gateway",
+    "route",
+    "backend",
+    "network"
+  ],
+  "primaryParts": [
+    "hub"
+  ],
+  "accentParts": [
+    "routes"
+  ],
+  "fillableParts": [
+    "hub"
+  ],
+  "motion": "Requests route cleanly through central gateway hub",
+  "sound": "ping",
+  "soundFamily": "dev-ai"
+}

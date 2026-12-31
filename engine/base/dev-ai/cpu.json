@@ -1,0 +1,25 @@
+{
+  "name": "cpu",
+  "pascal": "Cpu",
+  "category": "dev-ai",
+  "label": "CPU",
+  "tags": [
+    "cpu",
+    "processor",
+    "chip",
+    "hardware",
+    "compute"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "pins"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Processor die glows inside pinned package",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}

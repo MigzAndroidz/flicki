@@ -1,0 +1,22 @@
+{
+  "name": "list-layout",
+  "pascal": "ListLayout",
+  "category": "ui",
+  "label": "List Layout",
+  "tags": [
+    "list",
+    "rows",
+    "items",
+    "feed"
+  ],
+  "primaryParts": [
+    "lines"
+  ],
+  "accentParts": [
+    "dots"
+  ],
+  "fillableParts": [],
+  "motion": "List rows stagger in smoothly",
+  "sound": "tick",
+  "soundFamily": "ui"
+}

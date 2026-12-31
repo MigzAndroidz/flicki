@@ -1,0 +1,25 @@
+{
+  "name": "shield-code",
+  "pascal": "ShieldCode",
+  "category": "dev-ai",
+  "label": "Shield Code",
+  "tags": [
+    "security",
+    "appsec",
+    "shield",
+    "safe",
+    "dev"
+  ],
+  "primaryParts": [
+    "shield"
+  ],
+  "accentParts": [
+    "check"
+  ],
+  "fillableParts": [
+    "shield"
+  ],
+  "motion": "Security shield locks around code check",
+  "sound": "lock",
+  "soundFamily": "dev-ai"
+}

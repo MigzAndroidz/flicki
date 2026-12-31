@@ -1,0 +1,25 @@
+{
+  "name": "workflow",
+  "pascal": "Workflow",
+  "category": "dev-ai",
+  "label": "Workflow",
+  "tags": [
+    "workflow",
+    "automation",
+    "nodes",
+    "flow",
+    "n8n"
+  ],
+  "primaryParts": [
+    "boxes"
+  ],
+  "accentParts": [
+    "wire"
+  ],
+  "fillableParts": [
+    "boxes"
+  ],
+  "motion": "Automation steps connect from trigger to action",
+  "sound": "zip",
+  "soundFamily": "dev-ai"
+}

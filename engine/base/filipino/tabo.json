@@ -1,0 +1,25 @@
+{
+  "name": "tabo",
+  "pascal": "Tabo",
+  "category": "filipino",
+  "label": "Tabo",
+  "tags": [
+    "philippines",
+    "dipper",
+    "bath",
+    "water",
+    "home"
+  ],
+  "primaryParts": [
+    "cup"
+  ],
+  "accentParts": [
+    "handle"
+  ],
+  "fillableParts": [
+    "cup"
+  ],
+  "motion": "Water dipper tilts forward with splash drop",
+  "sound": "water",
+  "soundFamily": "filipino"
+}

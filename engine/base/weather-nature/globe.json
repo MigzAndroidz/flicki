@@ -1,0 +1,25 @@
+{
+  "name": "globe",
+  "pascal": "Globe",
+  "category": "weather-nature",
+  "label": "Globe",
+  "tags": [
+    "globe",
+    "earth",
+    "world",
+    "web",
+    "planet"
+  ],
+  "primaryParts": [
+    "sphere"
+  ],
+  "accentParts": [
+    "grid"
+  ],
+  "fillableParts": [
+    "sphere"
+  ],
+  "motion": "World meridians rotate smoothly",
+  "sound": "ping",
+  "soundFamily": "weather-nature"
+}

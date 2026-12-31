@@ -1,0 +1,22 @@
+{
+  "name": "more-horizontal",
+  "pascal": "MoreHorizontal",
+  "category": "ui",
+  "label": "More Horizontal",
+  "tags": [
+    "more",
+    "ellipsis",
+    "options",
+    "menu"
+  ],
+  "primaryParts": [
+    "dots"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "dots"
+  ],
+  "motion": "Three option dots bounce in sequence",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "storefront",
+  "pascal": "Storefront",
+  "category": "commerce-finance",
+  "label": "Storefront",
+  "tags": [
+    "shop",
+    "store",
+    "retail",
+    "merchant"
+  ],
+  "primaryParts": [
+    "shop"
+  ],
+  "accentParts": [
+    "awning"
+  ],
+  "fillableParts": [
+    "shop",
+    "awning"
+  ],
+  "motion": "Shop door bell chimes as awning bounces",
+  "sound": "bell",
+  "soundFamily": "commerce-finance"
+}

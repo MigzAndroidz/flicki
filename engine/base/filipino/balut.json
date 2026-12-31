@@ -1,0 +1,24 @@
+{
+  "name": "balut",
+  "pascal": "Balut",
+  "category": "filipino",
+  "label": "Balut",
+  "tags": [
+    "philippines",
+    "street food",
+    "egg",
+    "merienda"
+  ],
+  "primaryParts": [
+    "egg"
+  ],
+  "accentParts": [
+    "crack"
+  ],
+  "fillableParts": [
+    "egg"
+  ],
+  "motion": "Egg wobbles gently on its small salt saucer",
+  "sound": "wood",
+  "soundFamily": "filipino"
+}

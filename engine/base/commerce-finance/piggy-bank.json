@@ -1,0 +1,24 @@
+{
+  "name": "piggy-bank",
+  "pascal": "PiggyBank",
+  "category": "commerce-finance",
+  "label": "Piggy Bank",
+  "tags": [
+    "savings",
+    "piggy bank",
+    "finance",
+    "deposit"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "slot"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Coin drops neatly into piggy bank slot",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

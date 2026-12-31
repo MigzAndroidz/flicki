@@ -1,0 +1,25 @@
+{
+  "name": "briefcase",
+  "pascal": "Briefcase",
+  "category": "commerce-finance",
+  "label": "Briefcase",
+  "tags": [
+    "business",
+    "work",
+    "job",
+    "portfolio",
+    "pro"
+  ],
+  "primaryParts": [
+    "case"
+  ],
+  "accentParts": [
+    "handle"
+  ],
+  "fillableParts": [
+    "case"
+  ],
+  "motion": "Briefcase latch clicks neatly shut",
+  "sound": "lock",
+  "soundFamily": "commerce-finance"
+}

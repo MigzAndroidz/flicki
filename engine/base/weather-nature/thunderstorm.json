@@ -1,0 +1,24 @@
+{
+  "name": "thunderstorm",
+  "pascal": "Thunderstorm",
+  "category": "weather-nature",
+  "label": "Thunderstorm",
+  "tags": [
+    "storm",
+    "lightning",
+    "thunder",
+    "weather"
+  ],
+  "primaryParts": [
+    "cloud"
+  ],
+  "accentParts": [
+    "bolt"
+  ],
+  "fillableParts": [
+    "cloud"
+  ],
+  "motion": "Lightning bolt flashes beneath storm cloud",
+  "sound": "rain",
+  "soundFamily": "weather-nature"
+}

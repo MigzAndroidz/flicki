@@ -1,0 +1,24 @@
+{
+  "name": "chat",
+  "pascal": "Chat",
+  "category": "ui",
+  "label": "Chat",
+  "tags": [
+    "chat",
+    "message",
+    "comment",
+    "bubble"
+  ],
+  "primaryParts": [
+    "bubble"
+  ],
+  "accentParts": [
+    "dots"
+  ],
+  "fillableParts": [
+    "bubble"
+  ],
+  "motion": "Chat bubble pops with typing dots",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

@@ -17,5 +17,6 @@
   ],
   "fillableParts": [],
   "motion": "Arrow shaft and tip nudge right with spring overshoot while the trailing dot follows",
-  "soundFamily": "ui"
+  "soundFamily": "ui",
+  "sound": "swoosh"
 }

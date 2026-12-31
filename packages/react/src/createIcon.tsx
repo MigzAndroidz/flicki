@@ -1,13 +1,14 @@
 import React, { useCallback, useEffect, useMemo, useRef } from "react";
 import type { IconDefinition } from "./iconData";
 import { prefersReducedMotion, runFlickBurst, runPartAnimation } from "./spring";
-import { playIconSound, unlockAudio } from "./sound";
+import { playIconSound, playSoundPreset, unlockAudio } from "./sound";
 import {
   renderStyledSvg,
   type ParsedBaseIcon,
   type ParsedEl,
   type ParsedPart,
   type StyleName,
+  type SoundPreset,
   type WeightValue,
 } from "./generatedStyleEngine";
 
@@ -25,6 +26,8 @@ export interface FlickiIconProps extends Omit<React.SVGProps<SVGSVGElement>, "co
   color?: string;
   trigger?: "hover" | "tap" | "mount" | "none";
   sound?: boolean;
+  /** Optional override for the synthesized Web Audio sound preset. */
+  soundPreset?: SoundPreset;
   volume?: number;
   /** Optional inline CSS style for the root SVG element. */
   cssStyle?: React.CSSProperties;
@@ -97,6 +100,7 @@ export function createFlickiIcon(def: IconDefinition): React.FC<FlickiIconProps>
     color = "currentColor",
     trigger = "hover",
     sound = false,
+    soundPreset,
     volume = 0.25,
     cssStyle,
     onMouseEnter,
@@ -115,7 +119,8 @@ export function createFlickiIcon(def: IconDefinition): React.FC<FlickiIconProps>
     const play = useCallback(() => {
       if (sound) {
         unlockAudio();
-        playIconSound(def.sound, volume);
+        if (soundPreset) playSoundPreset(soundPreset, volume);
+        else playIconSound(def.sound, volume);
       }
       if (prefersReducedMotion()) return;
       const svg = svgRef.current;
@@ -127,7 +132,7 @@ export function createFlickiIcon(def: IconDefinition): React.FC<FlickiIconProps>
       }
       const burst = svg.querySelector('[data-part="flick-burst"]');
       if (burst) runFlickBurst(burst, 210);
-    }, [sound, volume]);
+    }, [sound, soundPreset, volume]);
 
     useEffect(() => {
       if (trigger === "mount") play();

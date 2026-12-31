@@ -1,0 +1,24 @@
+{
+  "name": "bar-chart",
+  "pascal": "BarChart",
+  "category": "commerce-finance",
+  "label": "Bar Chart",
+  "tags": [
+    "chart",
+    "analytics",
+    "stats",
+    "revenue"
+  ],
+  "primaryParts": [
+    "axis"
+  ],
+  "accentParts": [
+    "bars"
+  ],
+  "fillableParts": [
+    "bars"
+  ],
+  "motion": "Chart bars spring up in staggered height",
+  "sound": "zip",
+  "soundFamily": "commerce-finance"
+}

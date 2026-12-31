@@ -1,0 +1,21 @@
+{
+  "name": "wind",
+  "pascal": "Wind",
+  "category": "weather-nature",
+  "label": "Wind",
+  "tags": [
+    "wind",
+    "breeze",
+    "air",
+    "gust",
+    "weather"
+  ],
+  "primaryParts": [
+    "gusts"
+  ],
+  "accentParts": [],
+  "fillableParts": [],
+  "motion": "Wind gusts curl smoothly to the right",
+  "sound": "whoosh",
+  "soundFamily": "weather-nature"
+}

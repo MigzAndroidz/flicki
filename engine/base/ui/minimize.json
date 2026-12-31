@@ -1,0 +1,19 @@
+{
+  "name": "minimize",
+  "pascal": "Minimize",
+  "category": "ui",
+  "label": "Minimize",
+  "tags": [
+    "minimize",
+    "shrink",
+    "exit fullscreen"
+  ],
+  "primaryParts": [
+    "corners"
+  ],
+  "accentParts": [],
+  "fillableParts": [],
+  "motion": "Four corner brackets pull inward",
+  "sound": "zip",
+  "soundFamily": "ui"
+}

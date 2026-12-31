@@ -1,0 +1,24 @@
+{
+  "name": "flag",
+  "pascal": "Flag",
+  "category": "ui",
+  "label": "Flag",
+  "tags": [
+    "flag",
+    "report",
+    "milestone",
+    "bookmark"
+  ],
+  "primaryParts": [
+    "banner"
+  ],
+  "accentParts": [
+    "pole"
+  ],
+  "fillableParts": [
+    "banner"
+  ],
+  "motion": "Flag banner waves gently on vertical staff",
+  "sound": "whoosh",
+  "soundFamily": "ui"
+}

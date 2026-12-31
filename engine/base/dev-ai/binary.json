@@ -1,0 +1,25 @@
+{
+  "name": "binary",
+  "pascal": "Binary",
+  "category": "dev-ai",
+  "label": "Binary",
+  "tags": [
+    "binary",
+    "bits",
+    "zero",
+    "one",
+    "data"
+  ],
+  "primaryParts": [
+    "zeros"
+  ],
+  "accentParts": [
+    "ones"
+  ],
+  "fillableParts": [
+    "zeros"
+  ],
+  "motion": "Binary digits toggle cleanly",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}

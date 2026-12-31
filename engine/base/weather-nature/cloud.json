@@ -1,0 +1,22 @@
+{
+  "name": "cloud",
+  "pascal": "Cloud",
+  "category": "weather-nature",
+  "label": "Cloud",
+  "tags": [
+    "cloud",
+    "sky",
+    "overcast",
+    "weather"
+  ],
+  "primaryParts": [
+    "cloud"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "cloud"
+  ],
+  "motion": "Cloud drifts smoothly across the sky",
+  "sound": "whoosh",
+  "soundFamily": "weather-nature"
+}

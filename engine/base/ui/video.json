@@ -1,0 +1,26 @@
+{
+  "name": "video",
+  "pascal": "Video",
+  "category": "ui",
+  "label": "Video",
+  "tags": [
+    "video",
+    "film",
+    "record",
+    "camera",
+    "media"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "lens"
+  ],
+  "fillableParts": [
+    "body",
+    "lens"
+  ],
+  "motion": "Video camera lens pulses while recording",
+  "sound": "shutter",
+  "soundFamily": "ui"
+}

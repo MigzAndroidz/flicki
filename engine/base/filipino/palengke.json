@@ -1,0 +1,26 @@
+{
+  "name": "palengke",
+  "pascal": "Palengke",
+  "category": "filipino",
+  "label": "Palengke",
+  "tags": [
+    "philippines",
+    "market",
+    "stall",
+    "commerce",
+    "food"
+  ],
+  "primaryParts": [
+    "stall"
+  ],
+  "accentParts": [
+    "awning"
+  ],
+  "fillableParts": [
+    "stall",
+    "awning"
+  ],
+  "motion": "Market awning bounces over produce baskets",
+  "sound": "bell",
+  "soundFamily": "filipino"
+}

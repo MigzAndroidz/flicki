@@ -20,5 +20,6 @@
     "hall"
   ],
   "motion": "Flag on the rooftop flutters with spring oscillation while the hall stands proud",
-  "soundFamily": "filipino"
+  "soundFamily": "filipino",
+  "sound": "bell"
 }

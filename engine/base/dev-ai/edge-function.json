@@ -20,5 +20,6 @@
     "bolt"
   ],
   "motion": "Edge lightning bolt strikes downward with snappy flash while the globe pulses",
-  "soundFamily": "dev-ai"
+  "soundFamily": "dev-ai",
+  "sound": "zip"
 }

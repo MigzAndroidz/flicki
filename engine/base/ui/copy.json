@@ -1,0 +1,24 @@
+{
+  "name": "copy",
+  "pascal": "Copy",
+  "category": "ui",
+  "label": "Copy",
+  "tags": [
+    "copy",
+    "duplicate",
+    "clipboard",
+    "clone"
+  ],
+  "primaryParts": [
+    "front"
+  ],
+  "accentParts": [
+    "back"
+  ],
+  "fillableParts": [
+    "front"
+  ],
+  "motion": "Front card lifts crisply off backing card",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

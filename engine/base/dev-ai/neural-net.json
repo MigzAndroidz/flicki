@@ -1,0 +1,25 @@
+{
+  "name": "neural-net",
+  "pascal": "NeuralNet",
+  "category": "dev-ai",
+  "label": "Neural Net",
+  "tags": [
+    "neural",
+    "network",
+    "deep learning",
+    "ai",
+    "graph"
+  ],
+  "primaryParts": [
+    "nodes"
+  ],
+  "accentParts": [
+    "edges"
+  ],
+  "fillableParts": [
+    "nodes"
+  ],
+  "motion": "Signals fire across connected neural layers",
+  "sound": "sparkle",
+  "soundFamily": "dev-ai"
+}
