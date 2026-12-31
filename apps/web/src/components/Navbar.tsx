@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { unlockAudio } from "flicki-react";
 
@@ -6,20 +7,42 @@ interface NavbarProps {
   onToggleSound: () => void;
 }
 
-export function FlickiMonoMark({ size = 24 }: { size?: number }) {
+const F_PATH =
+  "M27.5 10H36.5V14.5A4 4 0 0 1 32.5 18.5H28.5A4 4 0 0 0 24.5 22.5V28H36.5V36H24.5V54H15V36H7V31A3 3 0 0 1 10 28H15V22.5A12.5 12.5 0 0 1 27.5 10Z";
+
+export function FlickiLogoMark({
+  size = 26,
+  animate = false,
+}: {
+  size?: number;
+  animate?: boolean;
+}) {
   return (
-    <svg width={size} height={size} viewBox="0 0 64 64" fill="none" aria-hidden="true">
-      <rect width="64" height="64" rx="16" fill="#EDEDED" />
-      <circle cx="32" cy="32" r="9.5" fill="#0E0E0F" />
-      <g stroke="#0E0E0F" strokeWidth="4.2" strokeLinecap="round">
-        <line x1="32" y1="9" x2="32" y2="15.5" />
-        <line x1="32" y1="48.5" x2="32" y2="55" />
-        <line x1="9" y1="32" x2="15.5" y2="32" />
-        <line x1="48.5" y1="32" x2="55" y2="32" />
-        <line x1="15.7" y1="15.7" x2="20.4" y2="20.4" />
-        <line x1="43.6" y1="43.6" x2="48.3" y2="48.3" />
-        <line x1="48.3" y1="15.7" x2="43.6" y2="20.4" />
-        <line x1="20.4" y1="43.6" x2="15.7" y2="48.3" />
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 64 64"
+      fill="none"
+      aria-hidden="true"
+      className={animate ? "flicki-logo-mark flicki-logo-mark--interactive" : "flicki-logo-mark"}
+    >
+      <path d={F_PATH} fill="currentColor" />
+      <g className="flicki-mark-dot">
+        <circle cx="44.2" cy="32" r="4.1" fill="currentColor" />
+      </g>
+      <g className="flicki-mark-ticks">
+        <path
+          d="M50.8 29.2L57.6 26.2"
+          stroke="currentColor"
+          strokeWidth="2.2"
+          strokeLinecap="round"
+        />
+        <path
+          d="M51.4 32.0L58.4 30.8"
+          stroke="currentColor"
+          strokeWidth="2.2"
+          strokeLinecap="round"
+        />
       </g>
     </svg>
   );
@@ -27,14 +50,23 @@ export function FlickiMonoMark({ size = 24 }: { size?: number }) {
 
 export function Navbar({ soundEnabled, onToggleSound }: NavbarProps) {
   const { pathname } = useLocation();
+  const [tapped, setTapped] = useState(false);
   const containerClass = pathname === "/icons" ? "col-wide" : "col-narrow";
 
   return (
     <div className={containerClass}>
       <header className="j-nav">
-        <Link to="/" className="j-brand" aria-label="Flicki home">
-          <FlickiMonoMark size={24} />
-          <span>Flicki</span>
+        <Link
+          to="/"
+          className={`j-brand ${tapped ? "is-flicked" : ""}`}
+          aria-label="Flicki home"
+          onClick={() => {
+            setTapped(true);
+            window.setTimeout(() => setTapped(false), 380);
+          }}
+        >
+          <FlickiLogoMark size={26} animate />
+          <span>flicki</span>
         </Link>
 
         <nav className="j-nav-links" aria-label="Primary navigation">
@@ -52,7 +84,17 @@ export function Navbar({ soundEnabled, onToggleSound }: NavbarProps) {
               onToggleSound();
             }}
           >
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <svg
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
               <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
               {soundEnabled ? (
                 <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />

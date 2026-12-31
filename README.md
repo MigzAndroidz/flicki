@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="assets/brand/flicki-app-icon.svg" alt="Flicki logo" width="56" height="56" />
+</p>
+
 # Flicki
 
 **Free, open source animated icons for devs. Made in the Philippines.**

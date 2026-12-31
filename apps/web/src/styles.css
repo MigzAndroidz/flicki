@@ -654,3 +654,42 @@ button:focus-visible, a:focus-visible, input:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Flicki logo mark spring hover/tap */
+.flicki-logo-mark {
+  display: block;
+  flex-shrink: 0;
+  color: var(--ink);
+  overflow: visible;
+}
+.flicki-logo-mark--interactive .flicki-mark-dot,
+.flicki-logo-mark--interactive .flicki-mark-ticks {
+  transition: transform 320ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 220ms ease;
+  transform-box: fill-box;
+  transform-origin: left center;
+}
+.j-brand:hover .flicki-mark-dot,
+.j-brand:focus-visible .flicki-mark-dot,
+.j-brand.is-flicked .flicki-mark-dot {
+  transform: translateX(3.5px) scale(1.08);
+}
+.j-brand:hover .flicki-mark-ticks,
+.j-brand:focus-visible .flicki-mark-ticks,
+.j-brand.is-flicked .flicki-mark-ticks {
+  transform: translate(5.5px, -1px) scale(1.12);
+}
+@media (prefers-reduced-motion: reduce) {
+  .flicki-logo-mark--interactive .flicki-mark-dot,
+  .flicki-logo-mark--interactive .flicki-mark-ticks {
+    transition: none;
+  }
+  .j-brand:hover .flicki-mark-dot,
+  .j-brand:focus-visible .flicki-mark-dot,
+  .j-brand.is-flicked .flicki-mark-dot,
+  .j-brand:hover .flicki-mark-ticks,
+  .j-brand:focus-visible .flicki-mark-ticks,
+  .j-brand.is-flicked .flicki-mark-ticks {
+    transform: none;
+  }
+}
