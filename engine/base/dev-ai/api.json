@@ -1,0 +1,23 @@
+{
+  "name": "api",
+  "pascal": "Api",
+  "category": "dev-ai",
+  "label": "API",
+  "tags": [
+    "dev",
+    "code",
+    "endpoint",
+    "rest",
+    "integration"
+  ],
+  "primaryParts": [
+    "left",
+    "right"
+  ],
+  "accentParts": [
+    "nodes"
+  ],
+  "fillableParts": [],
+  "motion": "Angle brackets expand outward while the connected endpoint nodes pulse",
+  "soundFamily": "dev-ai"
+}

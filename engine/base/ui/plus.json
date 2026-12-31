@@ -1,0 +1,21 @@
+{
+  "name": "plus",
+  "pascal": "Plus",
+  "category": "ui",
+  "label": "Plus",
+  "tags": [
+    "ui",
+    "add",
+    "create",
+    "new"
+  ],
+  "primaryParts": [
+    "cross"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [],
+  "motion": "Cross rotates 90° with snappy spring overshoot while the corner dot pops",
+  "soundFamily": "ui"
+}

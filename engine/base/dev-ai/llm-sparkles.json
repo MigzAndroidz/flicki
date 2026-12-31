@@ -1,0 +1,27 @@
+{
+  "name": "llm-sparkles",
+  "pascal": "LlmSparkles",
+  "category": "dev-ai",
+  "label": "LLM Sparkles",
+  "tags": [
+    "ai",
+    "llm",
+    "magic",
+    "generate",
+    "stars"
+  ],
+  "primaryParts": [
+    "main"
+  ],
+  "accentParts": [
+    "s1",
+    "s2"
+  ],
+  "fillableParts": [
+    "main",
+    "s1",
+    "s2"
+  ],
+  "motion": "Main star rotates and scales while the two companion sparkles twinkle in sequence",
+  "soundFamily": "dev-ai"
+}

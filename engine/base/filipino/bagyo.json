@@ -1,0 +1,24 @@
+{
+  "name": "bagyo",
+  "pascal": "Bagyo",
+  "category": "filipino",
+  "label": "Bagyo",
+  "tags": [
+    "philippines",
+    "weather",
+    "typhoon",
+    "storm",
+    "wind"
+  ],
+  "primaryParts": [
+    "swirl"
+  ],
+  "accentParts": [
+    "eye"
+  ],
+  "fillableParts": [
+    "eye"
+  ],
+  "motion": "Typhoon spiral swirls 360° with an energetic wind-gust pulse",
+  "soundFamily": "filipino"
+}

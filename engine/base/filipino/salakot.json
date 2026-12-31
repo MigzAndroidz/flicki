@@ -1,0 +1,21 @@
+{
+  "name": "salakot",
+  "pascal": "Salakot",
+  "category": "filipino",
+  "label": "Salakot",
+  "tags": [
+    "philippines",
+    "hat",
+    "culture",
+    "heritage"
+  ],
+  "primaryParts": [
+    "hat"
+  ],
+  "accentParts": [
+    "cord"
+  ],
+  "fillableParts": [],
+  "motion": "Woven conical hat tips jauntily side to side as the chin cord sways",
+  "soundFamily": "filipino"
+}

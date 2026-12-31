@@ -1,0 +1,21 @@
+{
+  "name": "heart",
+  "pascal": "Heart",
+  "category": "ui",
+  "label": "Heart",
+  "tags": [
+    "ui",
+    "like",
+    "favorite",
+    "love"
+  ],
+  "primaryParts": [
+    "heart"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "heart"
+  ],
+  "motion": "Double lub-dub heartbeat pulse with a gentle highlight ping",
+  "soundFamily": "ui"
+}

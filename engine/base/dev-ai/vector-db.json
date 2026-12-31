@@ -1,0 +1,24 @@
+{
+  "name": "vector-db",
+  "pascal": "VectorDb",
+  "category": "dev-ai",
+  "label": "Vector DB",
+  "tags": [
+    "ai",
+    "embeddings",
+    "database",
+    "3d",
+    "cube"
+  ],
+  "primaryParts": [
+    "cube"
+  ],
+  "accentParts": [
+    "node"
+  ],
+  "fillableParts": [
+    "cube"
+  ],
+  "motion": "Isometric cube tilts slightly while the center vector node pings outward",
+  "soundFamily": "dev-ai"
+}

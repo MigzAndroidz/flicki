@@ -1,0 +1,24 @@
+{
+  "name": "edge-function",
+  "pascal": "EdgeFunction",
+  "category": "dev-ai",
+  "label": "Edge Function",
+  "tags": [
+    "dev",
+    "cloud",
+    "serverless",
+    "lightning",
+    "edge"
+  ],
+  "primaryParts": [
+    "globe"
+  ],
+  "accentParts": [
+    "bolt"
+  ],
+  "fillableParts": [
+    "bolt"
+  ],
+  "motion": "Edge lightning bolt strikes downward with snappy flash while the globe pulses",
+  "soundFamily": "dev-ai"
+}

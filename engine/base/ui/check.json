@@ -1,0 +1,21 @@
+{
+  "name": "check",
+  "pascal": "Check",
+  "category": "ui",
+  "label": "Check",
+  "tags": [
+    "ui",
+    "done",
+    "success",
+    "confirm"
+  ],
+  "primaryParts": [
+    "tick"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [],
+  "motion": "Checkmark stroke draws itself smoothly with a celebratory dot pop",
+  "soundFamily": "ui"
+}

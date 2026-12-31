@@ -1,0 +1,26 @@
+{
+  "name": "sari-sari-store",
+  "pascal": "SariSariStore",
+  "category": "filipino",
+  "label": "Sari-Sari Store",
+  "tags": [
+    "philippines",
+    "shop",
+    "retail",
+    "store",
+    "neighborhood"
+  ],
+  "primaryParts": [
+    "store"
+  ],
+  "accentParts": [
+    "awning",
+    "counter"
+  ],
+  "fillableParts": [
+    "awning",
+    "counter"
+  ],
+  "motion": "Striped awning bounces open while the counter window pops warmly",
+  "soundFamily": "filipino"
+}

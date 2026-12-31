@@ -1,0 +1,22 @@
+{
+  "name": "webhook",
+  "pascal": "Webhook",
+  "category": "dev-ai",
+  "label": "Webhook",
+  "tags": [
+    "dev",
+    "event",
+    "callback",
+    "automation",
+    "api"
+  ],
+  "primaryParts": [
+    "loop"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "loop"
+  ],
+  "motion": "Hooked loop rotates with spring overshoot as nodes pulse in sync",
+  "soundFamily": "dev-ai"
+}

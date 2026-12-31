@@ -1,0 +1,24 @@
+{
+  "name": "barangay-hall",
+  "pascal": "BarangayHall",
+  "category": "filipino",
+  "label": "Barangay Hall",
+  "tags": [
+    "philippines",
+    "civic",
+    "government",
+    "community",
+    "hall"
+  ],
+  "primaryParts": [
+    "hall"
+  ],
+  "accentParts": [
+    "flag"
+  ],
+  "fillableParts": [
+    "hall"
+  ],
+  "motion": "Flag on the rooftop flutters with spring oscillation while the hall stands proud",
+  "soundFamily": "filipino"
+}

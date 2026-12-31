@@ -1,0 +1,24 @@
+{
+  "name": "calendar",
+  "pascal": "Calendar",
+  "category": "ui",
+  "label": "Calendar",
+  "tags": [
+    "ui",
+    "date",
+    "schedule",
+    "event"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "pins",
+    "dot"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Top binding pins bounce and today's signature date dot pings",
+  "soundFamily": "ui"
+}

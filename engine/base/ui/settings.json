@@ -1,0 +1,21 @@
+{
+  "name": "settings",
+  "pascal": "Settings",
+  "category": "ui",
+  "label": "Settings",
+  "tags": [
+    "ui",
+    "gear",
+    "preferences",
+    "config"
+  ],
+  "primaryParts": [
+    "gear"
+  ],
+  "accentParts": [],
+  "fillableParts": [
+    "gear"
+  ],
+  "motion": "Gear rotates 90° with crisp mechanical spring overshoot",
+  "soundFamily": "ui"
+}

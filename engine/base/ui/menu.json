@@ -1,0 +1,22 @@
+{
+  "name": "menu",
+  "pascal": "Menu",
+  "category": "ui",
+  "label": "Menu",
+  "tags": [
+    "ui",
+    "navigation",
+    "hamburger",
+    "list"
+  ],
+  "primaryParts": [
+    "top",
+    "bot"
+  ],
+  "accentParts": [
+    "mid"
+  ],
+  "fillableParts": [],
+  "motion": "Three menu lines slide in a staggered spring wave while the middle dot pops",
+  "soundFamily": "ui"
+}

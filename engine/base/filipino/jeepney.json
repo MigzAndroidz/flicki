@@ -1,0 +1,24 @@
+{
+  "name": "jeepney",
+  "pascal": "Jeepney",
+  "category": "filipino",
+  "label": "Jeepney",
+  "tags": [
+    "philippines",
+    "transport",
+    "commute",
+    "vehicle"
+  ],
+  "primaryParts": [
+    "cab",
+    "wheels"
+  ],
+  "accentParts": [
+    "lights"
+  ],
+  "fillableParts": [
+    "cab"
+  ],
+  "motion": "Cab bounces on suspension while driving forward and headlights flash",
+  "soundFamily": "filipino"
+}

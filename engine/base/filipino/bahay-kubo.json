@@ -1,0 +1,26 @@
+{
+  "name": "bahay-kubo",
+  "pascal": "BahayKubo",
+  "category": "filipino",
+  "label": "Bahay Kubo",
+  "tags": [
+    "philippines",
+    "house",
+    "hut",
+    "heritage",
+    "home"
+  ],
+  "primaryParts": [
+    "hut",
+    "stilts"
+  ],
+  "accentParts": [
+    "roof"
+  ],
+  "fillableParts": [
+    "roof",
+    "hut"
+  ],
+  "motion": "Thatched roof lifts and settles gently over the stilted hut",
+  "soundFamily": "filipino"
+}

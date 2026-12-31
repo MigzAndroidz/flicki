@@ -1,0 +1,23 @@
+{
+  "name": "bell",
+  "pascal": "Bell",
+  "category": "ui",
+  "label": "Bell",
+  "tags": [
+    "ui",
+    "notification",
+    "alert",
+    "ring"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "clapper"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Bell rings with a damped pendulum swing while the clapper lags naturally",
+  "soundFamily": "ui"
+}

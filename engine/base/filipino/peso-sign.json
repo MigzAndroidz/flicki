@@ -1,0 +1,22 @@
+{
+  "name": "peso-sign",
+  "pascal": "PesoSign",
+  "category": "filipino",
+  "label": "Peso Sign",
+  "tags": [
+    "philippines",
+    "currency",
+    "money",
+    "finance",
+    "php"
+  ],
+  "primaryParts": [
+    "stem"
+  ],
+  "accentParts": [
+    "bars"
+  ],
+  "fillableParts": [],
+  "motion": "Double horizontal peso bars sweep across with spring overshoot while the P pops",
+  "soundFamily": "filipino"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "prompt",
+  "pascal": "Prompt",
+  "category": "dev-ai",
+  "label": "Prompt",
+  "tags": [
+    "ai",
+    "chat",
+    "command",
+    "input",
+    "llm"
+  ],
+  "primaryParts": [
+    "bubble",
+    "chevron"
+  ],
+  "accentParts": [
+    "cursor"
+  ],
+  "fillableParts": [
+    "bubble"
+  ],
+  "motion": "Chat bubble pops lightly while the chevron nudges and cursor blinks",
+  "soundFamily": "dev-ai"
+}

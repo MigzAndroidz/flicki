@@ -1,0 +1,23 @@
+{
+  "name": "bookmark",
+  "pascal": "Bookmark",
+  "category": "ui",
+  "label": "Bookmark",
+  "tags": [
+    "ui",
+    "save",
+    "ribbon",
+    "pin"
+  ],
+  "primaryParts": [
+    "ribbon"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [
+    "ribbon"
+  ],
+  "motion": "Ribbon drops down briefly and snaps back up like clipping a page",
+  "soundFamily": "ui"
+}

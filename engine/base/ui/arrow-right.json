@@ -1,0 +1,21 @@
+{
+  "name": "arrow-right",
+  "pascal": "ArrowRight",
+  "category": "ui",
+  "label": "Arrow Right",
+  "tags": [
+    "ui",
+    "next",
+    "forward",
+    "direction"
+  ],
+  "primaryParts": [
+    "arrow"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [],
+  "motion": "Arrow shaft and tip nudge right with spring overshoot while the trailing dot follows",
+  "soundFamily": "ui"
+}

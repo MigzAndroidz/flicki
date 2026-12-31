@@ -1,0 +1,25 @@
+{
+  "name": "agent",
+  "pascal": "Agent",
+  "category": "dev-ai",
+  "label": "Agent",
+  "tags": [
+    "ai",
+    "bot",
+    "assistant",
+    "automation",
+    "llm"
+  ],
+  "primaryParts": [
+    "head"
+  ],
+  "accentParts": [
+    "antenna",
+    "eyes"
+  ],
+  "fillableParts": [
+    "head"
+  ],
+  "motion": "Antenna wiggles with spring bounce, head tilts warmly, and visor eyes blink",
+  "soundFamily": "dev-ai"
+}

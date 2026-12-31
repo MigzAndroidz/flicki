@@ -1,0 +1,23 @@
+{
+  "name": "home",
+  "pascal": "Home",
+  "category": "ui",
+  "label": "Home",
+  "tags": [
+    "ui",
+    "house",
+    "start",
+    "dashboard"
+  ],
+  "primaryParts": [
+    "house"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [
+    "house"
+  ],
+  "motion": "House lifts gently with spring settle while the signature dot pings warmly",
+  "soundFamily": "ui"
+}

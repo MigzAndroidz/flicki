@@ -1,0 +1,26 @@
+{
+  "name": "bug",
+  "pascal": "Bug",
+  "category": "dev-ai",
+  "label": "Bug",
+  "tags": [
+    "dev",
+    "debug",
+    "issue",
+    "beetle",
+    "testing"
+  ],
+  "primaryParts": [
+    "body",
+    "legs-l",
+    "legs-r"
+  ],
+  "accentParts": [
+    "head"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Left and right legs scuttle in alternating spring rhythm while antennae wiggle",
+  "soundFamily": "dev-ai"
+}

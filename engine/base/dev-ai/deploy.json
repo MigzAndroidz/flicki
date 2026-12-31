@@ -1,0 +1,25 @@
+{
+  "name": "deploy",
+  "pascal": "Deploy",
+  "category": "dev-ai",
+  "label": "Deploy",
+  "tags": [
+    "dev",
+    "rocket",
+    "launch",
+    "ship",
+    "release"
+  ],
+  "primaryParts": [
+    "rocket"
+  ],
+  "accentParts": [
+    "flame"
+  ],
+  "fillableParts": [
+    "rocket",
+    "flame"
+  ],
+  "motion": "Rocket launches diagonally up-right, exhaust flame flares, and springs back",
+  "soundFamily": "dev-ai"
+}

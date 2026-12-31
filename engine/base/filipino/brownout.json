@@ -1,0 +1,24 @@
+{
+  "name": "brownout",
+  "pascal": "Brownout",
+  "category": "filipino",
+  "label": "Brownout",
+  "tags": [
+    "philippines",
+    "power",
+    "outage",
+    "bulb",
+    "electricity"
+  ],
+  "primaryParts": [
+    "bulb"
+  ],
+  "accentParts": [
+    "cross"
+  ],
+  "fillableParts": [
+    "bulb"
+  ],
+  "motion": "Lightbulb flickers rapidly like a power dip, then the X pops with spring snap",
+  "soundFamily": "filipino"
+}

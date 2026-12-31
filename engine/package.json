@@ -1,0 +1,20 @@
+{
+  "name": "flicki-engine",
+  "version": "0.3.0",
+  "description": "Deterministic SVG style & weight engine for Flicki icons (base × 10 styles × 10 weights)",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "flicki": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "validate": "node ./dist/cli.js validate",
+    "build:icons": "node ./dist/cli.js build",
+    "codegen": "node ./dist/cli.js codegen"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

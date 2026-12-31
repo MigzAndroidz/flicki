@@ -1,0 +1,21 @@
+{
+  "name": "close",
+  "pascal": "Close",
+  "category": "ui",
+  "label": "Close",
+  "tags": [
+    "ui",
+    "dismiss",
+    "cancel",
+    "remove"
+  ],
+  "primaryParts": [
+    "x"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [],
+  "motion": "Diagonal X snaps with a quick 90° pinch twist and spring settle",
+  "soundFamily": "ui"
+}

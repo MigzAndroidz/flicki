@@ -1,0 +1,26 @@
+{
+  "name": "git-branch",
+  "pascal": "GitBranch",
+  "category": "dev-ai",
+  "label": "Git Branch",
+  "tags": [
+    "dev",
+    "git",
+    "vcs",
+    "branch",
+    "code"
+  ],
+  "primaryParts": [
+    "main",
+    "curve"
+  ],
+  "accentParts": [
+    "branch-node"
+  ],
+  "fillableParts": [
+    "main",
+    "branch-node"
+  ],
+  "motion": "Branch path draws itself dynamically while the branch commit node pops",
+  "soundFamily": "dev-ai"
+}

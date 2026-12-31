@@ -1,0 +1,21 @@
+{
+  "name": "share",
+  "pascal": "Share",
+  "category": "ui",
+  "label": "Share",
+  "tags": [
+    "ui",
+    "export",
+    "upload",
+    "send"
+  ],
+  "primaryParts": [
+    "tray"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [],
+  "motion": "Upward share arrow launches cleanly out of the tray and springs back",
+  "soundFamily": "ui"
+}

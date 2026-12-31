@@ -1,0 +1,26 @@
+{
+  "name": "e-wallet",
+  "pascal": "EWallet",
+  "category": "filipino",
+  "label": "E-Wallet",
+  "tags": [
+    "philippines",
+    "fintech",
+    "wallet",
+    "payment",
+    "money"
+  ],
+  "primaryParts": [
+    "wallet"
+  ],
+  "accentParts": [
+    "clasp",
+    "peso"
+  ],
+  "fillableParts": [
+    "wallet",
+    "clasp"
+  ],
+  "motion": "Wallet clasp slides open and snaps shut while the peso emblem pops",
+  "soundFamily": "filipino"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "ph-sun",
+  "pascal": "PhSun",
+  "category": "filipino",
+  "label": "PH Sun",
+  "tags": [
+    "philippines",
+    "sun",
+    "rays",
+    "weather",
+    "light"
+  ],
+  "primaryParts": [
+    "core"
+  ],
+  "accentParts": [
+    "rays"
+  ],
+  "fillableParts": [
+    "core"
+  ],
+  "motion": "Eight Philippine sun rays rotate 45° and pulse outward while the core breathes",
+  "soundFamily": "filipino"
+}

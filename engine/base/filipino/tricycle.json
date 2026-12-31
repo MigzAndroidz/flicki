@@ -1,0 +1,26 @@
+{
+  "name": "tricycle",
+  "pascal": "Tricycle",
+  "category": "filipino",
+  "label": "Tricycle",
+  "tags": [
+    "philippines",
+    "transport",
+    "commute",
+    "sidecar"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "wheel-l",
+    "wheel-r"
+  ],
+  "fillableParts": [
+    "body",
+    "wheel-l",
+    "wheel-r"
+  ],
+  "motion": "Both wheels spin while the sidecar canopy tilts and bounces forward",
+  "soundFamily": "filipino"
+}

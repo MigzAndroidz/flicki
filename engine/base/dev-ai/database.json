@@ -1,0 +1,25 @@
+{
+  "name": "database",
+  "pascal": "Database",
+  "category": "dev-ai",
+  "label": "Database",
+  "tags": [
+    "dev",
+    "storage",
+    "sql",
+    "data",
+    "cloud"
+  ],
+  "primaryParts": [
+    "walls",
+    "mid"
+  ],
+  "accentParts": [
+    "top"
+  ],
+  "fillableParts": [
+    "top"
+  ],
+  "motion": "Cylinder tiers compress and rebound sequentially like a live write/read pulse",
+  "soundFamily": "dev-ai"
+}

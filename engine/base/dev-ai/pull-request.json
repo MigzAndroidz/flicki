@@ -1,0 +1,25 @@
+{
+  "name": "pull-request",
+  "pascal": "PullRequest",
+  "category": "dev-ai",
+  "label": "Pull Request",
+  "tags": [
+    "dev",
+    "git",
+    "pr",
+    "merge",
+    "review"
+  ],
+  "primaryParts": [
+    "left"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [
+    "left",
+    "arrow"
+  ],
+  "motion": "PR merge arrow glides left toward main with crisp spring overshoot",
+  "soundFamily": "dev-ai"
+}

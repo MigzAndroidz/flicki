@@ -1,0 +1,23 @@
+{
+  "name": "niyog",
+  "pascal": "Niyog",
+  "category": "filipino",
+  "label": "Niyog",
+  "tags": [
+    "philippines",
+    "coconut",
+    "palm",
+    "tropical",
+    "nature"
+  ],
+  "primaryParts": [
+    "trunk",
+    "fronds"
+  ],
+  "accentParts": [
+    "coconuts"
+  ],
+  "fillableParts": [],
+  "motion": "Palm fronds sway in a warm tropical breeze while coconuts bob lightly",
+  "soundFamily": "filipino"
+}

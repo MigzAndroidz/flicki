@@ -1,0 +1,25 @@
+{
+  "name": "terminal",
+  "pascal": "Terminal",
+  "category": "dev-ai",
+  "label": "Terminal",
+  "tags": [
+    "dev",
+    "cli",
+    "shell",
+    "console",
+    "code"
+  ],
+  "primaryParts": [
+    "frame",
+    "chevron"
+  ],
+  "accentParts": [
+    "cursor"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Prompt chevron nudges right as the underscore cursor blinks twice",
+  "soundFamily": "dev-ai"
+}

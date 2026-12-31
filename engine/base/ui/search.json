@@ -1,0 +1,23 @@
+{
+  "name": "search",
+  "pascal": "Search",
+  "category": "ui",
+  "label": "Search",
+  "tags": [
+    "ui",
+    "find",
+    "magnifier",
+    "lookup"
+  ],
+  "primaryParts": [
+    "lens"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [
+    "lens"
+  ],
+  "motion": "Magnifying glass scans with a playful spring sweep and settles back",
+  "soundFamily": "ui"
+}
