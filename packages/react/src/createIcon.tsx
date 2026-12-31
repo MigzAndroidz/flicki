@@ -37,7 +37,7 @@ const ACCENT_PART_NAMES = new Set([
   "head", "s1", "s2", "core", "bolt", "node", "dot", "clapper", "mid", "pins",
 ]);
 
-function toParsedBase(def: IconDefinition): ParsedBaseIcon {
+export function toParsedBase(def: IconDefinition): ParsedBaseIcon {
   const parts: ParsedPart[] = def.parts
     .filter((p) => p.stroke.length > 0)
     .map((p) => {

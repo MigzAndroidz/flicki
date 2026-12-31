@@ -1,9 +1,10 @@
-export { STYLES, WEIGHTS, STYLE_DESCRIPTIONS, calculateIconCount } from "./generatedStyleEngine";
+export { STYLES, WEIGHTS, STYLE_DESCRIPTIONS, calculateIconCount, renderStyledSvg } from "./generatedStyleEngine";
 export type { StyleName, WeightValue } from "./generatedStyleEngine";
 export type { FlickiStyle, FlickiWeight } from "./createIcon";
 export { LIBRARY_CONFIG } from "./config";
 export { unlockAudio, playIconSound } from "./sound";
 export type { SoundFamily, SoundSpec } from "./sound";
+export { toParsedBase } from "./createIcon";
 export type { FlickiIconProps } from "./createIcon";
 export { ICON_DEFINITIONS, ICON_BY_NAME } from "./iconData";
 export type { IconDefinition } from "./iconData";

@@ -11,7 +11,8 @@
   },
   "workspaces": [
     "engine",
-    "packages/*"
+    "packages/*",
+    "apps/*"
   ],
   "scripts": {
     "build:engine": "npm --workspace=flicki-engine run build",
@@ -19,6 +20,7 @@
     "build:icons": "npm --workspace=flicki-engine run build:icons",
     "codegen": "npm --workspace=flicki-engine run codegen",
     "build:react": "npm --workspace=flicki-react run build",
-    "build": "npm run build:engine && npm run validate && npm run build:icons && npm run build:react"
+    "build": "npm run build:engine && npm run validate && npm run build:icons && npm run build:react && npm run build:web",
+    "build:web": "npm --workspace=flicki-web run build"
   }
 }
