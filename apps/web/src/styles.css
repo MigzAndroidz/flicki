@@ -1,15 +1,19 @@
 :root {
-  /* Palette (Monochrome Dark Gray v3) */
-  --bg: #0e0e0f;
-  --surface-1: #151517;
-  --surface-2: #1c1c1f;
-  --surface-3: #26262a;
-  --border: rgba(255, 255, 255, 0.07);
-  --border-strong: rgba(255, 255, 255, 0.14);
-  --ink: #ededed;
-  --ink-secondary: #98989f;
-  --ink-muted: #6c6c73;
-  --white: #ffffff;
+  /* Pure Zebra Palette: #000000 & #FFFFFF only */
+  --bg: #000000;
+  --ink: #ffffff;
+  --ink-secondary: rgba(255, 255, 255, 0.72);
+  --ink-muted: rgba(255, 255, 255, 0.52);
+  --border: rgba(255, 255, 255, 0.22);
+  --border-strong: #ffffff;
+
+  /* Inverted Surface Tokens (Black on Pure White) */
+  --inv-bg: #ffffff;
+  --inv-ink: #000000;
+  --inv-secondary: rgba(0, 0, 0, 0.72);
+  --inv-muted: rgba(0, 0, 0, 0.55);
+  --inv-border: rgba(0, 0, 0, 0.18);
+  --inv-border-strong: #000000;
 
   /* 4/8px Spacing Scale */
   --space-1: 4px;
@@ -68,7 +72,14 @@ button {
 }
 
 button:focus-visible, a:focus-visible, input:focus-visible {
-  outline: 1.5px solid rgba(255, 255, 255, 0.55);
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.sampler-band button:focus-visible,
+.sampler-band a:focus-visible,
+.install-card button:focus-visible {
+  outline: 2px solid #000000;
   outline-offset: 2px;
 }
 
@@ -78,18 +89,33 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   flex-direction: column;
 }
 
-/* Subtle diagonal hatched top strip */
+/* Bold Zebra Stripe Top Accent */
 .top-hatch {
   width: 100%;
   height: 10px;
   background: repeating-linear-gradient(
     -45deg,
-    rgba(255, 255, 255, 0.04),
-    rgba(255, 255, 255, 0.04) 4px,
-    transparent 4px,
-    transparent 10px
+    #ffffff 0px,
+    #ffffff 6px,
+    #000000 6px,
+    #000000 12px
   );
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1.5px solid #ffffff;
+}
+
+/* Tasteful Zebra Stripe Section Divider */
+.zebra-band {
+  width: 100%;
+  height: 12px;
+  background: repeating-linear-gradient(
+    -45deg,
+    #ffffff 0px,
+    #ffffff 8px,
+    #000000 8px,
+    #000000 16px
+  );
+  border-top: 1.5px solid #ffffff;
+  border-bottom: 1.5px solid #000000;
 }
 
 /* Unified Fluid Container System with iOS safe-area insets */
@@ -109,15 +135,15 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   padding-bottom: var(--space-16);
 }
 
-/* Sticky Frosted Navbar with Safe Area Top & 44px Tap Targets */
+/* Sticky Pure Black Navbar with Safe Area Top & 44px Tap Targets */
 .nav-sticky {
   position: sticky;
   top: 0;
   z-index: 50;
   padding-top: env(safe-area-inset-top);
-  background: rgba(14, 14, 15, 0.86);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: rgba(0, 0, 0, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
 
@@ -137,8 +163,8 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-height: 44px;
   padding-right: var(--space-2);
   font-size: 16px;
-  font-weight: 650;
-  letter-spacing: -0.02em;
+  font-weight: 700;
+  letter-spacing: -0.025em;
   color: var(--ink);
   flex-shrink: 0;
 }
@@ -148,6 +174,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   align-items: center;
   gap: var(--space-1);
   font-size: 14px;
+  font-weight: 500;
   color: var(--ink-secondary);
 }
 
@@ -166,10 +193,11 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-height: 44px;
   min-width: 44px;
   padding: 0 10px;
-  border-radius: 10px;
+  border-radius: 999px;
   font-size: 14px;
   color: var(--ink-secondary);
-  transition: color 0.15s, background 0.15s;
+  border: 1px solid transparent;
+  transition: color 0.15s, background 0.15s, border-color 0.15s;
 }
 
 @media (min-width: 640px) {
@@ -180,14 +208,19 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 }
 
 .j-nav-item:hover,
-.j-sound-btn:hover,
-.j-nav-item.active,
-.j-sound-btn.on {
-  color: var(--ink);
-  background: var(--surface-1);
+.j-sound-btn:hover {
+  color: #ffffff;
+  border-color: var(--border);
 }
 
-/* Hide sound text label only on ultra-narrow 320px phones so nav never wraps */
+.j-nav-item.active,
+.j-sound-btn.on {
+  color: #000000;
+  background: #ffffff;
+  border-color: #ffffff;
+  font-weight: 600;
+}
+
 .j-sound-label {
   display: none;
 }
@@ -198,10 +231,10 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   }
 }
 
-/* HERO SECTION: Mobile Stack -> 2-Column Desktop Showcase */
+/* HERO SECTION: Pure Black (#000000) Mobile Stack -> 2-Column Desktop Showcase */
 .hero-section {
   padding-top: clamp(24px, 4vw, 56px);
-  padding-bottom: clamp(40px, 6vw, 72px);
+  padding-bottom: clamp(44px, 6vw, 76px);
 }
 
 .hero-grid {
@@ -226,11 +259,11 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 
 .hero-title {
   margin: 0 0 var(--space-5);
-  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
-  font-weight: 650;
-  line-height: 1.12;
-  letter-spacing: -0.032em;
-  color: var(--white);
+  font-size: clamp(1.85rem, 3.4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  color: #ffffff;
   text-wrap: balance;
 }
 
@@ -245,25 +278,26 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 }
 
 .hero-copy p { margin: 0; }
-.hero-copy strong { color: var(--ink); font-weight: 500; }
+.hero-copy strong { color: #ffffff; font-weight: 600; }
 
 .u-link {
-  color: var(--ink);
+  color: #ffffff;
+  font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: rgba(255, 255, 255, 0.32);
+  text-decoration-color: rgba(255, 255, 255, 0.55);
   text-underline-offset: 3px;
 }
 
 .u-link:hover {
-  text-decoration-color: var(--ink);
+  text-decoration-color: #ffffff;
 }
 
-/* FRAMED INTERACTIVE ICON WALL (Zero partial rows, >= 44px tiles at all widths) */
+/* FRAMED INTERACTIVE ICON WALL (Pure Black with Crisp White Frame & Inverted Hover) */
 .wall-card {
   padding: clamp(12px, 2vw, 20px);
   border-radius: var(--radius-xl);
-  background: var(--surface-1);
-  border: 1px solid var(--border);
+  background: #000000;
+  border: 1.5px solid #ffffff;
 }
 
 .wall-grid {
@@ -297,18 +331,19 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-width: 44px;
   min-height: 44px;
   border-radius: var(--radius-md);
-  background: var(--bg);
+  background: #000000;
   border: 1px solid var(--border);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--ink);
-  transition: background 0.16s, border-color 0.16s, transform 0.16s;
+  color: #ffffff;
+  transition: background 0.14s, color 0.14s, border-color 0.14s, transform 0.14s;
 }
 
 .wall-tile:hover {
-  background: var(--surface-2);
-  border-color: var(--border-strong);
+  background: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
   transform: scale(1.05);
   z-index: 2;
 }
@@ -347,8 +382,8 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   padding: 0 var(--space-2);
   margin: -10px 0 -10px calc(var(--space-2) * -1);
   border-radius: var(--radius-sm);
-  color: var(--ink);
-  font-weight: 500;
+  color: #ffffff;
+  font-weight: 600;
 }
 
 .wall-count {
@@ -356,7 +391,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   font-size: 11px;
 }
 
-/* CTA Row */
+/* CTA Row — Primary White on Black, Inverting to Black on Hover */
 .cta-row {
   display: flex;
   flex-wrap: wrap;
@@ -372,14 +407,19 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-height: 46px;
   padding: 0 8px 0 20px;
   border-radius: 999px;
-  background: var(--ink);
-  color: var(--bg);
+  background: #ffffff;
+  color: #000000;
+  border: 1.5px solid #ffffff;
   font-size: 14px;
-  font-weight: 600;
-  transition: opacity 0.15s, transform 0.15s;
+  font-weight: 700;
+  transition: background 0.15s, color 0.15s, transform 0.15s;
 }
 
-.pill-primary:hover { opacity: 0.92; }
+.pill-primary:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
 .pill-primary:active { transform: scale(0.98); }
 
 .pill-badge {
@@ -389,10 +429,16 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   height: 30px;
   padding: 0 11px;
   border-radius: 999px;
-  background: rgba(14, 14, 15, 0.14);
-  color: var(--bg);
+  background: #000000;
+  color: #ffffff;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
+  transition: background 0.15s, color 0.15s;
+}
+
+.pill-primary:hover .pill-badge {
+  background: #ffffff;
+  color: #000000;
 }
 
 .pill-secondary {
@@ -402,17 +448,17 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-height: 46px;
   padding: 0 20px;
   border-radius: 999px;
-  background: var(--surface-2);
-  border: 1px solid var(--border);
-  color: var(--ink);
+  background: #000000;
+  border: 1.5px solid #ffffff;
+  color: #ffffff;
   font-size: 14px;
-  font-weight: 500;
-  transition: background 0.15s, border-color 0.15s;
+  font-weight: 600;
+  transition: background 0.15s, color 0.15s;
 }
 
 .pill-secondary:hover {
-  background: var(--surface-3);
-  border-color: var(--border-strong);
+  background: #ffffff;
+  color: #000000;
 }
 
 .meta-links {
@@ -438,15 +484,15 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 }
 
 .meta-btn:hover {
-  color: var(--ink);
+  color: #ffffff;
 }
 
 .included-box {
   margin-top: var(--space-2);
   padding: var(--space-4);
   border-radius: var(--radius-md);
-  background: var(--surface-1);
-  border: 1px solid var(--border);
+  background: #000000;
+  border: 1px solid #ffffff;
   font-size: 13px;
   line-height: 1.6;
   color: var(--ink-secondary);
@@ -466,18 +512,18 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   width: 6px;
   height: 6px;
   border-radius: 999px;
-  background: var(--ink);
-  opacity: 0.75;
+  background: #ffffff;
   flex-shrink: 0;
 }
 
-/* Quick Install Card */
+/* Inverted Zebra Quick Install Card (Pure White #FFFFFF Block with Pure Black Text) */
 .install-card {
   margin-top: var(--space-6);
   padding: var(--space-5);
   border-radius: var(--radius-lg);
-  background: var(--surface-1);
-  border: 1px solid var(--border);
+  background: #ffffff;
+  color: #000000;
+  border: 1.5px solid #ffffff;
   max-width: 560px;
 }
 
@@ -492,15 +538,15 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .install-card h3 {
   margin: 0;
   font-size: 15px;
-  font-weight: 600;
-  color: var(--ink);
+  font-weight: 700;
+  color: #000000;
 }
 
 .install-card p {
   margin: 0 0 var(--space-4);
   font-size: 14px;
   line-height: 1.55;
-  color: var(--ink-secondary);
+  color: var(--inv-secondary);
 }
 
 .install-input-bar {
@@ -510,45 +556,50 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   gap: var(--space-3);
   padding: 6px 6px 6px 14px;
   border-radius: var(--radius-md);
-  background: var(--surface-2);
-  border: 1px solid var(--border);
+  background: #000000;
+  border: 1.5px solid #000000;
   font-size: 13px;
-  color: var(--ink);
+  color: #ffffff;
 }
 
 .install-copy-btn {
   min-height: 44px;
-  min-width: 64px;
+  min-width: 68px;
   padding: 0 14px;
-  border-radius: 9px;
-  background: var(--surface-3);
-  border: 1px solid var(--border);
-  color: var(--ink);
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1.5px solid #ffffff;
+  color: #000000;
   font-size: 13px;
-  font-weight: 500;
-  transition: background 0.15s, border-color 0.15s;
+  font-weight: 700;
+  transition: background 0.15s, color 0.15s;
 }
 
 .install-copy-btn:hover {
-  background: #303036;
-  border-color: var(--border-strong);
+  background: #000000;
+  color: #ffffff;
 }
 
 .soon-pill {
   padding: 3px 9px;
   border-radius: 999px;
-  background: var(--surface-3);
-  border: 1px solid var(--border);
+  background: #000000;
+  border: 1px solid #000000;
   font-size: 11px;
-  color: var(--ink-secondary);
-  font-weight: 500;
+  color: #ffffff;
+  font-weight: 600;
 }
 
-/* STYLE PREVIEW SAMPLER (1 col phones -> 2 col tablets -> 4 col desktop) */
+/* INVERTED ZEBRA BAND: Pure White (#FFFFFF) Style Preview Section */
+.sampler-band {
+  width: 100%;
+  background: #ffffff;
+  color: #000000;
+}
+
 .sampler-section {
-  padding-top: var(--space-6);
+  padding-top: clamp(44px, 6vw, 68px);
   padding-bottom: clamp(56px, 8vw, 88px);
-  border-top: 1px solid var(--border);
 }
 
 .sampler-head {
@@ -561,15 +612,16 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 
 .sampler-head h2 {
   margin: 0;
-  font-size: clamp(1rem, 1.4vw, 1.125rem);
-  font-weight: 600;
-  color: var(--ink);
-  letter-spacing: -0.015em;
+  font-size: clamp(1.125rem, 1.8vw, 1.375rem);
+  font-weight: 700;
+  color: #000000;
+  letter-spacing: -0.025em;
 }
 
 .sampler-head span {
   font-size: 13px;
-  color: var(--ink-secondary);
+  color: var(--inv-secondary);
+  font-weight: 500;
 }
 
 .sampler-cols {
@@ -595,15 +647,16 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .sampler-card {
   padding: var(--space-5);
   border-radius: var(--radius-lg);
-  background: var(--surface-1);
-  border: 1px solid var(--border);
+  background: #ffffff;
+  border: 1.5px solid #000000;
 }
 
 .sampler-col-label {
   font-size: 11px;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--ink-muted);
+  color: #000000;
   margin-bottom: var(--space-3);
 }
 
@@ -621,15 +674,18 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--ink);
-  transition: background 0.15s;
+  color: #000000;
+  border: 1px solid transparent;
+  transition: background 0.14s, color 0.14s, border-color 0.14s;
 }
 
 .sampler-cell:hover {
-  background: var(--surface-2);
+  background: #000000;
+  color: #ffffff;
+  border-color: #000000;
 }
 
-/* ICON LIBRARY (/icons) & DOCS (/docs) SHARED HEADERS */
+/* ICON LIBRARY (/icons) & DOCS (/docs) — Pure Black & White */
 .lib-header {
   padding: 0 0 var(--space-6);
   max-width: 68ch;
@@ -638,9 +694,10 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .lib-header h1 {
   margin: 0 0 var(--space-2);
   font-size: clamp(1.5rem, 2.5vw, 2rem);
-  font-weight: 650;
+  font-weight: 700;
   letter-spacing: -0.028em;
   line-height: 1.15;
+  color: #ffffff;
 }
 
 .lib-header p {
@@ -660,15 +717,15 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   height: 46px;
   padding: 0 56px 0 16px;
   border-radius: var(--radius-md);
-  background: var(--surface-1);
-  border: 1px solid var(--border-strong);
-  color: var(--ink);
+  background: #000000;
+  border: 1.5px solid #ffffff;
+  color: #ffffff;
   font-size: 14px;
   outline: none;
 }
 
 .cmd-search::placeholder { color: var(--ink-muted); }
-.cmd-search:focus { border-color: rgba(255, 255, 255, 0.35); }
+.cmd-search:focus { box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.35); }
 
 .cmd-kbd {
   position: absolute;
@@ -677,10 +734,10 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   transform: translateY(-50%);
   padding: 3px 7px;
   border-radius: 6px;
-  background: var(--surface-2);
-  border: 1px solid var(--border);
+  background: #ffffff;
+  color: #000000;
   font-size: 11px;
-  color: var(--ink-secondary);
+  font-weight: 700;
 }
 
 .seg-row {
@@ -698,21 +755,21 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   flex-shrink: 0;
   min-height: 44px;
   padding: 0 14px;
-  border-radius: 10px;
-  background: var(--surface-1);
+  border-radius: 999px;
+  background: #000000;
   border: 1px solid var(--border);
   color: var(--ink-secondary);
   font-size: 13px;
-  font-weight: 500;
+  font-weight: 600;
   text-transform: capitalize;
   transition: all 0.14s;
 }
 
-.seg-btn:hover { color: var(--ink); background: var(--surface-2); }
+.seg-btn:hover { color: #ffffff; border-color: #ffffff; }
 .seg-btn.active {
-  background: var(--ink);
-  color: var(--bg);
-  border-color: var(--ink);
+  background: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
 }
 
 .sliders-inline {
@@ -736,7 +793,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   gap: var(--space-2);
   padding: 0 14px;
   border-radius: 10px;
-  background: var(--surface-1);
+  background: #000000;
   border: 1px solid var(--border);
   font-size: 12px;
   color: var(--ink-secondary);
@@ -746,7 +803,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   flex: 1;
   width: 100%;
   min-width: 0;
-  accent-color: #ededed;
+  accent-color: #ffffff;
 }
 
 .dense-grid {
@@ -777,16 +834,16 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-height: 98px;
   padding: 16px 8px 12px;
   border-radius: 14px;
-  background: var(--surface-1);
+  background: #000000;
   border: 1px solid var(--border);
-  color: var(--ink);
-  transition: background 0.15s, border-color 0.15s, box-shadow 0.15s;
+  color: #ffffff;
+  transition: background 0.14s, color 0.14s, border-color 0.14s;
 }
 
 .dense-tile:hover {
-  background: var(--surface-2);
-  border-color: var(--border-strong);
-  box-shadow: 0 0 24px rgba(255, 255, 255, 0.05);
+  background: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
 }
 
 .dense-tile span {
@@ -799,12 +856,17 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   white-space: nowrap;
 }
 
-/* Frosted dark bottom sheet */
+.dense-tile:hover span {
+  color: #000000;
+  font-weight: 600;
+}
+
+/* Pure B&W Inspector Sheet */
 .sheet-backdrop {
   position: fixed;
   inset: 0;
   z-index: 80;
-  background: rgba(0, 0, 0, 0.72);
+  background: rgba(0, 0, 0, 0.84);
   backdrop-filter: blur(8px);
   display: flex;
   align-items: flex-end;
@@ -820,8 +882,8 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   max-width: 520px;
   max-height: 90dvh;
   overflow-y: auto;
-  background: rgba(21, 21, 23, 0.96);
-  border: 1px solid var(--border-strong);
+  background: #000000;
+  border: 1.5px solid #ffffff;
   border-radius: 24px 24px 0 0;
   padding: 22px 18px calc(26px + env(safe-area-inset-bottom));
 }
@@ -838,7 +900,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   gap: 12px;
   padding: 28px 16px;
   border-radius: 16px;
-  background: var(--surface-2);
+  background: #000000;
   border: 1px solid var(--border);
   margin: 14px 0;
 }
@@ -850,13 +912,14 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   margin-bottom: 14px;
 }
 
-/* FOOTER with safe-area bottom inset & 44px link targets */
+/* Pure Black FOOTER with crisp top border & 44px link targets */
 .footer {
   margin-top: auto;
-  border-top: 1px solid var(--border);
+  background: #000000;
+  color: var(--ink-secondary);
+  border-top: 1.5px solid #ffffff;
   padding: var(--space-5) 0 max(var(--space-6), env(safe-area-inset-bottom));
   font-size: 13px;
-  color: var(--ink-secondary);
 }
 
 .footer-row {
@@ -886,14 +949,16 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   justify-content: center;
   min-height: 44px;
   min-width: 44px;
-  padding: 0 10px;
-  border-radius: var(--radius-sm);
-  transition: color 0.15s, background 0.15s;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: color 0.15s, background 0.15s, border-color 0.15s;
 }
 
 .footer-link:hover {
-  color: var(--ink);
-  background: var(--surface-1);
+  color: #000000;
+  background: #ffffff;
+  border-color: #ffffff;
 }
 
 /* Flicki logo mark spring hover/tap */

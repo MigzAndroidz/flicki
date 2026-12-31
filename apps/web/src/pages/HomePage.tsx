@@ -165,8 +165,12 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
         </div>
       </section>
 
-      {/* Style Preview Sampler */}
-      <section className="container sampler-section">
+      {/* Zebra stripe divider band */}
+      <div className="zebra-band" aria-hidden="true" />
+
+      {/* Style Preview Sampler (inverted white zebra section) */}
+      <section className="sampler-band">
+        <div className="container sampler-section">
         <div className="sampler-head">
           <h2>Style preview</h2>
           <span className="mono">40 base · 4,000 total</span>
@@ -201,6 +205,7 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
               </div>
             </div>
           ))}
+        </div>
         </div>
       </section>
     </main>
