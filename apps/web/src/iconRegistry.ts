@@ -52,14 +52,35 @@ const rawManifest = manifest as unknown as {
   }>;
 };
 
-export const MANIFEST: IconsManifest = {
-  ...rawManifest,
-  icons: rawManifest.icons.map((ic) => ({
+// Include registered React icons even when the generated manifest is stale.
+const galleryIcons = new Map<string, ManifestIconEntry>();
+for (const ic of rawManifest.icons) {
+  galleryIcons.set(ic.name, {
     ...ic,
     label: ic.label || ICON_BY_NAME[ic.name]?.label || ic.name,
     sound: ic.sound || ICON_BY_NAME[ic.name]?.sound?.preset || "flick",
     motion: ICON_BY_NAME[ic.name]?.motionDesc || "Spring bounce",
-  })),
+  });
+}
+for (const def of ICON_DEFINITIONS) {
+  if (!galleryIcons.has(def.name)) {
+    galleryIcons.set(def.name, {
+      name: def.name,
+      label: def.label,
+      category: def.category,
+      tags: def.tags || [],
+      sound: def.sound.preset,
+      defaultWeight: 1.75,
+      motion: def.motionDesc || "Spring bounce",
+    });
+  }
+}
+const icons = Array.from(galleryIcons.values()).sort((a, b) => a.name.localeCompare(b.name));
+export const MANIFEST: IconsManifest = {
+  ...rawManifest,
+  baseCount: icons.length,
+  totalIcons: icons.length * rawManifest.styleCount * rawManifest.weightCount,
+  icons,
 };
 
 export const ICON_COMPONENTS: Record<string, React.ComponentType<FlickiIconProps>> =
