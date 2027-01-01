@@ -1,0 +1,26 @@
+{
+  "name": "agent-handoff",
+  "pascal": "AgentHandoff",
+  "category": "dev-ai",
+  "label": "Agent Handoff",
+  "tags": [
+    "ai",
+    "agent",
+    "handoff",
+    "delegate",
+    "routing",
+    "transfer"
+  ],
+  "primaryParts": [
+    "agents"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [
+    "agents"
+  ],
+  "motion": "Task arrow flies from the first agent to the second",
+  "soundFamily": "dev-ai",
+  "sound": "whoosh"
+}

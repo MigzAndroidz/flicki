@@ -1,0 +1,26 @@
+{
+  "name": "knowledge-base",
+  "pascal": "KnowledgeBase",
+  "category": "dev-ai",
+  "label": "Knowledge Base",
+  "tags": [
+    "ai",
+    "knowledge",
+    "memory",
+    "library",
+    "documents",
+    "rag"
+  ],
+  "primaryParts": [
+    "books"
+  ],
+  "accentParts": [
+    "spark"
+  ],
+  "fillableParts": [
+    "books"
+  ],
+  "motion": "Books lift slightly while the sparkle of learned knowledge twinkles",
+  "soundFamily": "dev-ai",
+  "sound": "chime"
+}

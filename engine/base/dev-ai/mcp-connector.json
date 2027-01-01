@@ -1,0 +1,28 @@
+{
+  "name": "mcp-connector",
+  "pascal": "McpConnector",
+  "category": "dev-ai",
+  "label": "MCP Connector",
+  "tags": [
+    "ai",
+    "mcp",
+    "connector",
+    "protocol",
+    "integration",
+    "server"
+  ],
+  "primaryParts": [
+    "plug"
+  ],
+  "accentParts": [
+    "socket",
+    "spark"
+  ],
+  "fillableParts": [
+    "plug",
+    "socket"
+  ],
+  "motion": "Plug slides into the socket to connect and the sparkle confirms the link",
+  "soundFamily": "dev-ai",
+  "sound": "snap"
+}

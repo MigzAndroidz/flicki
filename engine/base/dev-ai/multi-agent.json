@@ -1,0 +1,25 @@
+{
+  "name": "multi-agent",
+  "pascal": "MultiAgent",
+  "category": "dev-ai",
+  "label": "Multi Agent",
+  "tags": [
+    "ai",
+    "agents",
+    "multi-agent",
+    "swarm",
+    "collaboration"
+  ],
+  "primaryParts": [
+    "agents"
+  ],
+  "accentParts": [
+    "links"
+  ],
+  "fillableParts": [
+    "agents"
+  ],
+  "motion": "Three agent heads bob in turn while the links pulse between them",
+  "soundFamily": "dev-ai",
+  "sound": "sparkle"
+}

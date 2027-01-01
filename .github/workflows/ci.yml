@@ -28,7 +28,7 @@ jobs:
       - name: Validate base icons
         run: npm run validate
 
-      - name: Build 40,000 styled SVGs
+      - name: Build 46,750 styled SVGs
         run: npm run build:icons
 
       - name: Build wigglecon-react package

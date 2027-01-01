@@ -1,0 +1,27 @@
+{
+  "name": "rag-retrieval",
+  "pascal": "RagRetrieval",
+  "category": "dev-ai",
+  "label": "RAG Retrieval",
+  "tags": [
+    "ai",
+    "rag",
+    "retrieval",
+    "search",
+    "documents",
+    "augmented"
+  ],
+  "primaryParts": [
+    "document"
+  ],
+  "accentParts": [
+    "lens",
+    "spark"
+  ],
+  "fillableParts": [
+    "document"
+  ],
+  "motion": "Magnifier sweeps over the document and the sparkle marks the retrieved passage",
+  "soundFamily": "dev-ai",
+  "sound": "ping"
+}

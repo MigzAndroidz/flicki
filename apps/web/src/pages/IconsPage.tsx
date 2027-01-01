@@ -157,7 +157,7 @@ export function IconsPage({ soundEnabled }: IconsPageProps) {
           className="cmd-search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search 400 icons by name, keyword, or sound (e.g. parol, gpu, rain, heart)..."
+          placeholder="Search 425 icons by name, keyword, or sound (e.g. parol, gpu, rain, heart)..."
           aria-label="Search icons"
         />
         <span className="cmd-kbd mono">⌘K</span>
@@ -179,7 +179,7 @@ export function IconsPage({ soundEnabled }: IconsPageProps) {
         ))}
       </div>
 
-      {/* 10 Style Switcher */}
+      {/* 11 Style Switcher */}
       <div className="seg-row" role="tablist" aria-label="Visual styles">
         {STYLES.map((st) => (
           <button

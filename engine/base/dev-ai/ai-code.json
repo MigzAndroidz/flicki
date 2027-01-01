@@ -1,0 +1,23 @@
+{
+  "name": "ai-code",
+  "pascal": "AiCode",
+  "category": "dev-ai",
+  "label": "AI Code",
+  "tags": [
+    "ai",
+    "code",
+    "codegen",
+    "programming",
+    "assistant"
+  ],
+  "primaryParts": [
+    "brackets"
+  ],
+  "accentParts": [
+    "spark"
+  ],
+  "fillableParts": [],
+  "motion": "Code brackets spread apart while the sparkle writes new code",
+  "soundFamily": "dev-ai",
+  "sound": "keyclick"
+}

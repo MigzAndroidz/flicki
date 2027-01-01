@@ -9,6 +9,7 @@ export const STYLES = [
   "sticker",
   "sketch",
   "neon",
+  "ios",
 ] as const;
 
 export type StyleName = (typeof STYLES)[number];
@@ -71,6 +72,7 @@ export const STYLE_DESCRIPTIONS: Record<StyleName, string> = {
   sticker: "Die cut white vinyl outline with soft shadow over vibrant multicolor fills",
   sketch: "Seeded hand drawn fountain pen wobble with a subtle double pass pencil stroke",
   neon: "Electric cyan and sun yellow glowing strokes on a dark obsidian badge",
+  ios: "Apple app-icon squircle tile with a vibrant vertical gradient, top gloss, soft shadow, and a white solid glyph",
 };
 
 export interface BaseIconMeta {

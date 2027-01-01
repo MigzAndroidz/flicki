@@ -11,6 +11,7 @@ export const STYLES = [
   "sticker",
   "sketch",
   "neon",
+  "ios",
 ] as const;
 
 export type StyleName = (typeof STYLES)[number];
@@ -73,6 +74,7 @@ export const STYLE_DESCRIPTIONS: Record<StyleName, string> = {
   sticker: "Die cut white vinyl outline with soft shadow over vibrant multicolor fills",
   sketch: "Seeded hand drawn fountain pen wobble with a subtle double pass pencil stroke",
   neon: "Electric cyan and sun yellow glowing strokes on a dark obsidian badge",
+  ios: "Apple app-icon squircle tile with a vibrant vertical gradient, top gloss, soft shadow, and a white solid glyph",
 };
 
 export interface BaseIconMeta {
@@ -617,6 +619,48 @@ function collectFilledBBoxes(icon: ParsedBaseIcon): BBox[] {
   return boxes;
 }
 
+// iOS app-icon tile helpers -------------------------------------------------
+const IOS_PALETTES: [string, string][] = [
+  ["#5AC8FA", "#007AFF"], // sky blue
+  ["#64D2FF", "#0A6CFF"], // blue
+  ["#7D7AFF", "#5856D6"], // indigo
+  ["#BF5AF2", "#8944E0"], // purple
+  ["#FF6482", "#FF2D55"], // pink
+  ["#FF6961", "#FF3B30"], // red
+  ["#FFB340", "#FF7A00"], // orange
+  ["#FFD60A", "#FFB300"], // yellow
+  ["#5BE37A", "#28B14C"], // green
+  ["#63E6E2", "#1FA8B8"], // teal
+  ["#5AD2F4", "#2E8BC0"], // cyan
+  ["#A8B0BC", "#5C6672"], // graphite
+];
+
+function iosHash(s: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return h >>> 0;
+}
+
+/** Continuous-corner squircle: superellipse |x/a|^n + |y/a|^n = 1, n = 5. */
+function squirclePath(x: number, y: number, size: number, n = 5, steps = 96): string {
+  const a = size / 2;
+  const cx = x + a;
+  const cy = y + a;
+  const pts: string[] = [];
+  for (let i = 0; i < steps; i++) {
+    const t = (i / steps) * Math.PI * 2;
+    const c = Math.cos(t);
+    const sn = Math.sin(t);
+    const px = cx + a * Math.sign(c) * Math.pow(Math.abs(c), 2 / n);
+    const py = cy + a * Math.sign(sn) * Math.pow(Math.abs(sn), 2 / n);
+    pts.push((i === 0 ? "M" : "L") + px.toFixed(2) + " " + py.toFixed(2));
+  }
+  return pts.join("") + "Z";
+}
+
 export function renderStyledSvg(icon: ParsedBaseIcon, style: StyleName, weight: number): string {
   const w = Number(weight.toFixed(2));
   const uid = `${icon.meta.name.replace(/[^a-z0-9]/gi, "")}-${style}`;
@@ -909,6 +953,33 @@ export function renderStyledSvg(icon: ParsedBaseIcon, style: StyleName, weight: 
       })
       .join("");
     return `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${mainW}" stroke-linecap="round" stroke-linejoin="round">${groups}</svg>`;
+  }
+
+  // 11. iOS — Apple app-icon tile: superellipse squircle, two-stop vertical gradient,
+  // top gloss, soft drop shadow, and the Solid glyph in white (data-part groups kept).
+  if (style === "ios") {
+    const solidSvg = renderStyledSvg(icon, "solid", weight);
+    const inner = solidSvg.replace(/^<svg[^>]*>/, "").replace(/<\/svg>\s*$/, "");
+    const glyph = inner.split("currentColor").join("#FFFFFF");
+    const pal = IOS_PALETTES[iosHash(icon.meta.name) % IOS_PALETTES.length];
+    const top = pal[0];
+    const bottom = pal[1];
+    const tile = squirclePath(1.1, 0.9, 21.8);
+    const scale = 0.64;
+    const off = +(12 - 12 * scale).toFixed(3);
+    const defs =
+      "<defs>" +
+      "<linearGradient id=\"" + uid + "-bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"" + top + "\"/><stop offset=\"100%\" stop-color=\"" + bottom + "\"/></linearGradient>" +
+      "<linearGradient id=\"" + uid + "-gloss\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#FFFFFF\" stop-opacity=\"0.34\"/><stop offset=\"46%\" stop-color=\"#FFFFFF\" stop-opacity=\"0.05\"/><stop offset=\"60%\" stop-color=\"#FFFFFF\" stop-opacity=\"0\"/></linearGradient>" +
+      "<clipPath id=\"" + uid + "-clip\"><path d=\"" + tile + "\"/></clipPath>" +
+      "<filter id=\"" + uid + "-sh\" filterUnits=\"userSpaceOnUse\" x=\"-2\" y=\"-2\" width=\"28\" height=\"28\"><feDropShadow dx=\"0\" dy=\"0.55\" stdDeviation=\"0.5\" flood-color=\"#000000\" flood-opacity=\"0.26\"/></filter>" +
+      "</defs>";
+    const tileGroup =
+      "<g data-part=\"ios-tile\" aria-hidden=\"true\">" +
+      "<path stroke=\"none\" d=\"" + tile + "\" fill=\"url(#" + uid + "-bg)\" filter=\"url(#" + uid + "-sh)\"/>" +
+      "<path stroke=\"none\" d=\"" + tile + "\" fill=\"url(#" + uid + "-gloss)\" clip-path=\"url(#" + uid + "-clip)\"/>" +
+      "</g>";
+    return "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"" + w + "\" stroke-linecap=\"round\" stroke-linejoin=\"round\">" + defs + tileGroup + "<g transform=\"translate(" + off + " " + off + ") scale(" + scale + ")\" color=\"#FFFFFF\">" + glyph + "</g></svg>";
   }
 
   // 10. NEON — Electric glow stroke on dark obsidian backing

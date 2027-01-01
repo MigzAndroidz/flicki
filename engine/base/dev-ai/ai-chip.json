@@ -1,0 +1,27 @@
+{
+  "name": "ai-chip",
+  "pascal": "AiChip",
+  "category": "dev-ai",
+  "label": "AI Chip",
+  "tags": [
+    "ai",
+    "chip",
+    "npu",
+    "accelerator",
+    "hardware",
+    "inference"
+  ],
+  "primaryParts": [
+    "chip"
+  ],
+  "accentParts": [
+    "pins",
+    "spark"
+  ],
+  "fillableParts": [
+    "chip"
+  ],
+  "motion": "Chip pins pulse outward while the AI sparkle glows",
+  "soundFamily": "dev-ai",
+  "sound": "buzz"
+}

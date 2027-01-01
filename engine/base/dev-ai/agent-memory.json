@@ -1,0 +1,26 @@
+{
+  "name": "agent-memory",
+  "pascal": "AgentMemory",
+  "category": "dev-ai",
+  "label": "Agent Memory",
+  "tags": [
+    "ai",
+    "memory",
+    "agent",
+    "recall",
+    "store",
+    "long-term"
+  ],
+  "primaryParts": [
+    "store"
+  ],
+  "accentParts": [
+    "spark"
+  ],
+  "fillableParts": [
+    "store"
+  ],
+  "motion": "Memory store stacks pulse while the sparkle recalls a memory",
+  "soundFamily": "dev-ai",
+  "sound": "chime"
+}

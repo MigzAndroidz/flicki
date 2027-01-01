@@ -1,7 +1,7 @@
 import { STYLES, STYLE_DESCRIPTIONS, PhSun, Jeepney, Deploy, Bell, Heart, Agent } from "wigglecon-react";
 
 const PROPS = [
-  { name: "style", type: "StyleName", def: '"outline"', desc: "Visual finish: outline, solid, duotone, kulay, glass, clay, pixel, sticker, sketch, or neon." },
+  { name: "style", type: "StyleName", def: '"outline"', desc: "Visual finish: outline, solid, duotone, kulay, glass, clay, pixel, sticker, sketch, neon, or ios." },
   { name: "weight", type: "number", def: "1.75", desc: "Stroke weight from 1.0 to 3.0 across ten calibrated steps." },
   { name: "variant", type: '"stroke" | "fill"', def: "undefined", desc: "Legacy shorthand mapped to outline or duotone when style is omitted." },
   { name: "size", type: "number", def: "24", desc: "Rendered width and height in pixels." },
@@ -93,7 +93,7 @@ export function Actions() {
       </section>
 
       <section style={{ marginTop: 36 }}>
-        <h2 style={{ fontSize: 16, fontWeight: 600, margin: "0 0 12px" }}>Ten styles</h2>
+        <h2 style={{ fontSize: 16, fontWeight: 600, margin: "0 0 12px" }}>Eleven styles</h2>
         <div className="dense-grid" style={{ paddingBottom: 0 }}>
           {STYLES.map((st) => (
             <div key={st} className="dense-tile" style={{ minHeight: 84 }} title={STYLE_DESCRIPTIONS[st]}>
@@ -119,7 +119,7 @@ export function Actions() {
           }}
         >
           <code>{`wigglecon validate   # Check 24x24 grid, 2px padding, and data-part groups
-wigglecon build      # Compile 400 base icons x 10 styles x 10 weights
+wigglecon build      # Compile 425 base icons x 11 styles x 10 weights
 wigglecon codegen    # Sync style renderers into packages/react`}</code>
         </pre>
       </section>

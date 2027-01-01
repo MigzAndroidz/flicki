@@ -1,0 +1,27 @@
+{
+  "name": "planning",
+  "pascal": "Planning",
+  "category": "dev-ai",
+  "label": "Planning",
+  "tags": [
+    "ai",
+    "agent",
+    "plan",
+    "tasks",
+    "checklist",
+    "steps"
+  ],
+  "primaryParts": [
+    "board"
+  ],
+  "accentParts": [
+    "checks",
+    "spark"
+  ],
+  "fillableParts": [
+    "board"
+  ],
+  "motion": "Checklist ticks appear one by one as the plan is made",
+  "soundFamily": "dev-ai",
+  "sound": "tick"
+}

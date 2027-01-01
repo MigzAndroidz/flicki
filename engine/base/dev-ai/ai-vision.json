@@ -1,0 +1,27 @@
+{
+  "name": "ai-vision",
+  "pascal": "AiVision",
+  "category": "dev-ai",
+  "label": "AI Vision",
+  "tags": [
+    "ai",
+    "vision",
+    "image",
+    "multimodal",
+    "detect",
+    "eye"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "eye",
+    "spark"
+  ],
+  "fillableParts": [
+    "eye"
+  ],
+  "motion": "Scan corners lock on while the eye blinks and the sparkle twinkles",
+  "soundFamily": "dev-ai",
+  "sound": "shutter"
+}
