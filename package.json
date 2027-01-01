@@ -21,6 +21,7 @@
     "codegen": "npm --workspace=wigglecon-engine run codegen",
     "build:react": "npm --workspace=wigglecon-react run build",
     "build": "npm run build:engine && npm run validate && npm run build:icons && npm run build:react && npm run build:web",
-    "build:web": "npm --workspace=wigglecon-web run build"
+    "build:web": "npm --workspace=wigglecon-web run build",
+    "render:docs-previews": "python3 scripts/render-docs-previews.py"
   }
 }
