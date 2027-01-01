@@ -17,16 +17,10 @@ Flicki is a developer icon library built around a deterministic Style Engine. Ev
 ## Links
 
 * **Website:** [flicki.vercel.app](https://flicki.vercel.app)
-* **Figma Design System:** [Flicki in Figma](https://www.figma.com/design/FlvkfB1lMyHPak7ZAfM2q0) (Cover, Foundations, Styles, Filipino, Dev & AI, General UI, and 3D Heroes)
 * **License:** MIT (Copyright (c) 2027 Miguel Cayetano)
 
 
-## Videos
 
-* [Flicki v0.5 promo (38s)](https://github.com/MigzAndroidz/flicki/releases/download/v0.5.0/flicki-promo-v5.mp4)
-* [Flicki teaser (14s)](https://github.com/MigzAndroidz/flicki/releases/download/v0.5.0/flicki-teaser.mp4)
-
-See the [changelog](CHANGELOG.md) for what is new in each release.
 
 ## What Is Included
 
