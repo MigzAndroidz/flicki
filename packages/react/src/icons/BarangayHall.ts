@@ -1,4 +1,4 @@
-import { createFlickiIcon } from "../createIcon";
+import { createWiggleconIcon } from "../createIcon";
 import { ICON_BY_NAME } from "../iconData";
 
-export const BarangayHall = /*#__PURE__*/ createFlickiIcon(ICON_BY_NAME["barangay-hall"]);
+export const BarangayHall = /*#__PURE__*/ createWiggleconIcon(ICON_BY_NAME["barangay-hall"]);

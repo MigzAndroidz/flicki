@@ -1,4 +1,4 @@
-import { createFlickiIcon } from "../createIcon";
+import { createWiggleconIcon } from "../createIcon";
 import { ICON_BY_NAME } from "../iconData";
 
-export const ApiGateway = /*#__PURE__*/ createFlickiIcon(ICON_BY_NAME["api-gateway"]);
+export const ApiGateway = /*#__PURE__*/ createWiggleconIcon(ICON_BY_NAME["api-gateway"]);

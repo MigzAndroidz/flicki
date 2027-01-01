@@ -1,4 +1,4 @@
-import { createFlickiIcon } from "../createIcon";
+import { createWiggleconIcon } from "../createIcon";
 import { ICON_BY_NAME } from "../iconData";
 
-export const AtmMachine = /*#__PURE__*/ createFlickiIcon(ICON_BY_NAME["atm-machine"]);
+export const AtmMachine = /*#__PURE__*/ createWiggleconIcon(ICON_BY_NAME["atm-machine"]);

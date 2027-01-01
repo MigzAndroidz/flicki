@@ -1,22 +1,22 @@
 <p align="left">
-  <img src="assets/brand/flicki-app-icon.svg" alt="Flicki logo" width="56" height="56" />
+  <img src="assets/brand/wigglecon-app-icon.svg" alt="Wigglecon logo" width="56" height="56" />
 </p>
 
-# Flicki
+# Wigglecon
 
 **Free, open source animated icons for devs. Made in the Philippines.**
 
-Flicki is a developer icon library built around a deterministic Style Engine. Every canonical 24x24 base icon compiles into **10 visual styles** and **10 stroke weights** while preserving named `<g data-part="...">` groups for spring physics animations and 24 tailored per icon Web Audio synthesized sounds (off by default, under 350ms).
+Wigglecon is a developer icon library built around a deterministic Style Engine. Every canonical 24x24 base icon compiles into **10 visual styles** and **10 stroke weights** while preserving named `<g data-part="...">` groups for spring physics animations and 24 tailored per icon Web Audio synthesized sounds (off by default, under 350ms).
 
 **400 base icons x 10 styles x 10 weights = 40,000 icons today** (scaling to **2,500 base = 250,000 icons**).
 
-![Flicki 10 Styles and Weight Ramp](docs/styles-preview.png)
+![Wigglecon 10 Styles and Weight Ramp](docs/styles-preview.png)
 
-![Flicki Spring Motion Preview](docs/motion-preview.gif)
+![Wigglecon Spring Motion Preview](docs/motion-preview.gif)
 
 ## Links
 
-* **Website:** [flicki.vercel.app](https://flicki.vercel.app)
+* **Website:** [wigglecon.vercel.app](https://wigglecon.vercel.app)
 * **License:** MIT (Copyright (c) 2027 Miguel Cayetano)
 
 
@@ -27,7 +27,7 @@ Flicki is a developer icon library built around a deterministic Style Engine. Ev
 * **400 Base Icons** across 7 categories: **Filipino** (66), **Dev & AI** (86), **General UI** (120), **Weather & Nature** (49), **Commerce & Finance** (44), **Education** (15), and **Health** (20)
 * **8 Glossy 3D Hero Icons** (512x512 PNGs in `assets/3d/`)
 * **Deterministic Style Engine** (`engine/`) that validates base icons and compiles 40,000 SVGs in ~2.7 s
-* **Tree Shakeable React Package** (`packages/react/`, `flicki-react`) with zero runtime dependencies, spring physics, Filipino sun yellow flick burst, and Web Audio micro sounds
+* **Tree Shakeable React Package** (`packages/react/`, `wigglecon-react`) with zero runtime dependencies, spring physics, Filipino sun yellow burst, and Web Audio micro sounds
 
 ## The 10 Styles
 
@@ -50,10 +50,10 @@ Every style supports 10 calibrated weights:
 
 `1.0`, `1.2`, `1.4`, `1.6`, `1.75` (default), `2.0`, `2.25`, `2.5`, `2.75`, `3.0`
 
-## Using `flicki-react`
+## Using `wigglecon-react`
 
 ```tsx
-import { Jeepney, PhSun, Deploy, Agent, Bell } from "flicki-react";
+import { Jeepney, PhSun, Deploy, Agent, Bell } from "wigglecon-react";
 
 export function Example() {
   return (

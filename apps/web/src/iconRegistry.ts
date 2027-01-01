@@ -2,15 +2,15 @@ import type React from "react";
 import {
   ICON_DEFINITIONS,
   ICON_BY_NAME,
-  createFlickiIcon,
+  createWiggleconIcon,
   toParsedBase,
   renderStyledSvg,
   type CategoryName,
-  type FlickiIconProps,
+  type WiggleconIconProps,
   type SoundPreset,
   type StyleName,
   type WeightValue,
-} from "flicki-react";
+} from "wigglecon-react";
 import manifest from "./generated/icons-manifest.json";
 
 export interface ManifestIconEntry {
@@ -83,8 +83,8 @@ export const MANIFEST: IconsManifest = {
   icons,
 };
 
-export const ICON_COMPONENTS: Record<string, React.ComponentType<FlickiIconProps>> =
-  Object.fromEntries(ICON_DEFINITIONS.map((def) => [def.name, createFlickiIcon(def)]));
+export const ICON_COMPONENTS: Record<string, React.ComponentType<WiggleconIconProps>> =
+  Object.fromEntries(ICON_DEFINITIONS.map((def) => [def.name, createWiggleconIcon(def)]));
 
 export function toPascalCase(slug: string): string {
   return slug

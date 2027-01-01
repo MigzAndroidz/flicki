@@ -1,4 +1,4 @@
-import { STYLES, STYLE_DESCRIPTIONS, PhSun, Jeepney, Deploy, Bell, Heart, Agent } from "flicki-react";
+import { STYLES, STYLE_DESCRIPTIONS, PhSun, Jeepney, Deploy, Bell, Heart, Agent } from "wigglecon-react";
 
 const PROPS = [
   { name: "style", type: "StyleName", def: '"outline"', desc: "Visual finish: outline, solid, duotone, kulay, glass, clay, pixel, sticker, sketch, or neon." },
@@ -44,7 +44,7 @@ export function DocsPage() {
 
         <div className="install-input-bar" style={{ marginBottom: 14 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <code className="mono">npm i flicki-react</code>
+            <code className="mono">npm i wigglecon-react</code>
             <span className="soon-pill">coming soon to npm</span>
           </div>
         </div>
@@ -61,7 +61,7 @@ export function DocsPage() {
             overflowX: "auto",
           }}
         >
-          <code>{`import { Jeepney, PhSun, Deploy } from "flicki-react";
+          <code>{`import { Jeepney, PhSun, Deploy } from "wigglecon-react";
 
 export function Actions() {
   return (
@@ -125,9 +125,9 @@ export function Actions() {
             overflowX: "auto",
           }}
         >
-          <code>{`flicki validate   # Check 24x24 grid, 2px padding, and data-part groups
-flicki build      # Compile 40 base icons x 10 styles x 10 weights
-flicki codegen    # Sync style renderers into packages/react`}</code>
+          <code>{`wigglecon validate   # Check 24x24 grid, 2px padding, and data-part groups
+wigglecon build      # Compile 400 base icons x 10 styles x 10 weights
+wigglecon codegen    # Sync style renderers into packages/react`}</code>
         </pre>
       </section>
 

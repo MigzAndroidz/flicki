@@ -163,10 +163,10 @@ fs.writeFileSync(path.join(REACT_SRC, "iconData.ts"), iconDataTs, "utf8");
 // Write individual tree-shakeable icon files in packages/react/src/icons/
 fs.mkdirSync(ICONS_DIR, { recursive: true });
 for (const d of defs) {
-  const content = `import { createFlickiIcon } from "../createIcon";
+  const content = `import { createWiggleconIcon } from "../createIcon";
 import { ICON_BY_NAME } from "../iconData";
 
-export const ${d.pascal} = /*#__PURE__*/ createFlickiIcon(ICON_BY_NAME["${d.name}"]);
+export const ${d.pascal} = /*#__PURE__*/ createWiggleconIcon(ICON_BY_NAME["${d.name}"]);
 `;
   fs.writeFileSync(path.join(ICONS_DIR, `${d.pascal}.ts`), content, "utf8");
 }
@@ -175,21 +175,21 @@ export const ${d.pascal} = /*#__PURE__*/ createFlickiIcon(ICON_BY_NAME["${d.name
 const exportsList = defs.map((d) => `export { ${d.pascal} } from "./icons/${d.pascal}";`).join("\n");
 const indexTs = `export { STYLES, WEIGHTS, CATEGORIES, SOUND_PRESETS, STYLE_DESCRIPTIONS, calculateIconCount, renderStyledSvg } from "./generatedStyleEngine";
 export type { StyleName, WeightValue, CategoryName, SoundPreset } from "./generatedStyleEngine";
-export type { FlickiStyle, FlickiWeight } from "./createIcon";
+export type { WiggleconStyle, WiggleconWeight } from "./createIcon";
 export { LIBRARY_CONFIG } from "./config";
 export { unlockAudio, playIconSound, playSoundPreset, SOUND_DESCRIPTIONS } from "./sound";
 export type { SoundFamily, SoundSpec } from "./sound";
-export { createFlickiIcon, toParsedBase } from "./createIcon";
-export type { FlickiIconProps } from "./createIcon";
+export { createWiggleconIcon, toParsedBase } from "./createIcon";
+export type { WiggleconIconProps } from "./createIcon";
 export { ICON_DEFINITIONS, ICON_BY_NAME } from "./iconData";
 export type { IconDefinition } from "./iconData";
 ${exportsList}
 `;
 fs.writeFileSync(path.join(REACT_SRC, "index.ts"), indexTs, "utf8");
 
-// Write /workspace/flicki-screenshots/sound-map.md
+// Write /workspace/wigglecon-screenshots/sound-map.md
 const mdLines = [
-  "# Flicki Per-Icon Sound Map",
+  "# Wigglecon Per-Icon Sound Map",
   "",
   `Total icons mapped: **${soundRows.length}** across **${Object.keys(SOUND_DESC).length}** procedural Web Audio recipes (zero dependencies, under 350ms, gentle volume, off by default).`,
   "",
@@ -198,5 +198,5 @@ const mdLines = [
   ...soundRows.map((r) => `| \`${r.name}\` | ${r.category} | \`${r.preset}\` | ${r.desc} |`),
   "",
 ];
-fs.writeFileSync("/workspace/flicki-screenshots/sound-map.md", mdLines.join("\n"), "utf8");
-console.log(`Synced ${defs.length} React icons and wrote /workspace/flicki-screenshots/sound-map.md!`);
+fs.writeFileSync("/workspace/wigglecon-screenshots/sound-map.md", mdLines.join("\n"), "utf8");
+console.log(`Synced ${defs.length} React icons and wrote /workspace/wigglecon-screenshots/sound-map.md!`);
