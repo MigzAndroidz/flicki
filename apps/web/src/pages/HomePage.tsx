@@ -24,17 +24,6 @@ interface HomePageProps {
 
 export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
   const [showIncluded, setShowIncluded] = useState(false);
-  const [copied, setCopied] = useState(false);
-
-  const copyInstall = async () => {
-    try {
-      await navigator.clipboard.writeText("npm i wigglecon-react");
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 1600);
-    } catch {
-      setCopied(false);
-    }
-  };
 
   return (
     <main>
@@ -103,15 +92,6 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
                 <span>Browse 40,000 icons</span>
                 <span className="pill-badge">MIT</span>
               </Link>
-              <a
-                href="https://github.com/MigzAndroidz/wigglecon"
-                target="_blank"
-                rel="noreferrer"
-                className="pill-secondary"
-              >
-                <span>Star on GitHub</span>
-                <span aria-hidden="true">→</span>
-              </a>
             </div>
 
             <div className="meta-links">
@@ -123,43 +103,17 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
               >
                 {showIncluded ? "▾ Inside the library" : "▸ Inside the library"}
               </button>
-              <a
-                href="https://www.figma.com/design/FlvkfB1lMyHPak7ZAfM2q0"
-                target="_blank"
-                rel="noreferrer"
-                className="meta-btn u-link"
-              >
-                Figma design system
-              </a>
             </div>
 
             {showIncluded && (
               <div className="included-box">
-                400 canonical base icons across 7 categories (Filipino, Dev &amp; AI, General UI, Weather &amp; Nature, Commerce &amp; Finance, Education, Health) compiled into 10 styles and 10 stroke weights, 8 glossy 3D heroes, a Figma design system, and the zero dependency React package.
+                400 canonical base icons across 7 categories (Filipino, Dev &amp; AI, General UI, Weather &amp; Nature, Commerce &amp; Finance, Education, Health) compiled into 10 styles and 10 stroke weights, 8 glossy 3D heroes, and the zero dependency React package.
               </div>
             )}
 
             <div className="status-line">
               <span className="status-dot" aria-hidden="true" />
               <span>400 base × 10 styles × 10 weights · Wigglecon by Miguel Cayetano</span>
-            </div>
-
-            <div className="install-card">
-              <div className="install-card-head">
-                <h3>Install for React</h3>
-                <span className="soon-pill">soon</span>
-              </div>
-              <p>Tree shakeable named exports with spring physics and optional Web Audio feedback.</p>
-              <div className="install-input-bar">
-                <code className="mono">npm i wigglecon-react</code>
-                <button
-                  type="button"
-                  className="install-copy-btn"
-                  onClick={copyInstall}
-                >
-                  {copied ? "Copied" : "Copy"}
-                </button>
-              </div>
             </div>
           </div>
         </div>

@@ -42,13 +42,6 @@ export function DocsPage() {
           <Agent style="outline" size={24} trigger="hover" />
         </div>
 
-        <div className="install-input-bar" style={{ marginBottom: 14 }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <code className="mono">npm i wigglecon-react</code>
-            <span className="soon-pill">coming soon to npm</span>
-          </div>
-        </div>
-
         <pre
           className="mono"
           style={{
