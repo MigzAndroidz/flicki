@@ -84,14 +84,13 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
                 </Link>
               </p>
               <p>
-                Free and open source forever under MIT. Growing from 46,750 icons today toward 250,000 icons.
+                Free and open source forever. Growing from 46,750 icons today toward 250,000 icons.
               </p>
             </div>
 
             <div className="cta-row">
               <Link to="/icons" className="pill-primary">
                 <span>Browse 46,750 icons</span>
-                <span className="pill-badge">MIT</span>
               </Link>
             </div>
 

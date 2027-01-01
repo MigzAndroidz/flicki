@@ -377,7 +377,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   align-items: center;
   gap: var(--space-3);
   min-height: 46px;
-  padding: 0 8px 0 20px;
+  padding: 0 20px;
   border-radius: 999px;
   background: #ffffff;
   color: #000000;
@@ -393,25 +393,6 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 }
 
 .pill-primary:active { transform: scale(0.98); }
-
-.pill-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  height: 30px;
-  padding: 0 11px;
-  border-radius: 999px;
-  background: #000000;
-  color: #ffffff;
-  font-size: 12px;
-  font-weight: 700;
-  transition: background 0.15s, color 0.15s;
-}
-
-.pill-primary:hover .pill-badge {
-  background: #ffffff;
-  color: #000000;
-}
 
 .pill-secondary {
   display: inline-flex;
