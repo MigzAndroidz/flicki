@@ -1,0 +1,26 @@
+{
+  "name": "campfire",
+  "pascal": "Campfire",
+  "category": "weather-nature",
+  "label": "Campfire",
+  "tags": [
+    "nature",
+    "camping",
+    "fire",
+    "outdoors",
+    "warm",
+    "wood"
+  ],
+  "primaryParts": [
+    "flame"
+  ],
+  "accentParts": [
+    "logs"
+  ],
+  "fillableParts": [
+    "flame"
+  ],
+  "motion": "Campfire flame flickers above crossed logs",
+  "sound": "wood",
+  "soundFamily": "weather-nature"
+}

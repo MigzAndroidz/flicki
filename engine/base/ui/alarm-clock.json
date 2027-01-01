@@ -1,0 +1,26 @@
+{
+  "name": "alarm-clock",
+  "pascal": "AlarmClock",
+  "category": "ui",
+  "label": "Alarm Clock",
+  "tags": [
+    "ui",
+    "time",
+    "alarm",
+    "wake",
+    "reminder",
+    "clock"
+  ],
+  "primaryParts": [
+    "clock"
+  ],
+  "accentParts": [
+    "bells"
+  ],
+  "fillableParts": [
+    "clock"
+  ],
+  "motion": "Alarm clock bells ring briskly back and forth",
+  "sound": "bell",
+  "soundFamily": "ui"
+}

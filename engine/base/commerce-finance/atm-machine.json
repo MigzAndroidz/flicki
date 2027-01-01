@@ -1,0 +1,26 @@
+{
+  "name": "atm-machine",
+  "pascal": "AtmMachine",
+  "category": "commerce-finance",
+  "label": "ATM Machine",
+  "tags": [
+    "finance",
+    "bank",
+    "cash",
+    "withdraw",
+    "atm",
+    "money"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "bill"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Fresh cash bill slides out of the ATM slot",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

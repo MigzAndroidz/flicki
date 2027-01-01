@@ -1,0 +1,26 @@
+{
+  "name": "backpack",
+  "pascal": "Backpack",
+  "category": "education",
+  "label": "Backpack",
+  "tags": [
+    "education",
+    "school",
+    "student",
+    "bag",
+    "study",
+    "campus"
+  ],
+  "primaryParts": [
+    "bag"
+  ],
+  "accentParts": [
+    "pocket"
+  ],
+  "fillableParts": [
+    "bag"
+  ],
+  "motion": "School backpack zips shut ready for class",
+  "sound": "zip",
+  "soundFamily": "education"
+}

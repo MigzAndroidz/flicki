@@ -1,0 +1,24 @@
+{
+  "name": "italic-text",
+  "pascal": "ItalicText",
+  "category": "ui",
+  "label": "Italic Text",
+  "tags": [
+    "ui",
+    "typography",
+    "editor",
+    "slant",
+    "emphasis",
+    "font"
+  ],
+  "primaryParts": [
+    "stem"
+  ],
+  "accentParts": [
+    "serifs"
+  ],
+  "fillableParts": [],
+  "motion": "Italic serif leans smoothly with a keyclick",
+  "sound": "keyclick",
+  "soundFamily": "ui"
+}

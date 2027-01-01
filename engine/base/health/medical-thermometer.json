@@ -1,0 +1,26 @@
+{
+  "name": "medical-thermometer",
+  "pascal": "MedicalThermometer",
+  "category": "health",
+  "label": "Clinical Thermometer",
+  "tags": [
+    "health",
+    "fever",
+    "temperature",
+    "vitals",
+    "medical",
+    "checkup"
+  ],
+  "primaryParts": [
+    "tube"
+  ],
+  "accentParts": [
+    "scale"
+  ],
+  "fillableParts": [
+    "tube"
+  ],
+  "motion": "Clinical thermometer pings when reading is ready",
+  "sound": "ping",
+  "soundFamily": "health"
+}

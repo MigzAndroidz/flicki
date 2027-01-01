@@ -1,0 +1,24 @@
+{
+  "name": "euro-sign",
+  "pascal": "EuroSign",
+  "category": "commerce-finance",
+  "label": "Euro Sign",
+  "tags": [
+    "finance",
+    "currency",
+    "euro",
+    "eur",
+    "money",
+    "price"
+  ],
+  "primaryParts": [
+    "curve"
+  ],
+  "accentParts": [
+    "bars"
+  ],
+  "fillableParts": [],
+  "motion": "Euro currency mark rings crisply",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

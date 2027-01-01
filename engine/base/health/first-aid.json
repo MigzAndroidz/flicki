@@ -1,0 +1,26 @@
+{
+  "name": "first-aid",
+  "pascal": "FirstAid",
+  "category": "health",
+  "label": "First Aid Kit",
+  "tags": [
+    "health",
+    "medical",
+    "kit",
+    "emergency",
+    "care",
+    "box"
+  ],
+  "primaryParts": [
+    "case"
+  ],
+  "accentParts": [
+    "cross"
+  ],
+  "fillableParts": [
+    "case"
+  ],
+  "motion": "First aid kit snaps open ready to help",
+  "sound": "snap",
+  "soundFamily": "health"
+}

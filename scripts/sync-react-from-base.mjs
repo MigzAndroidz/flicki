@@ -7,7 +7,7 @@ const REPO = path.resolve(__dirname, "..");
 const BASE_DIR = path.join(REPO, "engine", "base");
 const REACT_SRC = path.join(REPO, "packages", "react", "src");
 const ICONS_DIR = path.join(REACT_SRC, "icons");
-const CATEGORIES = ["filipino", "dev-ai", "ui", "weather-nature", "commerce-finance"];
+const CATEGORIES = ["filipino", "dev-ai", "ui", "weather-nature", "commerce-finance", "education", "health"];
 
 const SOUND_DESC = {
   bell: "Metallic harmonic ding",
@@ -80,12 +80,22 @@ for (const cat of CATEGORIES) {
     const parts = parseSvgParts(svg);
     const primaryPart = parts[0]?.part || "main";
     const accentPart = parts[1]?.part;
+    const mLower = (meta.motion || "").toLowerCase();
+    let primaryKind = "scalePulse";
+    let primaryAmount = 1.12;
+    if (mLower.includes("heartbeat") || mLower.includes("pulse") || mLower.includes("thump")) { primaryKind = "heartbeat"; primaryAmount = 1.16; }
+    else if (mLower.includes("spin") || mLower.includes("orbit") || mLower.includes("swirl")) { primaryKind = "spin"; primaryAmount = 360; }
+    else if (mLower.includes("swing") || mLower.includes("sway") || mLower.includes("ring") || mLower.includes("pendulum") || mLower.includes("rock")) { primaryKind = "pendulum"; primaryAmount = 10; }
+    else if (mLower.includes("shake") || mLower.includes("tilt") || mLower.includes("wobble") || mLower.includes("nod")) { primaryKind = "tilt"; primaryAmount = 10; }
+    else if (mLower.includes("slide") || mLower.includes("glide") || mLower.includes("roll") || mLower.includes("drive")) { primaryKind = "translateX"; primaryAmount = 2.2; }
+    else if (mLower.includes("launch") || mLower.includes("soar") || mLower.includes("fly")) { primaryKind = "launch"; primaryAmount = 2.2; }
+    else if (mLower.includes("blink") || mLower.includes("flicker") || mLower.includes("glow") || mLower.includes("flash")) { primaryKind = "flicker"; primaryAmount = 1; }
     const motions = [
       {
         part: primaryPart,
-        kind: "scalePulse",
-        amount: 1.12,
-        duration: 360,
+        kind: primaryKind,
+        amount: primaryAmount,
+        duration: 380,
         spring: { stiffness: 360, damping: 16 },
       },
     ];

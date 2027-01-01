@@ -1,0 +1,26 @@
+{
+  "name": "ide-window",
+  "pascal": "IdeWindow",
+  "category": "dev-ai",
+  "label": "IDE Window",
+  "tags": [
+    "dev",
+    "editor",
+    "vscode",
+    "cursor",
+    "workspace",
+    "code"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "code"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "IDE workspace clicks smoothly into focus",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}

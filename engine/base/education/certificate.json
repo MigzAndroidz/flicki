@@ -1,0 +1,26 @@
+{
+  "name": "certificate",
+  "pascal": "Certificate",
+  "category": "education",
+  "label": "Certificate",
+  "tags": [
+    "education",
+    "diploma",
+    "degree",
+    "award",
+    "achievement",
+    "course"
+  ],
+  "primaryParts": [
+    "sheet"
+  ],
+  "accentParts": [
+    "seal"
+  ],
+  "fillableParts": [
+    "sheet"
+  ],
+  "motion": "Awarded certificate gleams with a celebratory chime",
+  "sound": "chime",
+  "soundFamily": "education"
+}

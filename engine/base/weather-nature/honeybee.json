@@ -1,0 +1,26 @@
+{
+  "name": "honeybee",
+  "pascal": "Honeybee",
+  "category": "weather-nature",
+  "label": "Honeybee",
+  "tags": [
+    "nature",
+    "bee",
+    "insect",
+    "pollen",
+    "honey",
+    "buzz"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "wings"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Honeybee flutters with a soft buzz",
+  "sound": "buzz",
+  "soundFamily": "weather-nature"
+}

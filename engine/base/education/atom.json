@@ -1,0 +1,26 @@
+{
+  "name": "atom",
+  "pascal": "Atom",
+  "category": "education",
+  "label": "Atom",
+  "tags": [
+    "education",
+    "science",
+    "physics",
+    "chemistry",
+    "stem",
+    "orbit"
+  ],
+  "primaryParts": [
+    "orbits"
+  ],
+  "accentParts": [
+    "nucleus"
+  ],
+  "fillableParts": [
+    "nucleus"
+  ],
+  "motion": "Electron orbits spin briskly around the nucleus",
+  "sound": "sparkle",
+  "soundFamily": "education"
+}

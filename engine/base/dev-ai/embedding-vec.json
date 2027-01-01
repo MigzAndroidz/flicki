@@ -1,0 +1,26 @@
+{
+  "name": "embedding-vec",
+  "pascal": "EmbeddingVec",
+  "category": "dev-ai",
+  "label": "Embedding Vector",
+  "tags": [
+    "ai",
+    "vector",
+    "embeddings",
+    "rag",
+    "ml",
+    "dimensions"
+  ],
+  "primaryParts": [
+    "axes"
+  ],
+  "accentParts": [
+    "vector"
+  ],
+  "fillableParts": [
+    "vector"
+  ],
+  "motion": "Embedding vector arrow sparkles in 3D space",
+  "sound": "sparkle",
+  "soundFamily": "dev-ai"
+}

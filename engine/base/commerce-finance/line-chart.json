@@ -1,0 +1,24 @@
+{
+  "name": "line-chart",
+  "pascal": "LineChart",
+  "category": "commerce-finance",
+  "label": "Line Chart",
+  "tags": [
+    "finance",
+    "analytics",
+    "metrics",
+    "growth",
+    "revenue",
+    "graph"
+  ],
+  "primaryParts": [
+    "axes"
+  ],
+  "accentParts": [
+    "line"
+  ],
+  "fillableParts": [],
+  "motion": "Revenue trend line pings upward across the chart",
+  "sound": "ping",
+  "soundFamily": "commerce-finance"
+}

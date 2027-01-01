@@ -1,0 +1,26 @@
+{
+  "name": "banknote",
+  "pascal": "Banknote",
+  "category": "commerce-finance",
+  "label": "Banknote",
+  "tags": [
+    "finance",
+    "money",
+    "cash",
+    "bill",
+    "currency",
+    "payment"
+  ],
+  "primaryParts": [
+    "bill"
+  ],
+  "accentParts": [
+    "emblem"
+  ],
+  "fillableParts": [
+    "bill"
+  ],
+  "motion": "Crisp banknote flutters softly",
+  "sound": "crumple",
+  "soundFamily": "commerce-finance"
+}

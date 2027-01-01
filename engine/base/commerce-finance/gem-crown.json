@@ -1,0 +1,26 @@
+{
+  "name": "gem-crown",
+  "pascal": "GemCrown",
+  "category": "commerce-finance",
+  "label": "VIP Badge",
+  "tags": [
+    "commerce",
+    "vip",
+    "membership",
+    "loyalty",
+    "premium",
+    "tier"
+  ],
+  "primaryParts": [
+    "shield"
+  ],
+  "accentParts": [
+    "crown"
+  ],
+  "fillableParts": [
+    "shield"
+  ],
+  "motion": "VIP tier badge gleams with an ascending chime",
+  "sound": "chime",
+  "soundFamily": "commerce-finance"
+}

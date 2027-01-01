@@ -1,0 +1,26 @@
+{
+  "name": "book-open",
+  "pascal": "BookOpen",
+  "category": "education",
+  "label": "Open Book",
+  "tags": [
+    "education",
+    "reading",
+    "study",
+    "textbook",
+    "library",
+    "learn"
+  ],
+  "primaryParts": [
+    "pages"
+  ],
+  "accentParts": [
+    "spine"
+  ],
+  "fillableParts": [
+    "pages"
+  ],
+  "motion": "Textbook pages open softly with a paper rustle",
+  "sound": "crumple",
+  "soundFamily": "education"
+}

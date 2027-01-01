@@ -1,0 +1,26 @@
+{
+  "name": "queue-fifo",
+  "pascal": "QueueFifo",
+  "category": "dev-ai",
+  "label": "Message Queue",
+  "tags": [
+    "dev",
+    "queue",
+    "worker",
+    "jobs",
+    "async",
+    "fifo"
+  ],
+  "primaryParts": [
+    "items"
+  ],
+  "accentParts": [
+    "rails"
+  ],
+  "fillableParts": [
+    "items"
+  ],
+  "motion": "Queued jobs advance smoothly along the rail",
+  "sound": "tick",
+  "soundFamily": "dev-ai"
+}

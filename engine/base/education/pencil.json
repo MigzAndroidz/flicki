@@ -1,0 +1,26 @@
+{
+  "name": "pencil",
+  "pascal": "Pencil",
+  "category": "education",
+  "label": "Pencil",
+  "tags": [
+    "education",
+    "write",
+    "draw",
+    "sketch",
+    "school",
+    "edit"
+  ],
+  "primaryParts": [
+    "barrel"
+  ],
+  "accentParts": [
+    "tip"
+  ],
+  "fillableParts": [
+    "barrel"
+  ],
+  "motion": "Sharpened wooden pencil tilts ready to write",
+  "sound": "wood",
+  "soundFamily": "education"
+}

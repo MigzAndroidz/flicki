@@ -1,0 +1,26 @@
+{
+  "name": "safe-vault",
+  "pascal": "SafeVault",
+  "category": "commerce-finance",
+  "label": "Safe Vault",
+  "tags": [
+    "finance",
+    "security",
+    "vault",
+    "bank",
+    "savings",
+    "lock"
+  ],
+  "primaryParts": [
+    "vault"
+  ],
+  "accentParts": [
+    "dial"
+  ],
+  "fillableParts": [
+    "vault"
+  ],
+  "motion": "Vault dial spins and latches shut securely",
+  "sound": "lock",
+  "soundFamily": "commerce-finance"
+}

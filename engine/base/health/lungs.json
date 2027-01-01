@@ -1,0 +1,26 @@
+{
+  "name": "lungs",
+  "pascal": "Lungs",
+  "category": "health",
+  "label": "Lungs",
+  "tags": [
+    "health",
+    "breathing",
+    "respiratory",
+    "oxygen",
+    "wellness",
+    "air"
+  ],
+  "primaryParts": [
+    "lobes"
+  ],
+  "accentParts": [
+    "trachea"
+  ],
+  "fillableParts": [
+    "lobes"
+  ],
+  "motion": "Lungs expand gently with a calm breath",
+  "sound": "whoosh",
+  "soundFamily": "health"
+}

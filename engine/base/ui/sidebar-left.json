@@ -1,0 +1,26 @@
+{
+  "name": "sidebar-left",
+  "pascal": "SidebarLeft",
+  "category": "ui",
+  "label": "Sidebar Left",
+  "tags": [
+    "ui",
+    "panel",
+    "drawer",
+    "navigation",
+    "layout",
+    "app"
+  ],
+  "primaryParts": [
+    "window"
+  ],
+  "accentParts": [
+    "rail"
+  ],
+  "fillableParts": [
+    "window"
+  ],
+  "motion": "Left sidebar drawer snaps smoothly open",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "street-hoop",
+  "pascal": "StreetHoop",
+  "category": "filipino",
+  "label": "Street Hoop",
+  "tags": [
+    "philippines",
+    "basketball",
+    "barangay",
+    "sports",
+    "court",
+    "hoop"
+  ],
+  "primaryParts": [
+    "board"
+  ],
+  "accentParts": [
+    "net"
+  ],
+  "fillableParts": [
+    "board"
+  ],
+  "motion": "Barangay basketball hoop shakes after a clean swish",
+  "sound": "thump",
+  "soundFamily": "filipino"
+}

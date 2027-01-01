@@ -1,0 +1,26 @@
+{
+  "name": "clipboard-check",
+  "pascal": "ClipboardCheck",
+  "category": "ui",
+  "label": "Clipboard Check",
+  "tags": [
+    "ui",
+    "tasks",
+    "paste",
+    "done",
+    "checklist",
+    "audit"
+  ],
+  "primaryParts": [
+    "board"
+  ],
+  "accentParts": [
+    "check"
+  ],
+  "fillableParts": [
+    "board"
+  ],
+  "motion": "Clipboard checkmark snaps into place",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

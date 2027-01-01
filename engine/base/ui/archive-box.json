@@ -1,0 +1,26 @@
+{
+  "name": "archive-box",
+  "pascal": "ArchiveBox",
+  "category": "ui",
+  "label": "Archive Box",
+  "tags": [
+    "ui",
+    "storage",
+    "archive",
+    "box",
+    "backup",
+    "folder"
+  ],
+  "primaryParts": [
+    "box"
+  ],
+  "accentParts": [
+    "lid"
+  ],
+  "fillableParts": [
+    "box"
+  ],
+  "motion": "Archive box lid settles down with a soft thump",
+  "sound": "thump",
+  "soundFamily": "ui"
+}

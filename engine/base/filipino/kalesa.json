@@ -11,14 +11,13 @@
     "transport"
   ],
   "primaryParts": [
-    "canopy"
+    "carriage"
   ],
   "accentParts": [
     "wheel"
   ],
   "fillableParts": [
-    "canopy",
-    "wheel"
+    "carriage"
   ],
   "motion": "Carriage canopy bounces as spoked wheel rolls",
   "sound": "honk",

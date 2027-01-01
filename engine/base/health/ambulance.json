@@ -1,0 +1,26 @@
+{
+  "name": "ambulance",
+  "pascal": "Ambulance",
+  "category": "health",
+  "label": "Ambulance",
+  "tags": [
+    "health",
+    "emergency",
+    "medical",
+    "ems",
+    "rescue",
+    "vehicle"
+  ],
+  "primaryParts": [
+    "van"
+  ],
+  "accentParts": [
+    "cross"
+  ],
+  "fillableParts": [
+    "van"
+  ],
+  "motion": "Emergency ambulance rolls swiftly forward",
+  "sound": "honk",
+  "soundFamily": "health"
+}

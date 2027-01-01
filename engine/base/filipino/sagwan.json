@@ -1,0 +1,26 @@
+{
+  "name": "sagwan",
+  "pascal": "Sagwan",
+  "category": "filipino",
+  "label": "Sagwan Paddle",
+  "tags": [
+    "philippines",
+    "bangka",
+    "paddle",
+    "boat",
+    "sea",
+    "oar"
+  ],
+  "primaryParts": [
+    "blade"
+  ],
+  "accentParts": [
+    "shaft"
+  ],
+  "fillableParts": [
+    "blade"
+  ],
+  "motion": "Wooden bangka paddle dips through gentle waves",
+  "sound": "water",
+  "soundFamily": "filipino"
+}

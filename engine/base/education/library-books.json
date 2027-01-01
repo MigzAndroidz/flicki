@@ -1,0 +1,27 @@
+{
+  "name": "library-books",
+  "pascal": "LibraryBooks",
+  "category": "education",
+  "label": "Library Books",
+  "tags": [
+    "education",
+    "books",
+    "shelf",
+    "reading",
+    "knowledge",
+    "study"
+  ],
+  "primaryParts": [
+    "standing"
+  ],
+  "accentParts": [
+    "leaning"
+  ],
+  "fillableParts": [
+    "standing",
+    "leaning"
+  ],
+  "motion": "Leaning library book tilts cleanly against the stack",
+  "sound": "wood",
+  "soundFamily": "education"
+}

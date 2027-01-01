@@ -1,0 +1,26 @@
+{
+  "name": "handshake",
+  "pascal": "Handshake",
+  "category": "commerce-finance",
+  "label": "Handshake",
+  "tags": [
+    "commerce",
+    "deal",
+    "partner",
+    "agreement",
+    "b2b",
+    "trust"
+  ],
+  "primaryParts": [
+    "hands"
+  ],
+  "accentParts": [
+    "cuffs"
+  ],
+  "fillableParts": [
+    "cuffs"
+  ],
+  "motion": "Clasped hands pulse together to seal the deal",
+  "sound": "thump",
+  "soundFamily": "commerce-finance"
+}

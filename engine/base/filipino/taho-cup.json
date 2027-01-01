@@ -1,0 +1,26 @@
+{
+  "name": "taho-cup",
+  "pascal": "TahoCup",
+  "category": "filipino",
+  "label": "Taho Cup",
+  "tags": [
+    "philippines",
+    "taho",
+    "breakfast",
+    "streetfood",
+    "sago",
+    "tofu"
+  ],
+  "primaryParts": [
+    "cup"
+  ],
+  "accentParts": [
+    "spoon"
+  ],
+  "fillableParts": [
+    "cup"
+  ],
+  "motion": "Taho cup pops upward with warm sweet sago",
+  "sound": "pop",
+  "soundFamily": "filipino"
+}

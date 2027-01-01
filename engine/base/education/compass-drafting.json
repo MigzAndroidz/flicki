@@ -1,0 +1,26 @@
+{
+  "name": "compass-drafting",
+  "pascal": "CompassDrafting",
+  "category": "education",
+  "label": "Drafting Compass",
+  "tags": [
+    "education",
+    "geometry",
+    "math",
+    "architecture",
+    "draw",
+    "design"
+  ],
+  "primaryParts": [
+    "legs"
+  ],
+  "accentParts": [
+    "arc"
+  ],
+  "fillableParts": [
+    "legs"
+  ],
+  "motion": "Drafting compass pivots cleanly to draw an arc",
+  "sound": "tick",
+  "soundFamily": "education"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "comet",
+  "pascal": "Comet",
+  "category": "weather-nature",
+  "label": "Comet",
+  "tags": [
+    "nature",
+    "space",
+    "meteor",
+    "star",
+    "sky",
+    "night"
+  ],
+  "primaryParts": [
+    "head"
+  ],
+  "accentParts": [
+    "tail"
+  ],
+  "fillableParts": [
+    "head"
+  ],
+  "motion": "Blazing comet streaks swiftly across the sky",
+  "sound": "whoosh",
+  "soundFamily": "weather-nature"
+}

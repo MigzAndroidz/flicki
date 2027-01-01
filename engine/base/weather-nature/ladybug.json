@@ -1,0 +1,26 @@
+{
+  "name": "ladybug",
+  "pascal": "Ladybug",
+  "category": "weather-nature",
+  "label": "Ladybug",
+  "tags": [
+    "nature",
+    "bug",
+    "beetle",
+    "garden",
+    "insect",
+    "cute"
+  ],
+  "primaryParts": [
+    "shell"
+  ],
+  "accentParts": [
+    "spots"
+  ],
+  "fillableParts": [
+    "shell"
+  ],
+  "motion": "Spotted ladybug buzzes its tiny wings",
+  "sound": "buzz",
+  "soundFamily": "weather-nature"
+}

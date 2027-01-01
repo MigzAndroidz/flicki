@@ -1,0 +1,26 @@
+{
+  "name": "cactus",
+  "pascal": "Cactus",
+  "category": "weather-nature",
+  "label": "Cactus",
+  "tags": [
+    "nature",
+    "desert",
+    "plant",
+    "succulent",
+    "dry",
+    "botanical"
+  ],
+  "primaryParts": [
+    "stem"
+  ],
+  "accentParts": [
+    "arms"
+  ],
+  "fillableParts": [
+    "stem"
+  ],
+  "motion": "Desert saguaro cactus pops upright",
+  "sound": "pop",
+  "soundFamily": "weather-nature"
+}

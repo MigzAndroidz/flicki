@@ -1,0 +1,26 @@
+{
+  "name": "command-key",
+  "pascal": "CommandKey",
+  "category": "dev-ai",
+  "label": "Command Key",
+  "tags": [
+    "dev",
+    "shortcut",
+    "mac",
+    "cmd",
+    "keyboard",
+    "hotkey"
+  ],
+  "primaryParts": [
+    "loops"
+  ],
+  "accentParts": [
+    "core"
+  ],
+  "fillableParts": [
+    "core"
+  ],
+  "motion": "Command key clover snaps with a crisp click",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}

@@ -11,13 +11,13 @@
     "wildlife"
   ],
   "primaryParts": [
-    "wings"
+    "head"
   ],
   "accentParts": [
     "crest"
   ],
   "fillableParts": [
-    "wings"
+    "head"
   ],
   "motion": "Eagle crest and wings lift proudly",
   "sound": "chirp",

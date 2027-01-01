@@ -1,0 +1,26 @@
+{
+  "name": "bibingka",
+  "pascal": "Bibingka",
+  "category": "filipino",
+  "label": "Bibingka",
+  "tags": [
+    "philippines",
+    "pasko",
+    "christmas",
+    "food",
+    "ricecake",
+    "kakanin"
+  ],
+  "primaryParts": [
+    "cake"
+  ],
+  "accentParts": [
+    "toppings"
+  ],
+  "fillableParts": [
+    "cake"
+  ],
+  "motion": "Holiday bibingka warms up on its banana leaf",
+  "sound": "wood",
+  "soundFamily": "filipino"
+}

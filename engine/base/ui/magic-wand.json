@@ -1,0 +1,26 @@
+{
+  "name": "magic-wand",
+  "pascal": "MagicWand",
+  "category": "ui",
+  "label": "Magic Wand",
+  "tags": [
+    "ui",
+    "ai",
+    "enhance",
+    "auto",
+    "sparkle",
+    "magic"
+  ],
+  "primaryParts": [
+    "wand"
+  ],
+  "accentParts": [
+    "stars"
+  ],
+  "fillableParts": [
+    "wand"
+  ],
+  "motion": "Magic wand flicks with shimmering sparks",
+  "sound": "sparkle",
+  "soundFamily": "ui"
+}

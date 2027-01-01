@@ -1,0 +1,26 @@
+{
+  "name": "kulintang",
+  "pascal": "Kulintang",
+  "category": "filipino",
+  "label": "Kulintang",
+  "tags": [
+    "philippines",
+    "music",
+    "gong",
+    "mindanao",
+    "instrument",
+    "heritage"
+  ],
+  "primaryParts": [
+    "stand"
+  ],
+  "accentParts": [
+    "gongs"
+  ],
+  "fillableParts": [
+    "stand"
+  ],
+  "motion": "Brass kulintang gongs resonate with a percussive chime",
+  "sound": "bell",
+  "soundFamily": "filipino"
+}

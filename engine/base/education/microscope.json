@@ -1,0 +1,26 @@
+{
+  "name": "microscope",
+  "pascal": "Microscope",
+  "category": "education",
+  "label": "Microscope",
+  "tags": [
+    "education",
+    "science",
+    "biology",
+    "lab",
+    "research",
+    "stem"
+  ],
+  "primaryParts": [
+    "tube"
+  ],
+  "accentParts": [
+    "base"
+  ],
+  "fillableParts": [
+    "tube"
+  ],
+  "motion": "Lab microscope lens snaps sharply into focus",
+  "sound": "snap",
+  "soundFamily": "education"
+}

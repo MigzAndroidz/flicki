@@ -1,0 +1,26 @@
+{
+  "name": "stethoscope",
+  "pascal": "Stethoscope",
+  "category": "health",
+  "label": "Stethoscope",
+  "tags": [
+    "health",
+    "doctor",
+    "checkup",
+    "clinic",
+    "heartbeat",
+    "medical"
+  ],
+  "primaryParts": [
+    "tube"
+  ],
+  "accentParts": [
+    "bell"
+  ],
+  "fillableParts": [
+    "bell"
+  ],
+  "motion": "Doctor stethoscope listens with a soft heartbeat",
+  "sound": "thump",
+  "soundFamily": "health"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "lechon",
+  "pascal": "Lechon",
+  "category": "filipino",
+  "label": "Lechon",
+  "tags": [
+    "philippines",
+    "fiesta",
+    "food",
+    "roast",
+    "cebu",
+    "feast"
+  ],
+  "primaryParts": [
+    "roast"
+  ],
+  "accentParts": [
+    "spit"
+  ],
+  "fillableParts": [
+    "roast"
+  ],
+  "motion": "Fiesta roast rotates gently on its bamboo spit",
+  "sound": "drum",
+  "soundFamily": "filipino"
+}

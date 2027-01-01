@@ -1,0 +1,26 @@
+{
+  "name": "pill-capsule",
+  "pascal": "PillCapsule",
+  "category": "health",
+  "label": "Pill Capsule",
+  "tags": [
+    "health",
+    "medicine",
+    "pharmacy",
+    "capsule",
+    "dose",
+    "vitamin"
+  ],
+  "primaryParts": [
+    "capsule"
+  ],
+  "accentParts": [
+    "seam"
+  ],
+  "fillableParts": [
+    "capsule"
+  ],
+  "motion": "Two tone pill capsule shakes briskly",
+  "sound": "pop",
+  "soundFamily": "health"
+}

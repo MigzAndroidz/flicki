@@ -1,0 +1,26 @@
+{
+  "name": "mayon-volcano",
+  "pascal": "MayonVolcano",
+  "category": "filipino",
+  "label": "Mayon Volcano",
+  "tags": [
+    "philippines",
+    "albay",
+    "bicol",
+    "volcano",
+    "landmark",
+    "nature"
+  ],
+  "primaryParts": [
+    "cone"
+  ],
+  "accentParts": [
+    "plume"
+  ],
+  "fillableParts": [
+    "cone"
+  ],
+  "motion": "Symmetrical Mayon cone puffs a gentle cloud ring",
+  "sound": "drum",
+  "soundFamily": "filipino"
+}

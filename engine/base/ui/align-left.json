@@ -1,0 +1,24 @@
+{
+  "name": "align-left",
+  "pascal": "AlignLeft",
+  "category": "ui",
+  "label": "Align Left",
+  "tags": [
+    "ui",
+    "text",
+    "editor",
+    "format",
+    "left",
+    "typography"
+  ],
+  "primaryParts": [
+    "lines"
+  ],
+  "accentParts": [
+    "short"
+  ],
+  "fillableParts": [],
+  "motion": "Left aligned text bars slide into margin",
+  "sound": "tick",
+  "soundFamily": "ui"
+}

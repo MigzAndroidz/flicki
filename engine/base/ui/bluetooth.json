@@ -1,0 +1,24 @@
+{
+  "name": "bluetooth",
+  "pascal": "Bluetooth",
+  "category": "ui",
+  "label": "Bluetooth",
+  "tags": [
+    "ui",
+    "wireless",
+    "connect",
+    "device",
+    "audio",
+    "pair"
+  ],
+  "primaryParts": [
+    "rune"
+  ],
+  "accentParts": [
+    "tips"
+  ],
+  "fillableParts": [],
+  "motion": "Bluetooth wireless rune pings on device pairing",
+  "sound": "ping",
+  "soundFamily": "ui"
+}

@@ -11,14 +11,14 @@
     "cute"
   ],
   "primaryParts": [
-    "head"
+    "head",
+    "ears"
   ],
   "accentParts": [
     "eyes"
   ],
   "fillableParts": [
-    "head",
-    "eyes"
+    "head"
   ],
   "motion": "Wide tarsier eyes blink curiously",
   "sound": "chirp",

@@ -1,0 +1,26 @@
+{
+  "name": "whistle",
+  "pascal": "Whistle",
+  "category": "filipino",
+  "label": "Tanod Whistle",
+  "tags": [
+    "philippines",
+    "barangay",
+    "tanod",
+    "alert",
+    "sport",
+    "safety"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "sound"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Whistle shakes sharply with a crisp alert blast",
+  "sound": "ping",
+  "soundFamily": "filipino"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "crop-tool",
+  "pascal": "CropTool",
+  "category": "ui",
+  "label": "Crop Tool",
+  "tags": [
+    "ui",
+    "photo",
+    "edit",
+    "trim",
+    "design",
+    "frame"
+  ],
+  "primaryParts": [
+    "frame-a"
+  ],
+  "accentParts": [
+    "frame-b"
+  ],
+  "fillableParts": [],
+  "motion": "Crop brackets snap tight around the frame",
+  "sound": "shutter",
+  "soundFamily": "ui"
+}

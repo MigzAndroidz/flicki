@@ -1,0 +1,26 @@
+{
+  "name": "island",
+  "pascal": "Island",
+  "category": "weather-nature",
+  "label": "Tropical Island",
+  "tags": [
+    "nature",
+    "beach",
+    "tropical",
+    "vacation",
+    "palm",
+    "sea"
+  ],
+  "primaryParts": [
+    "sand"
+  ],
+  "accentParts": [
+    "palm"
+  ],
+  "fillableParts": [
+    "sand"
+  ],
+  "motion": "Tropical island palm sways over gentle waves",
+  "sound": "water",
+  "soundFamily": "weather-nature"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "http-route",
+  "pascal": "HttpRoute",
+  "category": "dev-ai",
+  "label": "HTTP Route",
+  "tags": [
+    "dev",
+    "endpoint",
+    "rest",
+    "url",
+    "router",
+    "path"
+  ],
+  "primaryParts": [
+    "pill"
+  ],
+  "accentParts": [
+    "slash"
+  ],
+  "fillableParts": [
+    "pill"
+  ],
+  "motion": "HTTP endpoint pill pings on request",
+  "sound": "ping",
+  "soundFamily": "dev-ai"
+}

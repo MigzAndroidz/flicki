@@ -1,0 +1,26 @@
+{
+  "name": "rice-terraces",
+  "pascal": "RiceTerraces",
+  "category": "filipino",
+  "label": "Rice Terraces",
+  "tags": [
+    "philippines",
+    "banaue",
+    "ifugao",
+    "cordillera",
+    "nature",
+    "landmark"
+  ],
+  "primaryParts": [
+    "terraces"
+  ],
+  "accentParts": [
+    "sun"
+  ],
+  "fillableParts": [
+    "terraces"
+  ],
+  "motion": "Banaue rice terrace ridges rise gracefully in tiers",
+  "sound": "chirp",
+  "soundFamily": "filipino"
+}

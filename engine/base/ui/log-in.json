@@ -1,0 +1,24 @@
+{
+  "name": "log-in",
+  "pascal": "LogIn",
+  "category": "ui",
+  "label": "Log In",
+  "tags": [
+    "ui",
+    "signin",
+    "enter",
+    "auth",
+    "account",
+    "access"
+  ],
+  "primaryParts": [
+    "door"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [],
+  "motion": "Sign in arrow slides smoothly into the doorway",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "globe-language",
+  "pascal": "GlobeLanguage",
+  "category": "ui",
+  "label": "Language Switch",
+  "tags": [
+    "ui",
+    "translate",
+    "i18n",
+    "language",
+    "locale",
+    "text"
+  ],
+  "primaryParts": [
+    "glyph-a"
+  ],
+  "accentParts": [
+    "glyph-b"
+  ],
+  "fillableParts": [],
+  "motion": "Translation glyphs swap cleanly on toggle",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

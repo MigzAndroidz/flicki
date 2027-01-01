@@ -1,0 +1,26 @@
+{
+  "name": "megaphone",
+  "pascal": "Megaphone",
+  "category": "ui",
+  "label": "Megaphone",
+  "tags": [
+    "ui",
+    "announce",
+    "campaign",
+    "broadcast",
+    "marketing",
+    "news"
+  ],
+  "primaryParts": [
+    "horn"
+  ],
+  "accentParts": [
+    "waves"
+  ],
+  "fillableParts": [
+    "horn"
+  ],
+  "motion": "Megaphone tilts up to project an announcement",
+  "sound": "honk",
+  "soundFamily": "ui"
+}

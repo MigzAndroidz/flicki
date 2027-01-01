@@ -1,0 +1,26 @@
+{
+  "name": "model-weights",
+  "pascal": "ModelWeights",
+  "category": "dev-ai",
+  "label": "Model Weights",
+  "tags": [
+    "ai",
+    "ml",
+    "weights",
+    "tensor",
+    "matrix",
+    "training"
+  ],
+  "primaryParts": [
+    "grid"
+  ],
+  "accentParts": [
+    "nodes"
+  ],
+  "fillableParts": [
+    "nodes"
+  ],
+  "motion": "Neural model weights shimmer across the tensor",
+  "sound": "sparkle",
+  "soundFamily": "dev-ai"
+}

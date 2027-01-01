@@ -1,0 +1,26 @@
+{
+  "name": "basket",
+  "pascal": "Basket",
+  "category": "commerce-finance",
+  "label": "Shopping Basket",
+  "tags": [
+    "commerce",
+    "grocery",
+    "market",
+    "shop",
+    "retail",
+    "basket"
+  ],
+  "primaryParts": [
+    "basket"
+  ],
+  "accentParts": [
+    "handles"
+  ],
+  "fillableParts": [
+    "basket"
+  ],
+  "motion": "Market basket bounces as an item drops in",
+  "sound": "pop",
+  "soundFamily": "commerce-finance"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "notebook",
+  "pascal": "Notebook",
+  "category": "education",
+  "label": "Study Notebook",
+  "tags": [
+    "education",
+    "notes",
+    "journal",
+    "spiral",
+    "study",
+    "write"
+  ],
+  "primaryParts": [
+    "cover"
+  ],
+  "accentParts": [
+    "rings"
+  ],
+  "fillableParts": [
+    "cover"
+  ],
+  "motion": "Spiral notebook page turns with a soft rustle",
+  "sound": "crumple",
+  "soundFamily": "education"
+}

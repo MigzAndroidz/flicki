@@ -1,0 +1,26 @@
+{
+  "name": "sungka",
+  "pascal": "Sungka",
+  "category": "filipino",
+  "label": "Sungka",
+  "tags": [
+    "philippines",
+    "game",
+    "board",
+    "shells",
+    "wood",
+    "heritage"
+  ],
+  "primaryParts": [
+    "board"
+  ],
+  "accentParts": [
+    "pits"
+  ],
+  "fillableParts": [
+    "board"
+  ],
+  "motion": "Wooden sungka board rocks with clacking cowrie shells",
+  "sound": "wood",
+  "soundFamily": "filipino"
+}

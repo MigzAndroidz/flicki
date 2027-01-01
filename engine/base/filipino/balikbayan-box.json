@@ -1,0 +1,26 @@
+{
+  "name": "balikbayan-box",
+  "pascal": "BalikbayanBox",
+  "category": "filipino",
+  "label": "Balikbayan Box",
+  "tags": [
+    "philippines",
+    "ofw",
+    "parcel",
+    "shipping",
+    "gift",
+    "family"
+  ],
+  "primaryParts": [
+    "box"
+  ],
+  "accentParts": [
+    "ribbon"
+  ],
+  "fillableParts": [
+    "box"
+  ],
+  "motion": "Balikbayan box lands with a warm homecoming bounce",
+  "sound": "thump",
+  "soundFamily": "filipino"
+}

@@ -1,0 +1,27 @@
+{
+  "name": "heatmap",
+  "pascal": "Heatmap",
+  "category": "dev-ai",
+  "label": "Activity Heatmap",
+  "tags": [
+    "dev",
+    "github",
+    "contributions",
+    "grid",
+    "analytics",
+    "matrix"
+  ],
+  "primaryParts": [
+    "cells-a"
+  ],
+  "accentParts": [
+    "cells-b"
+  ],
+  "fillableParts": [
+    "cells-a",
+    "cells-b"
+  ],
+  "motion": "Contribution heatmap cells pop across the grid",
+  "sound": "pop",
+  "soundFamily": "dev-ai"
+}

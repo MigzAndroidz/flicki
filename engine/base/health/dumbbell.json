@@ -1,0 +1,26 @@
+{
+  "name": "dumbbell",
+  "pascal": "Dumbbell",
+  "category": "health",
+  "label": "Dumbbell",
+  "tags": [
+    "health",
+    "fitness",
+    "gym",
+    "workout",
+    "strength",
+    "exercise"
+  ],
+  "primaryParts": [
+    "plates"
+  ],
+  "accentParts": [
+    "bar"
+  ],
+  "fillableParts": [
+    "plates"
+  ],
+  "motion": "Fitness dumbbell lifts with a solid thump",
+  "sound": "thump",
+  "soundFamily": "health"
+}

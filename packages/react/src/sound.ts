@@ -74,6 +74,8 @@ function fallbackPresetForFamily(family: SoundFamily): SoundPreset {
   if (family === "dev-ai") return "keyclick";
   if (family === "weather-nature") return "water";
   if (family === "commerce-finance") return "coin";
+  if (family === "education") return "wood";
+  if (family === "health") return "thump";
   return "pop";
 }
 

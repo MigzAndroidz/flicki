@@ -1,0 +1,26 @@
+{
+  "name": "keyboard",
+  "pascal": "Keyboard",
+  "category": "ui",
+  "label": "Keyboard",
+  "tags": [
+    "ui",
+    "typing",
+    "input",
+    "keys",
+    "hardware",
+    "shortcut"
+  ],
+  "primaryParts": [
+    "chassis"
+  ],
+  "accentParts": [
+    "keys"
+  ],
+  "fillableParts": [
+    "chassis"
+  ],
+  "motion": "Mechanical keys tap crisply across the board",
+  "sound": "keyclick",
+  "soundFamily": "ui"
+}

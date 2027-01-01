@@ -1,0 +1,24 @@
+{
+  "name": "rate-limit",
+  "pascal": "RateLimit",
+  "category": "dev-ai",
+  "label": "Rate Limit",
+  "tags": [
+    "dev",
+    "quota",
+    "throttle",
+    "speed",
+    "api",
+    "gauge"
+  ],
+  "primaryParts": [
+    "arc"
+  ],
+  "accentParts": [
+    "needle"
+  ],
+  "fillableParts": [],
+  "motion": "Rate limit gauge needle ticks to peak throughput",
+  "sound": "tick",
+  "soundFamily": "dev-ai"
+}

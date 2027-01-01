@@ -1,0 +1,26 @@
+{
+  "name": "tooth",
+  "pascal": "Tooth",
+  "category": "health",
+  "label": "Tooth",
+  "tags": [
+    "health",
+    "dental",
+    "dentist",
+    "smile",
+    "hygiene",
+    "care"
+  ],
+  "primaryParts": [
+    "tooth"
+  ],
+  "accentParts": [
+    "shine"
+  ],
+  "fillableParts": [
+    "tooth"
+  ],
+  "motion": "Clean molar tooth gleams with a crisp chime",
+  "sound": "chime",
+  "soundFamily": "health"
+}

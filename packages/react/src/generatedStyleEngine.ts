@@ -21,6 +21,8 @@ export const CATEGORIES = [
   "ui",
   "weather-nature",
   "commerce-finance",
+  "education",
+  "health",
 ] as const;
 
 export type CategoryName = (typeof CATEGORIES)[number];

@@ -1,0 +1,24 @@
+{
+  "name": "cron-job",
+  "pascal": "CronJob",
+  "category": "dev-ai",
+  "label": "Cron Job",
+  "tags": [
+    "dev",
+    "schedule",
+    "timer",
+    "automation",
+    "recurring",
+    "cron"
+  ],
+  "primaryParts": [
+    "ring"
+  ],
+  "accentParts": [
+    "hands"
+  ],
+  "fillableParts": [],
+  "motion": "Scheduled cron hand ticks around the cycle",
+  "sound": "tick",
+  "soundFamily": "dev-ai"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "yen-sign",
+  "pascal": "YenSign",
+  "category": "commerce-finance",
+  "label": "Yen Sign",
+  "tags": [
+    "finance",
+    "currency",
+    "jpy",
+    "yen",
+    "money",
+    "price"
+  ],
+  "primaryParts": [
+    "stem"
+  ],
+  "accentParts": [
+    "bars"
+  ],
+  "fillableParts": [],
+  "motion": "Yen currency mark clinks cleanly",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

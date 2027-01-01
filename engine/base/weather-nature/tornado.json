@@ -1,0 +1,24 @@
+{
+  "name": "tornado",
+  "pascal": "Tornado",
+  "category": "weather-nature",
+  "label": "Tornado",
+  "tags": [
+    "weather",
+    "storm",
+    "cyclone",
+    "wind",
+    "vortex",
+    "twister"
+  ],
+  "primaryParts": [
+    "funnel"
+  ],
+  "accentParts": [
+    "tip"
+  ],
+  "fillableParts": [],
+  "motion": "Swirling vortex bands twist rapidly downward",
+  "sound": "whoosh",
+  "soundFamily": "weather-nature"
+}

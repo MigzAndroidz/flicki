@@ -1,0 +1,26 @@
+{
+  "name": "backspace",
+  "pascal": "Backspace",
+  "category": "ui",
+  "label": "Backspace",
+  "tags": [
+    "ui",
+    "delete",
+    "keyboard",
+    "clear",
+    "erase",
+    "input"
+  ],
+  "primaryParts": [
+    "key"
+  ],
+  "accentParts": [
+    "cross"
+  ],
+  "fillableParts": [
+    "key"
+  ],
+  "motion": "Backspace key slides left with a crisp keyclick",
+  "sound": "keyclick",
+  "soundFamily": "ui"
+}

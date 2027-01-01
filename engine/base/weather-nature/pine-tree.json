@@ -1,0 +1,26 @@
+{
+  "name": "pine-tree",
+  "pascal": "PineTree",
+  "category": "weather-nature",
+  "label": "Pine Tree",
+  "tags": [
+    "nature",
+    "forest",
+    "evergreen",
+    "conifer",
+    "woods",
+    "camping"
+  ],
+  "primaryParts": [
+    "canopy"
+  ],
+  "accentParts": [
+    "trunk"
+  ],
+  "fillableParts": [
+    "canopy"
+  ],
+  "motion": "Evergreen pine sways gently in mountain wind",
+  "sound": "wood",
+  "soundFamily": "weather-nature"
+}

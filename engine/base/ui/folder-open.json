@@ -1,0 +1,26 @@
+{
+  "name": "folder-open",
+  "pascal": "FolderOpen",
+  "category": "ui",
+  "label": "Folder Open",
+  "tags": [
+    "ui",
+    "files",
+    "directory",
+    "browse",
+    "open",
+    "docs"
+  ],
+  "primaryParts": [
+    "back"
+  ],
+  "accentParts": [
+    "front"
+  ],
+  "fillableParts": [
+    "front"
+  ],
+  "motion": "Open folder flap tilts forward to reveal files",
+  "sound": "crumple",
+  "soundFamily": "ui"
+}

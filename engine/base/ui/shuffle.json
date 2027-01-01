@@ -1,0 +1,24 @@
+{
+  "name": "shuffle",
+  "pascal": "Shuffle",
+  "category": "ui",
+  "label": "Shuffle",
+  "tags": [
+    "ui",
+    "random",
+    "music",
+    "mix",
+    "playlist",
+    "media"
+  ],
+  "primaryParts": [
+    "lane-a"
+  ],
+  "accentParts": [
+    "lane-b"
+  ],
+  "fillableParts": [],
+  "motion": "Crossing shuffle arrows zip into a fresh order",
+  "sound": "zip",
+  "soundFamily": "ui"
+}

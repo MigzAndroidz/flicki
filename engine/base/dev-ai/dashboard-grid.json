@@ -1,0 +1,27 @@
+{
+  "name": "dashboard-grid",
+  "pascal": "DashboardGrid",
+  "category": "dev-ai",
+  "label": "Dashboard Grid",
+  "tags": [
+    "dev",
+    "bento",
+    "analytics",
+    "panels",
+    "admin",
+    "metrics"
+  ],
+  "primaryParts": [
+    "main"
+  ],
+  "accentParts": [
+    "cards"
+  ],
+  "fillableParts": [
+    "main",
+    "cards"
+  ],
+  "motion": "Bento dashboard tiles snap cleanly into place",
+  "sound": "snap",
+  "soundFamily": "dev-ai"
+}

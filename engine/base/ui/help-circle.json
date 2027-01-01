@@ -1,0 +1,26 @@
+{
+  "name": "help-circle",
+  "pascal": "HelpCircle",
+  "category": "ui",
+  "label": "Help Circle",
+  "tags": [
+    "ui",
+    "question",
+    "support",
+    "faq",
+    "info",
+    "help"
+  ],
+  "primaryParts": [
+    "ring"
+  ],
+  "accentParts": [
+    "mark"
+  ],
+  "fillableParts": [
+    "ring"
+  ],
+  "motion": "Help question mark bounces inquisitively",
+  "sound": "ping",
+  "soundFamily": "ui"
+}

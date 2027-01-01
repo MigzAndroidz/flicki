@@ -1,0 +1,24 @@
+{
+  "name": "undo-arrow",
+  "pascal": "UndoArrow",
+  "category": "ui",
+  "label": "Undo Arrow",
+  "tags": [
+    "ui",
+    "history",
+    "back",
+    "revert",
+    "editor",
+    "undo"
+  ],
+  "primaryParts": [
+    "arc"
+  ],
+  "accentParts": [
+    "head"
+  ],
+  "fillableParts": [],
+  "motion": "Undo arrow flicks counter clockwise to revert",
+  "sound": "flick",
+  "soundFamily": "ui"
+}

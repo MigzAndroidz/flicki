@@ -1,0 +1,26 @@
+{
+  "name": "tinikling",
+  "pascal": "Tinikling",
+  "category": "filipino",
+  "label": "Tinikling",
+  "tags": [
+    "philippines",
+    "dance",
+    "bamboo",
+    "culture",
+    "folk",
+    "rhythm"
+  ],
+  "primaryParts": [
+    "poles"
+  ],
+  "accentParts": [
+    "beats"
+  ],
+  "fillableParts": [
+    "poles"
+  ],
+  "motion": "Bamboo tinikling poles tap together on the beat",
+  "sound": "wood",
+  "soundFamily": "filipino"
+}

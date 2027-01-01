@@ -1,0 +1,27 @@
+{
+  "name": "fast-forward",
+  "pascal": "FastForward",
+  "category": "ui",
+  "label": "Fast Forward",
+  "tags": [
+    "ui",
+    "media",
+    "skip",
+    "speed",
+    "video",
+    "audio"
+  ],
+  "primaryParts": [
+    "lead"
+  ],
+  "accentParts": [
+    "trail"
+  ],
+  "fillableParts": [
+    "lead",
+    "trail"
+  ],
+  "motion": "Fast forward chevrons slide swiftly to the right",
+  "sound": "whoosh",
+  "soundFamily": "ui"
+}

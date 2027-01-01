@@ -1,0 +1,26 @@
+{
+  "name": "data-stream",
+  "pascal": "DataStream",
+  "category": "dev-ai",
+  "label": "Data Stream",
+  "tags": [
+    "dev",
+    "kafka",
+    "streaming",
+    "realtime",
+    "events",
+    "pipeline"
+  ],
+  "primaryParts": [
+    "lanes"
+  ],
+  "accentParts": [
+    "packets"
+  ],
+  "fillableParts": [
+    "packets"
+  ],
+  "motion": "Streaming data packets glide rapidly across lanes",
+  "sound": "whoosh",
+  "soundFamily": "dev-ai"
+}

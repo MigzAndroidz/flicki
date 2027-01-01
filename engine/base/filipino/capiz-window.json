@@ -1,0 +1,26 @@
+{
+  "name": "capiz-window",
+  "pascal": "CapizWindow",
+  "category": "filipino",
+  "label": "Capiz Window",
+  "tags": [
+    "philippines",
+    "heritage",
+    "bahay-na-bato",
+    "window",
+    "shell",
+    "architecture"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "panes"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Heritage capiz shell window panel slides smoothly",
+  "sound": "wood",
+  "soundFamily": "filipino"
+}

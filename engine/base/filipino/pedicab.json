@@ -1,0 +1,26 @@
+{
+  "name": "pedicab",
+  "pascal": "Pedicab",
+  "category": "filipino",
+  "label": "Pedicab",
+  "tags": [
+    "philippines",
+    "padyak",
+    "commute",
+    "bicycle",
+    "sidecar",
+    "transport"
+  ],
+  "primaryParts": [
+    "cab"
+  ],
+  "accentParts": [
+    "wheels"
+  ],
+  "fillableParts": [
+    "cab"
+  ],
+  "motion": "Neighborhood pedicab rolls smoothly forward",
+  "sound": "bell",
+  "soundFamily": "filipino"
+}

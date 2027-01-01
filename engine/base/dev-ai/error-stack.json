@@ -1,0 +1,26 @@
+{
+  "name": "error-stack",
+  "pascal": "ErrorStack",
+  "category": "dev-ai",
+  "label": "Error Stack",
+  "tags": [
+    "dev",
+    "exception",
+    "trace",
+    "crash",
+    "debug",
+    "stack"
+  ],
+  "primaryParts": [
+    "layers"
+  ],
+  "accentParts": [
+    "alert"
+  ],
+  "fillableParts": [
+    "layers"
+  ],
+  "motion": "Stack trace layers buzz on uncaught error",
+  "sound": "buzz",
+  "soundFamily": "dev-ai"
+}

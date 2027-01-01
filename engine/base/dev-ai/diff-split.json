@@ -1,0 +1,26 @@
+{
+  "name": "diff-split",
+  "pascal": "DiffSplit",
+  "category": "dev-ai",
+  "label": "Split Diff",
+  "tags": [
+    "dev",
+    "compare",
+    "side-by-side",
+    "review",
+    "merge",
+    "panes"
+  ],
+  "primaryParts": [
+    "panes"
+  ],
+  "accentParts": [
+    "lines"
+  ],
+  "fillableParts": [
+    "panes"
+  ],
+  "motion": "Side by side code panes snap into comparison",
+  "sound": "snap",
+  "soundFamily": "dev-ai"
+}

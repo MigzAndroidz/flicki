@@ -1,0 +1,26 @@
+{
+  "name": "stopwatch",
+  "pascal": "Stopwatch",
+  "category": "ui",
+  "label": "Stopwatch",
+  "tags": [
+    "ui",
+    "timer",
+    "speed",
+    "race",
+    "time",
+    "lap"
+  ],
+  "primaryParts": [
+    "dial"
+  ],
+  "accentParts": [
+    "crown"
+  ],
+  "fillableParts": [
+    "dial"
+  ],
+  "motion": "Stopwatch hand ticks forward with precision",
+  "sound": "tick",
+  "soundFamily": "ui"
+}

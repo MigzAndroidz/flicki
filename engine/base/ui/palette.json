@@ -1,0 +1,26 @@
+{
+  "name": "palette",
+  "pascal": "Palette",
+  "category": "ui",
+  "label": "Color Palette",
+  "tags": [
+    "ui",
+    "design",
+    "art",
+    "theme",
+    "color",
+    "paint"
+  ],
+  "primaryParts": [
+    "board"
+  ],
+  "accentParts": [
+    "swatches"
+  ],
+  "fillableParts": [
+    "board"
+  ],
+  "motion": "Artist palette tilts with vibrant paint swatches",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "ph-flag",
+  "pascal": "PhFlag",
+  "category": "filipino",
+  "label": "PH Flag",
+  "tags": [
+    "philippines",
+    "flag",
+    "banner",
+    "nation",
+    "sun",
+    "stars"
+  ],
+  "primaryParts": [
+    "banner"
+  ],
+  "accentParts": [
+    "pole"
+  ],
+  "fillableParts": [
+    "banner"
+  ],
+  "motion": "Philippine banner waves briskly in the wind",
+  "sound": "whoosh",
+  "soundFamily": "filipino"
+}

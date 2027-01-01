@@ -1,0 +1,26 @@
+{
+  "name": "mushroom",
+  "pascal": "Mushroom",
+  "category": "weather-nature",
+  "label": "Mushroom",
+  "tags": [
+    "nature",
+    "fungi",
+    "forest",
+    "toadstool",
+    "autumn",
+    "woods"
+  ],
+  "primaryParts": [
+    "cap"
+  ],
+  "accentParts": [
+    "stalk"
+  ],
+  "fillableParts": [
+    "cap"
+  ],
+  "motion": "Forest toadstool pops up from the moss",
+  "sound": "pop",
+  "soundFamily": "weather-nature"
+}

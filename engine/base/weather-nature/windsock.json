@@ -1,0 +1,26 @@
+{
+  "name": "windsock",
+  "pascal": "Windsock",
+  "category": "weather-nature",
+  "label": "Windsock",
+  "tags": [
+    "weather",
+    "wind",
+    "gust",
+    "airport",
+    "forecast",
+    "air"
+  ],
+  "primaryParts": [
+    "cone"
+  ],
+  "accentParts": [
+    "pole"
+  ],
+  "fillableParts": [
+    "cone"
+  ],
+  "motion": "Striped windsock streams out in a brisk gust",
+  "sound": "whoosh",
+  "soundFamily": "weather-nature"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "smartphone",
+  "pascal": "Smartphone",
+  "category": "ui",
+  "label": "Smartphone",
+  "tags": [
+    "ui",
+    "mobile",
+    "phone",
+    "ios",
+    "android",
+    "device"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "bar"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Smartphone pings brightly on notification",
+  "sound": "ping",
+  "soundFamily": "ui"
+}

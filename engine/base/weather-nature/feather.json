@@ -1,0 +1,26 @@
+{
+  "name": "feather",
+  "pascal": "Feather",
+  "category": "weather-nature",
+  "label": "Feather",
+  "tags": [
+    "nature",
+    "bird",
+    "light",
+    "quill",
+    "write",
+    "soft"
+  ],
+  "primaryParts": [
+    "plume"
+  ],
+  "accentParts": [
+    "quill"
+  ],
+  "fillableParts": [
+    "plume"
+  ],
+  "motion": "Light quill feather drifts downward gently",
+  "sound": "whoosh",
+  "soundFamily": "weather-nature"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "scale-balance",
+  "pascal": "ScaleBalance",
+  "category": "commerce-finance",
+  "label": "Balance Scale",
+  "tags": [
+    "finance",
+    "accounting",
+    "ledger",
+    "justice",
+    "balance",
+    "weight"
+  ],
+  "primaryParts": [
+    "post"
+  ],
+  "accentParts": [
+    "pans"
+  ],
+  "fillableParts": [],
+  "motion": "Accounting balance beam rocks gently into equilibrium",
+  "sound": "tick",
+  "soundFamily": "commerce-finance"
+}

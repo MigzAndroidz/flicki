@@ -1,0 +1,26 @@
+{
+  "name": "bangus",
+  "pascal": "Bangus",
+  "category": "filipino",
+  "label": "Bangus",
+  "tags": [
+    "philippines",
+    "milkfish",
+    "fish",
+    "dagupan",
+    "seafood",
+    "ulam"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "fins"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Silver bangus milkfish glides with a tail flick",
+  "sound": "water",
+  "soundFamily": "filipino"
+}

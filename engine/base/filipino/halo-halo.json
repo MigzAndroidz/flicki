@@ -14,11 +14,10 @@
     "glass"
   ],
   "accentParts": [
-    "scoop"
+    "toppings"
   ],
   "fillableParts": [
-    "glass",
-    "scoop"
+    "glass"
   ],
   "motion": "Dessert glass jiggles with spoon and ube scoop",
   "sound": "water",

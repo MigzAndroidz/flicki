@@ -1,0 +1,25 @@
+{
+  "name": "pandesal",
+  "pascal": "Pandesal",
+  "category": "filipino",
+  "label": "Pandesal",
+  "tags": [
+    "philippines",
+    "bread",
+    "breakfast",
+    "bakery",
+    "merienda"
+  ],
+  "primaryParts": [
+    "rolls"
+  ],
+  "accentParts": [
+    "crumbs"
+  ],
+  "fillableParts": [
+    "rolls"
+  ],
+  "motion": "Warm morning pandesal rolls bounce softly",
+  "sound": "crumple",
+  "soundFamily": "filipino"
+}

@@ -83,5 +83,7 @@ export function getCategoryLabel(category: string): string {
   if (category === "dev-ai") return "Dev & AI";
   if (category === "weather-nature") return "Weather & Nature";
   if (category === "commerce-finance") return "Commerce & Finance";
+  if (category === "education") return "Education";
+  if (category === "health") return "Health";
   return "General UI";
 }

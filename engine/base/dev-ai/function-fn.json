@@ -1,0 +1,24 @@
+{
+  "name": "function-fn",
+  "pascal": "FunctionFn",
+  "category": "dev-ai",
+  "label": "Function",
+  "tags": [
+    "dev",
+    "lambda",
+    "serverless",
+    "math",
+    "code",
+    "fn"
+  ],
+  "primaryParts": [
+    "f-curve"
+  ],
+  "accentParts": [
+    "x-mark"
+  ],
+  "fillableParts": [],
+  "motion": "Serverless function clicks cleanly on invoke",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}

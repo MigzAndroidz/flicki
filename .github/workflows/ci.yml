@@ -28,7 +28,7 @@ jobs:
       - name: Validate base icons
         run: npm run validate
 
-      - name: Build 4,000 styled SVGs
+      - name: Build 40,000 styled SVGs
         run: npm run build:icons
 
       - name: Build flicki-react package

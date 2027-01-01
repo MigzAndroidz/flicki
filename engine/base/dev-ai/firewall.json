@@ -1,0 +1,26 @@
+{
+  "name": "firewall",
+  "pascal": "Firewall",
+  "category": "dev-ai",
+  "label": "Firewall",
+  "tags": [
+    "dev",
+    "security",
+    "network",
+    "waf",
+    "defense",
+    "block"
+  ],
+  "primaryParts": [
+    "wall"
+  ],
+  "accentParts": [
+    "shield"
+  ],
+  "fillableParts": [
+    "wall"
+  ],
+  "motion": "Network firewall locks tight against threats",
+  "sound": "lock",
+  "soundFamily": "dev-ai"
+}

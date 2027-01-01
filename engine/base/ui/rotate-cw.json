@@ -1,0 +1,24 @@
+{
+  "name": "rotate-cw",
+  "pascal": "RotateCw",
+  "category": "ui",
+  "label": "Rotate Clockwise",
+  "tags": [
+    "ui",
+    "turn",
+    "spin",
+    "orient",
+    "image",
+    "rotate"
+  ],
+  "primaryParts": [
+    "arc"
+  ],
+  "accentParts": [
+    "head"
+  ],
+  "fillableParts": [],
+  "motion": "Circular arrow spins cleanly clockwise",
+  "sound": "zip",
+  "soundFamily": "ui"
+}

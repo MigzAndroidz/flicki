@@ -1,0 +1,26 @@
+{
+  "name": "blood-drop",
+  "pascal": "BloodDrop",
+  "category": "health",
+  "label": "Blood Drop",
+  "tags": [
+    "health",
+    "donate",
+    "blood",
+    "medical",
+    "clinic",
+    "drop"
+  ],
+  "primaryParts": [
+    "drop"
+  ],
+  "accentParts": [
+    "cross"
+  ],
+  "fillableParts": [
+    "drop"
+  ],
+  "motion": "Medical blood droplet pulses softly",
+  "sound": "water",
+  "soundFamily": "health"
+}

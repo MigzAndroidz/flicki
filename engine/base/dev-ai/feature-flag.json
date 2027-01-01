@@ -1,0 +1,27 @@
+{
+  "name": "feature-flag",
+  "pascal": "FeatureFlag",
+  "category": "dev-ai",
+  "label": "Feature Flag",
+  "tags": [
+    "dev",
+    "toggle",
+    "experiment",
+    "rollout",
+    "ab-test",
+    "flags"
+  ],
+  "primaryParts": [
+    "track"
+  ],
+  "accentParts": [
+    "knob"
+  ],
+  "fillableParts": [
+    "track",
+    "knob"
+  ],
+  "motion": "Feature flag switch zips smoothly to enabled",
+  "sound": "zip",
+  "soundFamily": "dev-ai"
+}

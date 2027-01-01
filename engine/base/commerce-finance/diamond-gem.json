@@ -1,0 +1,26 @@
+{
+  "name": "diamond-gem",
+  "pascal": "DiamondGem",
+  "category": "commerce-finance",
+  "label": "Diamond Gem",
+  "tags": [
+    "commerce",
+    "luxury",
+    "premium",
+    "jewel",
+    "pro",
+    "gem"
+  ],
+  "primaryParts": [
+    "gem"
+  ],
+  "accentParts": [
+    "facets"
+  ],
+  "fillableParts": [
+    "gem"
+  ],
+  "motion": "Faceted diamond sparkles with a bright pulse",
+  "sound": "sparkle",
+  "soundFamily": "commerce-finance"
+}

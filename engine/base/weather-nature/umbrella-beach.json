@@ -1,0 +1,26 @@
+{
+  "name": "umbrella-beach",
+  "pascal": "UmbrellaBeach",
+  "category": "weather-nature",
+  "label": "Beach Umbrella",
+  "tags": [
+    "weather",
+    "summer",
+    "beach",
+    "sun",
+    "parasol",
+    "vacation"
+  ],
+  "primaryParts": [
+    "canopy"
+  ],
+  "accentParts": [
+    "pole"
+  ],
+  "fillableParts": [
+    "canopy"
+  ],
+  "motion": "Beach parasol tilts playfully in the sea breeze",
+  "sound": "whoosh",
+  "soundFamily": "weather-nature"
+}

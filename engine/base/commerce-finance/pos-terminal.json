@@ -1,0 +1,26 @@
+{
+  "name": "pos-terminal",
+  "pascal": "PosTerminal",
+  "category": "commerce-finance",
+  "label": "POS Terminal",
+  "tags": [
+    "commerce",
+    "tap",
+    "nfc",
+    "payment",
+    "card-reader",
+    "checkout"
+  ],
+  "primaryParts": [
+    "device"
+  ],
+  "accentParts": [
+    "waves"
+  ],
+  "fillableParts": [
+    "device"
+  ],
+  "motion": "Contactless POS reader pings on tap to pay",
+  "sound": "ping",
+  "soundFamily": "commerce-finance"
+}

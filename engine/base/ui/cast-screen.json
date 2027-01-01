@@ -1,0 +1,24 @@
+{
+  "name": "cast-screen",
+  "pascal": "CastScreen",
+  "category": "ui",
+  "label": "Cast Screen",
+  "tags": [
+    "ui",
+    "stream",
+    "tv",
+    "mirror",
+    "display",
+    "airplay"
+  ],
+  "primaryParts": [
+    "screen"
+  ],
+  "accentParts": [
+    "waves"
+  ],
+  "fillableParts": [],
+  "motion": "Cast signal waves ping outward to the display",
+  "sound": "ping",
+  "soundFamily": "ui"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "hail",
+  "pascal": "Hail",
+  "category": "weather-nature",
+  "label": "Hailstorm",
+  "tags": [
+    "weather",
+    "ice",
+    "storm",
+    "cloud",
+    "cold",
+    "forecast"
+  ],
+  "primaryParts": [
+    "cloud"
+  ],
+  "accentParts": [
+    "pellets"
+  ],
+  "fillableParts": [
+    "cloud"
+  ],
+  "motion": "Ice pellets patter sharply from the storm cloud",
+  "sound": "rain",
+  "soundFamily": "weather-nature"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "dependency-tree",
+  "pascal": "DependencyTree",
+  "category": "dev-ai",
+  "label": "Dependency Tree",
+  "tags": [
+    "dev",
+    "npm",
+    "packages",
+    "graph",
+    "tree",
+    "modules"
+  ],
+  "primaryParts": [
+    "nodes"
+  ],
+  "accentParts": [
+    "links"
+  ],
+  "fillableParts": [
+    "nodes"
+  ],
+  "motion": "Package dependency nodes pop into hierarchy",
+  "sound": "pop",
+  "soundFamily": "dev-ai"
+}

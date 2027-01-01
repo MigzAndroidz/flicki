@@ -1,0 +1,26 @@
+{
+  "name": "test-flask",
+  "pascal": "TestFlask",
+  "category": "dev-ai",
+  "label": "Test Suite",
+  "tags": [
+    "dev",
+    "testing",
+    "qa",
+    "lab",
+    "experiment",
+    "jest"
+  ],
+  "primaryParts": [
+    "flask"
+  ],
+  "accentParts": [
+    "bubbles"
+  ],
+  "fillableParts": [
+    "flask"
+  ],
+  "motion": "Lab test flask bubbles softly when specs pass",
+  "sound": "water",
+  "soundFamily": "dev-ai"
+}

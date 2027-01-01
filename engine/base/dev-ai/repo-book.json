@@ -1,0 +1,26 @@
+{
+  "name": "repo-book",
+  "pascal": "RepoBook",
+  "category": "dev-ai",
+  "label": "Repository",
+  "tags": [
+    "dev",
+    "github",
+    "repo",
+    "source",
+    "codebase",
+    "project"
+  ],
+  "primaryParts": [
+    "cover"
+  ],
+  "accentParts": [
+    "bookmark"
+  ],
+  "fillableParts": [
+    "cover"
+  ],
+  "motion": "Repository cover taps cleanly like a bound logbook",
+  "sound": "wood",
+  "soundFamily": "dev-ai"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "highlighter",
+  "pascal": "Highlighter",
+  "category": "education",
+  "label": "Highlighter",
+  "tags": [
+    "education",
+    "study",
+    "notes",
+    "marker",
+    "highlight",
+    "annotate"
+  ],
+  "primaryParts": [
+    "pen"
+  ],
+  "accentParts": [
+    "stroke"
+  ],
+  "fillableParts": [
+    "pen"
+  ],
+  "motion": "Study highlighter flicks across a key passage",
+  "sound": "flick",
+  "soundFamily": "education"
+}

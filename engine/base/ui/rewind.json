@@ -1,0 +1,27 @@
+{
+  "name": "rewind",
+  "pascal": "Rewind",
+  "category": "ui",
+  "label": "Rewind",
+  "tags": [
+    "ui",
+    "media",
+    "back",
+    "video",
+    "audio",
+    "seek"
+  ],
+  "primaryParts": [
+    "lead"
+  ],
+  "accentParts": [
+    "trail"
+  ],
+  "fillableParts": [
+    "lead",
+    "trail"
+  ],
+  "motion": "Rewind triangles zip swiftly to the left",
+  "sound": "whoosh",
+  "soundFamily": "ui"
+}

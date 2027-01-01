@@ -1,0 +1,26 @@
+{
+  "name": "columns-layout",
+  "pascal": "ColumnsLayout",
+  "category": "ui",
+  "label": "Columns Layout",
+  "tags": [
+    "ui",
+    "layout",
+    "grid",
+    "kanban",
+    "panes",
+    "columns"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "dividers"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Layout columns snap cleanly into alignment",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

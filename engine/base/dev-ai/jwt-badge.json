@@ -1,0 +1,26 @@
+{
+  "name": "jwt-badge",
+  "pascal": "JwtBadge",
+  "category": "dev-ai",
+  "label": "JWT Token",
+  "tags": [
+    "dev",
+    "auth",
+    "jwt",
+    "security",
+    "session",
+    "token"
+  ],
+  "primaryParts": [
+    "rays"
+  ],
+  "accentParts": [
+    "core"
+  ],
+  "fillableParts": [
+    "core"
+  ],
+  "motion": "Signed JWT starburst locks verified",
+  "sound": "lock",
+  "soundFamily": "dev-ai"
+}

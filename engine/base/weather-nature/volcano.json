@@ -1,0 +1,26 @@
+{
+  "name": "volcano",
+  "pascal": "Volcano",
+  "category": "weather-nature",
+  "label": "Volcano",
+  "tags": [
+    "nature",
+    "mountain",
+    "lava",
+    "eruption",
+    "geology",
+    "earth"
+  ],
+  "primaryParts": [
+    "mountain"
+  ],
+  "accentParts": [
+    "eruption"
+  ],
+  "fillableParts": [
+    "mountain"
+  ],
+  "motion": "Volcano rumbles softly with a rising plume",
+  "sound": "drum",
+  "soundFamily": "weather-nature"
+}

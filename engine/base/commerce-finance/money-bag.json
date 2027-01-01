@@ -1,0 +1,26 @@
+{
+  "name": "money-bag",
+  "pascal": "MoneyBag",
+  "category": "commerce-finance",
+  "label": "Money Bag",
+  "tags": [
+    "finance",
+    "wealth",
+    "savings",
+    "fund",
+    "sack",
+    "money"
+  ],
+  "primaryParts": [
+    "sack"
+  ],
+  "accentParts": [
+    "tie"
+  ],
+  "fillableParts": [
+    "sack"
+  ],
+  "motion": "Heavy money sack bounces with clinking coins",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

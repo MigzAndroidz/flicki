@@ -1,0 +1,26 @@
+{
+  "name": "git-tag",
+  "pascal": "GitTag",
+  "category": "dev-ai",
+  "label": "Git Release Tag",
+  "tags": [
+    "dev",
+    "git",
+    "release",
+    "version",
+    "semver",
+    "tag"
+  ],
+  "primaryParts": [
+    "tag"
+  ],
+  "accentParts": [
+    "dot"
+  ],
+  "fillableParts": [
+    "tag"
+  ],
+  "motion": "Release version tag snaps onto the commit",
+  "sound": "snap",
+  "soundFamily": "dev-ai"
+}

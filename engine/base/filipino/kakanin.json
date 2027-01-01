@@ -1,0 +1,26 @@
+{
+  "name": "kakanin",
+  "pascal": "Kakanin",
+  "category": "filipino",
+  "label": "Kakanin",
+  "tags": [
+    "philippines",
+    "merienda",
+    "ricecake",
+    "puto",
+    "suman",
+    "dessert"
+  ],
+  "primaryParts": [
+    "diamonds"
+  ],
+  "accentParts": [
+    "leaf"
+  ],
+  "fillableParts": [
+    "diamonds"
+  ],
+  "motion": "Diamond cut kakanin pieces spring neatly into place",
+  "sound": "pop",
+  "soundFamily": "filipino"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "plug-connect",
+  "pascal": "PlugConnect",
+  "category": "dev-ai",
+  "label": "Plugin Connect",
+  "tags": [
+    "dev",
+    "plugin",
+    "integration",
+    "mcp",
+    "connector",
+    "plug"
+  ],
+  "primaryParts": [
+    "plug"
+  ],
+  "accentParts": [
+    "prongs"
+  ],
+  "fillableParts": [
+    "plug"
+  ],
+  "motion": "Connector plug snaps crisply into the socket",
+  "sound": "snap",
+  "soundFamily": "dev-ai"
+}

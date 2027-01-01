@@ -1,0 +1,26 @@
+{
+  "name": "code-diff",
+  "pascal": "CodeDiff",
+  "category": "dev-ai",
+  "label": "Code Diff",
+  "tags": [
+    "dev",
+    "git",
+    "diff",
+    "patch",
+    "review",
+    "changes"
+  ],
+  "primaryParts": [
+    "file"
+  ],
+  "accentParts": [
+    "marks"
+  ],
+  "fillableParts": [
+    "file"
+  ],
+  "motion": "Code diff markers snap crisply into view",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}

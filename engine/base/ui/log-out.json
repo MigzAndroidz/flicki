@@ -1,0 +1,24 @@
+{
+  "name": "log-out",
+  "pascal": "LogOut",
+  "category": "ui",
+  "label": "Log Out",
+  "tags": [
+    "ui",
+    "signout",
+    "exit",
+    "leave",
+    "auth",
+    "session"
+  ],
+  "primaryParts": [
+    "door"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [],
+  "motion": "Sign out arrow slides briskly out the door",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

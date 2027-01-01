@@ -1,0 +1,26 @@
+{
+  "name": "cursor-pointer",
+  "pascal": "CursorPointer",
+  "category": "dev-ai",
+  "label": "Cursor Pointer",
+  "tags": [
+    "dev",
+    "mouse",
+    "click",
+    "select",
+    "pointer",
+    "ide"
+  ],
+  "primaryParts": [
+    "arrow"
+  ],
+  "accentParts": [
+    "spark"
+  ],
+  "fillableParts": [
+    "arrow"
+  ],
+  "motion": "Pointer cursor flicks on click",
+  "sound": "flick",
+  "soundFamily": "dev-ai"
+}

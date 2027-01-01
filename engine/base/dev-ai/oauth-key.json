@@ -1,0 +1,26 @@
+{
+  "name": "oauth-key",
+  "pascal": "OauthKey",
+  "category": "dev-ai",
+  "label": "OAuth Key",
+  "tags": [
+    "dev",
+    "oauth",
+    "sso",
+    "login",
+    "security",
+    "key"
+  ],
+  "primaryParts": [
+    "ring"
+  ],
+  "accentParts": [
+    "teeth"
+  ],
+  "fillableParts": [
+    "ring"
+  ],
+  "motion": "OAuth security key turns with a crisp latch",
+  "sound": "lock",
+  "soundFamily": "dev-ai"
+}

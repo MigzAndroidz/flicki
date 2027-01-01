@@ -1,0 +1,26 @@
+{
+  "name": "save-disk",
+  "pascal": "SaveDisk",
+  "category": "ui",
+  "label": "Save Disk",
+  "tags": [
+    "ui",
+    "save",
+    "floppy",
+    "disk",
+    "store",
+    "persist"
+  ],
+  "primaryParts": [
+    "disk"
+  ],
+  "accentParts": [
+    "shutter"
+  ],
+  "fillableParts": [
+    "disk"
+  ],
+  "motion": "Save diskette snaps cleanly into storage",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

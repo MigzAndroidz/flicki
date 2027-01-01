@@ -116,7 +116,7 @@ function cmdBuild(): void {
 
   const manifest = {
     library: "Flicki",
-    version: "0.4.0",
+    version: "0.5.0",
     counts,
     roadmap: calculateIconCount(2500),
     styles: STYLES.map((s) => ({ name: s, description: STYLE_DESCRIPTIONS[s] })),

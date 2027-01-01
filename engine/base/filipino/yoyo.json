@@ -1,0 +1,26 @@
+{
+  "name": "yoyo",
+  "pascal": "Yoyo",
+  "category": "filipino",
+  "label": "Yoyo",
+  "tags": [
+    "philippines",
+    "toy",
+    "classic",
+    "game",
+    "play",
+    "spin"
+  ],
+  "primaryParts": [
+    "spool"
+  ],
+  "accentParts": [
+    "string"
+  ],
+  "fillableParts": [
+    "spool"
+  ],
+  "motion": "Classic wooden yoyo spins briskly on its string",
+  "sound": "zip",
+  "soundFamily": "filipino"
+}

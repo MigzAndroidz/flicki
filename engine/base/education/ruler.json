@@ -1,0 +1,26 @@
+{
+  "name": "ruler",
+  "pascal": "Ruler",
+  "category": "education",
+  "label": "Ruler",
+  "tags": [
+    "education",
+    "measure",
+    "geometry",
+    "scale",
+    "math",
+    "tool"
+  ],
+  "primaryParts": [
+    "bar"
+  ],
+  "accentParts": [
+    "ticks"
+  ],
+  "fillableParts": [
+    "bar"
+  ],
+  "motion": "Straightedge ruler ticks neatly across measurements",
+  "sound": "tick",
+  "soundFamily": "education"
+}

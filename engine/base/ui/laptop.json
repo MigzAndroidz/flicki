@@ -1,0 +1,26 @@
+{
+  "name": "laptop",
+  "pascal": "Laptop",
+  "category": "ui",
+  "label": "Laptop",
+  "tags": [
+    "ui",
+    "computer",
+    "macbook",
+    "device",
+    "work",
+    "screen"
+  ],
+  "primaryParts": [
+    "screen"
+  ],
+  "accentParts": [
+    "base"
+  ],
+  "fillableParts": [
+    "screen"
+  ],
+  "motion": "Laptop display wakes cleanly",
+  "sound": "keyclick",
+  "soundFamily": "ui"
+}

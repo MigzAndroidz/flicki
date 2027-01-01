@@ -1,0 +1,26 @@
+{
+  "name": "butterfly",
+  "pascal": "Butterfly",
+  "category": "weather-nature",
+  "label": "Butterfly",
+  "tags": [
+    "nature",
+    "insect",
+    "spring",
+    "wings",
+    "garden",
+    "wildlife"
+  ],
+  "primaryParts": [
+    "wings"
+  ],
+  "accentParts": [
+    "body"
+  ],
+  "fillableParts": [
+    "wings"
+  ],
+  "motion": "Butterfly wings flutter delicately",
+  "sound": "chirp",
+  "soundFamily": "weather-nature"
+}

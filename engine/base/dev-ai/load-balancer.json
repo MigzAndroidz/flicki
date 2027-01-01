@@ -1,0 +1,26 @@
+{
+  "name": "load-balancer",
+  "pascal": "LoadBalancer",
+  "category": "dev-ai",
+  "label": "Load Balancer",
+  "tags": [
+    "dev",
+    "infra",
+    "traffic",
+    "scale",
+    "cloud",
+    "proxy"
+  ],
+  "primaryParts": [
+    "routes"
+  ],
+  "accentParts": [
+    "nodes"
+  ],
+  "fillableParts": [
+    "nodes"
+  ],
+  "motion": "Traffic splits evenly across backend nodes",
+  "sound": "swoosh",
+  "soundFamily": "dev-ai"
+}

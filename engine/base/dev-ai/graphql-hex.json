@@ -1,0 +1,26 @@
+{
+  "name": "graphql-hex",
+  "pascal": "GraphqlHex",
+  "category": "dev-ai",
+  "label": "GraphQL Schema",
+  "tags": [
+    "dev",
+    "graphql",
+    "api",
+    "query",
+    "schema",
+    "graph"
+  ],
+  "primaryParts": [
+    "hex"
+  ],
+  "accentParts": [
+    "nodes"
+  ],
+  "fillableParts": [
+    "hex"
+  ],
+  "motion": "GraphQL query nodes ping across the hexagon",
+  "sound": "ping",
+  "soundFamily": "dev-ai"
+}

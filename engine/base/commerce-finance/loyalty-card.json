@@ -1,0 +1,26 @@
+{
+  "name": "loyalty-card",
+  "pascal": "LoyaltyCard",
+  "category": "commerce-finance",
+  "label": "Loyalty Card",
+  "tags": [
+    "commerce",
+    "rewards",
+    "member",
+    "points",
+    "card",
+    "perks"
+  ],
+  "primaryParts": [
+    "card"
+  ],
+  "accentParts": [
+    "star"
+  ],
+  "fillableParts": [
+    "card"
+  ],
+  "motion": "Rewards card snaps neatly into focus",
+  "sound": "snap",
+  "soundFamily": "commerce-finance"
+}

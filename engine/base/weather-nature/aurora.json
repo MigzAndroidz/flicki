@@ -1,0 +1,24 @@
+{
+  "name": "aurora",
+  "pascal": "Aurora",
+  "category": "weather-nature",
+  "label": "Aurora",
+  "tags": [
+    "weather",
+    "sky",
+    "night",
+    "northern-lights",
+    "stars",
+    "nature"
+  ],
+  "primaryParts": [
+    "ribbons"
+  ],
+  "accentParts": [
+    "stars"
+  ],
+  "fillableParts": [],
+  "motion": "Aurora curtains shimmer gracefully across the night sky",
+  "sound": "sparkle",
+  "soundFamily": "weather-nature"
+}

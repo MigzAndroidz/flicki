@@ -1,0 +1,26 @@
+{
+  "name": "git-stash",
+  "pascal": "GitStash",
+  "category": "dev-ai",
+  "label": "Git Stash",
+  "tags": [
+    "dev",
+    "git",
+    "stash",
+    "shelve",
+    "save",
+    "vcs"
+  ],
+  "primaryParts": [
+    "tray"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [
+    "tray"
+  ],
+  "motion": "Changes snap neatly down into the git stash",
+  "sound": "snap",
+  "soundFamily": "dev-ai"
+}

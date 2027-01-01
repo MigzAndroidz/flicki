@@ -1,0 +1,24 @@
+{
+  "name": "align-center",
+  "pascal": "AlignCenter",
+  "category": "ui",
+  "label": "Align Center",
+  "tags": [
+    "ui",
+    "text",
+    "editor",
+    "format",
+    "center",
+    "typography"
+  ],
+  "primaryParts": [
+    "lines"
+  ],
+  "accentParts": [
+    "short"
+  ],
+  "fillableParts": [],
+  "motion": "Centered text lines snap neatly into balance",
+  "sound": "tick",
+  "soundFamily": "ui"
+}

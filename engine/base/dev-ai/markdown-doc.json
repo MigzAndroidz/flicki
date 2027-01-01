@@ -1,0 +1,26 @@
+{
+  "name": "markdown-doc",
+  "pascal": "MarkdownDoc",
+  "category": "dev-ai",
+  "label": "Markdown Doc",
+  "tags": [
+    "dev",
+    "markdown",
+    "readme",
+    "docs",
+    "write",
+    "md"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "glyph"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Markdown document rustles open cleanly",
+  "sound": "crumple",
+  "soundFamily": "dev-ai"
+}

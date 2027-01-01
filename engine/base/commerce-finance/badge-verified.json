@@ -1,0 +1,26 @@
+{
+  "name": "badge-verified",
+  "pascal": "BadgeVerified",
+  "category": "commerce-finance",
+  "label": "Verified Badge",
+  "tags": [
+    "commerce",
+    "trust",
+    "verified",
+    "seal",
+    "authentic",
+    "check"
+  ],
+  "primaryParts": [
+    "seal"
+  ],
+  "accentParts": [
+    "check"
+  ],
+  "fillableParts": [
+    "seal"
+  ],
+  "motion": "Verified merchant seal pops with a chime",
+  "sound": "chime",
+  "soundFamily": "commerce-finance"
+}

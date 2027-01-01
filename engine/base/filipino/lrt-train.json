@@ -1,0 +1,27 @@
+{
+  "name": "lrt-train",
+  "pascal": "LrtTrain",
+  "category": "filipino",
+  "label": "LRT Train",
+  "tags": [
+    "philippines",
+    "lrt",
+    "mrt",
+    "manila",
+    "commute",
+    "rail",
+    "train"
+  ],
+  "primaryParts": [
+    "train"
+  ],
+  "accentParts": [
+    "tracks"
+  ],
+  "fillableParts": [
+    "train"
+  ],
+  "motion": "Elevated commuter train glides along the viaduct",
+  "sound": "whoosh",
+  "soundFamily": "filipino"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "medicine-bottle",
+  "pascal": "MedicineBottle",
+  "category": "health",
+  "label": "Medicine Bottle",
+  "tags": [
+    "health",
+    "pharmacy",
+    "prescription",
+    "rx",
+    "pills",
+    "medicine"
+  ],
+  "primaryParts": [
+    "bottle"
+  ],
+  "accentParts": [
+    "cap"
+  ],
+  "fillableParts": [
+    "bottle"
+  ],
+  "motion": "Prescription bottle shakes with rattling tablets",
+  "sound": "pop",
+  "soundFamily": "health"
+}

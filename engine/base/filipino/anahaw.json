@@ -1,0 +1,26 @@
+{
+  "name": "anahaw",
+  "pascal": "Anahaw",
+  "category": "filipino",
+  "label": "Anahaw Leaf",
+  "tags": [
+    "philippines",
+    "leaf",
+    "fan",
+    "palm",
+    "national",
+    "nature"
+  ],
+  "primaryParts": [
+    "fan"
+  ],
+  "accentParts": [
+    "stem"
+  ],
+  "fillableParts": [
+    "fan"
+  ],
+  "motion": "Anahaw palm fan waves gently in the breeze",
+  "sound": "whoosh",
+  "soundFamily": "filipino"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "lightbulb",
+  "pascal": "Lightbulb",
+  "category": "ui",
+  "label": "Lightbulb",
+  "tags": [
+    "ui",
+    "idea",
+    "tip",
+    "spark",
+    "bright",
+    "creative"
+  ],
+  "primaryParts": [
+    "bulb"
+  ],
+  "accentParts": [
+    "base"
+  ],
+  "fillableParts": [
+    "bulb"
+  ],
+  "motion": "Idea lightbulb glows bright with a sparkle",
+  "sound": "sparkle",
+  "soundFamily": "ui"
+}

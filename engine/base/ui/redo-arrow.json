@@ -1,0 +1,24 @@
+{
+  "name": "redo-arrow",
+  "pascal": "RedoArrow",
+  "category": "ui",
+  "label": "Redo Arrow",
+  "tags": [
+    "ui",
+    "history",
+    "forward",
+    "editor",
+    "action",
+    "redo"
+  ],
+  "primaryParts": [
+    "arc"
+  ],
+  "accentParts": [
+    "head"
+  ],
+  "fillableParts": [],
+  "motion": "Redo arrow flicks clockwise to restore",
+  "sound": "flick",
+  "soundFamily": "ui"
+}

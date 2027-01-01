@@ -1,0 +1,24 @@
+{
+  "name": "fingerprint",
+  "pascal": "Fingerprint",
+  "category": "ui",
+  "label": "Fingerprint",
+  "tags": [
+    "ui",
+    "biometric",
+    "security",
+    "auth",
+    "touchid",
+    "identity"
+  ],
+  "primaryParts": [
+    "outer"
+  ],
+  "accentParts": [
+    "inner"
+  ],
+  "fillableParts": [],
+  "motion": "Biometric fingerprint ridges pulse on verification",
+  "sound": "lock",
+  "soundFamily": "ui"
+}

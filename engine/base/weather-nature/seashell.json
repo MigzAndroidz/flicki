@@ -1,0 +1,26 @@
+{
+  "name": "seashell",
+  "pascal": "Seashell",
+  "category": "weather-nature",
+  "label": "Seashell",
+  "tags": [
+    "nature",
+    "beach",
+    "ocean",
+    "shell",
+    "summer",
+    "coast"
+  ],
+  "primaryParts": [
+    "shell"
+  ],
+  "accentParts": [
+    "ridges"
+  ],
+  "fillableParts": [
+    "shell"
+  ],
+  "motion": "Scallop seashell rocks gently on the shore",
+  "sound": "water",
+  "soundFamily": "weather-nature"
+}

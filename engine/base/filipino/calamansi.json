@@ -1,0 +1,26 @@
+{
+  "name": "calamansi",
+  "pascal": "Calamansi",
+  "category": "filipino",
+  "label": "Calamansi",
+  "tags": [
+    "philippines",
+    "citrus",
+    "lime",
+    "fruit",
+    "juice",
+    "food"
+  ],
+  "primaryParts": [
+    "fruit"
+  ],
+  "accentParts": [
+    "leaf"
+  ],
+  "fillableParts": [
+    "fruit"
+  ],
+  "motion": "Fresh calamansi half twists with a citrus splash",
+  "sound": "water",
+  "soundFamily": "filipino"
+}

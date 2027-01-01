@@ -1,0 +1,27 @@
+{
+  "name": "brain",
+  "pascal": "Brain",
+  "category": "health",
+  "label": "Brain",
+  "tags": [
+    "health",
+    "mind",
+    "mental",
+    "neurology",
+    "cognition",
+    "think"
+  ],
+  "primaryParts": [
+    "left-lobe"
+  ],
+  "accentParts": [
+    "right-lobe"
+  ],
+  "fillableParts": [
+    "left-lobe",
+    "right-lobe"
+  ],
+  "motion": "Brain hemispheres shimmer with neural activity",
+  "sound": "sparkle",
+  "soundFamily": "health"
+}

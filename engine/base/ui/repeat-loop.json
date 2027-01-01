@@ -1,0 +1,24 @@
+{
+  "name": "repeat-loop",
+  "pascal": "RepeatLoop",
+  "category": "ui",
+  "label": "Repeat Loop",
+  "tags": [
+    "ui",
+    "media",
+    "cycle",
+    "loop",
+    "replay",
+    "sync"
+  ],
+  "primaryParts": [
+    "top-arc"
+  ],
+  "accentParts": [
+    "bot-arc"
+  ],
+  "fillableParts": [],
+  "motion": "Repeat loop arrows zip smoothly around",
+  "sound": "zip",
+  "soundFamily": "ui"
+}

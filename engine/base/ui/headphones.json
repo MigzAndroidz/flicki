@@ -1,0 +1,26 @@
+{
+  "name": "headphones",
+  "pascal": "Headphones",
+  "category": "ui",
+  "label": "Headphones",
+  "tags": [
+    "ui",
+    "audio",
+    "music",
+    "listen",
+    "podcast",
+    "sound"
+  ],
+  "primaryParts": [
+    "band"
+  ],
+  "accentParts": [
+    "cups"
+  ],
+  "fillableParts": [
+    "cups"
+  ],
+  "motion": "Headphone cups pulse softly to the beat",
+  "sound": "pop",
+  "soundFamily": "ui"
+}

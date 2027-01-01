@@ -1,0 +1,26 @@
+{
+  "name": "command-palette",
+  "pascal": "CommandPalette",
+  "category": "ui",
+  "label": "Command Palette",
+  "tags": [
+    "ui",
+    "search",
+    "shortcut",
+    "modal",
+    "spotlight",
+    "cmdk"
+  ],
+  "primaryParts": [
+    "window"
+  ],
+  "accentParts": [
+    "prompt"
+  ],
+  "fillableParts": [
+    "window"
+  ],
+  "motion": "Command palette modal pops open cleanly",
+  "sound": "keyclick",
+  "soundFamily": "ui"
+}

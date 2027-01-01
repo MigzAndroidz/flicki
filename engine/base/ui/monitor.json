@@ -1,0 +1,26 @@
+{
+  "name": "monitor",
+  "pascal": "Monitor",
+  "category": "ui",
+  "label": "Monitor",
+  "tags": [
+    "ui",
+    "desktop",
+    "display",
+    "screen",
+    "computer",
+    "workspace"
+  ],
+  "primaryParts": [
+    "screen"
+  ],
+  "accentParts": [
+    "stand"
+  ],
+  "fillableParts": [
+    "screen"
+  ],
+  "motion": "Desktop monitor snaps crisply into focus",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

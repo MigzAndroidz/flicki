@@ -1,0 +1,26 @@
+{
+  "name": "cash-register",
+  "pascal": "CashRegister",
+  "category": "commerce-finance",
+  "label": "Cash Register",
+  "tags": [
+    "commerce",
+    "pos",
+    "checkout",
+    "till",
+    "store",
+    "sale"
+  ],
+  "primaryParts": [
+    "register"
+  ],
+  "accentParts": [
+    "display"
+  ],
+  "fillableParts": [
+    "register"
+  ],
+  "motion": "Cash register drawer pops with a bright coin clink",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

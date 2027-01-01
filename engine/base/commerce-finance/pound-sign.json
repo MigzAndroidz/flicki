@@ -1,0 +1,24 @@
+{
+  "name": "pound-sign",
+  "pascal": "PoundSign",
+  "category": "commerce-finance",
+  "label": "Pound Sign",
+  "tags": [
+    "finance",
+    "currency",
+    "gbp",
+    "sterling",
+    "money",
+    "price"
+  ],
+  "primaryParts": [
+    "stem"
+  ],
+  "accentParts": [
+    "bar"
+  ],
+  "fillableParts": [],
+  "motion": "Sterling pound symbol rings cleanly",
+  "sound": "coin",
+  "soundFamily": "commerce-finance"
+}

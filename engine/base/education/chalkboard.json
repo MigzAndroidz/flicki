@@ -1,0 +1,26 @@
+{
+  "name": "chalkboard",
+  "pascal": "Chalkboard",
+  "category": "education",
+  "label": "Chalkboard",
+  "tags": [
+    "education",
+    "classroom",
+    "teacher",
+    "lecture",
+    "lesson",
+    "board"
+  ],
+  "primaryParts": [
+    "board"
+  ],
+  "accentParts": [
+    "writing"
+  ],
+  "fillableParts": [
+    "board"
+  ],
+  "motion": "Classroom chalkboard taps neatly on the frame",
+  "sound": "wood",
+  "soundFamily": "education"
+}

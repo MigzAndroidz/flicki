@@ -1,0 +1,26 @@
+{
+  "name": "sdk-cube",
+  "pascal": "SdkCube",
+  "category": "dev-ai",
+  "label": "SDK Package",
+  "tags": [
+    "dev",
+    "sdk",
+    "library",
+    "module",
+    "cube",
+    "3d"
+  ],
+  "primaryParts": [
+    "cube"
+  ],
+  "accentParts": [
+    "seams"
+  ],
+  "fillableParts": [
+    "cube"
+  ],
+  "motion": "Isometric SDK cube pops into place",
+  "sound": "pop",
+  "soundFamily": "dev-ai"
+}

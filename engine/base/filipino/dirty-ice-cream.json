@@ -1,0 +1,27 @@
+{
+  "name": "dirty-ice-cream",
+  "pascal": "DirtyIceCream",
+  "category": "filipino",
+  "label": "Sorbetes Cone",
+  "tags": [
+    "philippines",
+    "sorbetes",
+    "icecream",
+    "merienda",
+    "sweet",
+    "summer"
+  ],
+  "primaryParts": [
+    "cone"
+  ],
+  "accentParts": [
+    "scoop"
+  ],
+  "fillableParts": [
+    "cone",
+    "scoop"
+  ],
+  "motion": "Sorbetes ice cream cone pops up cheerfully",
+  "sound": "pop",
+  "soundFamily": "filipino"
+}

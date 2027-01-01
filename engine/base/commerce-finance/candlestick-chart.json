@@ -1,0 +1,26 @@
+{
+  "name": "candlestick-chart",
+  "pascal": "CandlestickChart",
+  "category": "commerce-finance",
+  "label": "Candlestick Chart",
+  "tags": [
+    "finance",
+    "trading",
+    "stocks",
+    "crypto",
+    "chart",
+    "market"
+  ],
+  "primaryParts": [
+    "candles"
+  ],
+  "accentParts": [
+    "wicks"
+  ],
+  "fillableParts": [
+    "candles"
+  ],
+  "motion": "Trading candlesticks tick upward on market open",
+  "sound": "tick",
+  "soundFamily": "commerce-finance"
+}

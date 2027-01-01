@@ -1,0 +1,26 @@
+{
+  "name": "graduation-cap",
+  "pascal": "GraduationCap",
+  "category": "education",
+  "label": "Graduation Cap",
+  "tags": [
+    "education",
+    "graduate",
+    "university",
+    "college",
+    "degree",
+    "scholar"
+  ],
+  "primaryParts": [
+    "cap"
+  ],
+  "accentParts": [
+    "tassel"
+  ],
+  "fillableParts": [
+    "cap"
+  ],
+  "motion": "Graduation mortarboard lifts upward with a chime",
+  "sound": "chime",
+  "soundFamily": "education"
+}

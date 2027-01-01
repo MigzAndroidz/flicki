@@ -1,0 +1,27 @@
+{
+  "name": "drag-handle",
+  "pascal": "DragHandle",
+  "category": "ui",
+  "label": "Drag Handle",
+  "tags": [
+    "ui",
+    "grip",
+    "reorder",
+    "sortable",
+    "move",
+    "dots"
+  ],
+  "primaryParts": [
+    "left-dots"
+  ],
+  "accentParts": [
+    "right-dots"
+  ],
+  "fillableParts": [
+    "left-dots",
+    "right-dots"
+  ],
+  "motion": "Six dot drag grip flicks ready to reorder",
+  "sound": "flick",
+  "soundFamily": "ui"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "candy-jar",
+  "pascal": "CandyJar",
+  "category": "filipino",
+  "label": "Sari Sari Jar",
+  "tags": [
+    "philippines",
+    "garapon",
+    "sari-sari",
+    "candy",
+    "store",
+    "jar"
+  ],
+  "primaryParts": [
+    "jar"
+  ],
+  "accentParts": [
+    "candies"
+  ],
+  "fillableParts": [
+    "jar"
+  ],
+  "motion": "Glass garapon candy jar shakes with rattling sweets",
+  "sound": "pop",
+  "soundFamily": "filipino"
+}

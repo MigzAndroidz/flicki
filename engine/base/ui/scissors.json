@@ -1,0 +1,26 @@
+{
+  "name": "scissors",
+  "pascal": "Scissors",
+  "category": "ui",
+  "label": "Scissors",
+  "tags": [
+    "ui",
+    "cut",
+    "edit",
+    "trim",
+    "clip",
+    "craft"
+  ],
+  "primaryParts": [
+    "rings"
+  ],
+  "accentParts": [
+    "blades"
+  ],
+  "fillableParts": [
+    "rings"
+  ],
+  "motion": "Scissors blades snip briskly together",
+  "sound": "snap",
+  "soundFamily": "ui"
+}

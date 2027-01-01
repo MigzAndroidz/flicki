@@ -1,0 +1,27 @@
+{
+  "name": "microservice",
+  "pascal": "Microservice",
+  "category": "dev-ai",
+  "label": "Microservice",
+  "tags": [
+    "dev",
+    "architecture",
+    "pods",
+    "services",
+    "cloud",
+    "modular"
+  ],
+  "primaryParts": [
+    "pod-a"
+  ],
+  "accentParts": [
+    "pod-b"
+  ],
+  "fillableParts": [
+    "pod-a",
+    "pod-b"
+  ],
+  "motion": "Modular service pods pop neatly together",
+  "sound": "pop",
+  "soundFamily": "dev-ai"
+}

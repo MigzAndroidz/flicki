@@ -1,0 +1,26 @@
+{
+  "name": "printer",
+  "pascal": "Printer",
+  "category": "ui",
+  "label": "Printer",
+  "tags": [
+    "ui",
+    "print",
+    "paper",
+    "document",
+    "office",
+    "hardware"
+  ],
+  "primaryParts": [
+    "body"
+  ],
+  "accentParts": [
+    "paper"
+  ],
+  "fillableParts": [
+    "body"
+  ],
+  "motion": "Fresh printed sheet slides out cleanly",
+  "sound": "crumple",
+  "soundFamily": "ui"
+}

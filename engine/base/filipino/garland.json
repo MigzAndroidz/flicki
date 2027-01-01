@@ -1,0 +1,26 @@
+{
+  "name": "garland",
+  "pascal": "Garland",
+  "category": "filipino",
+  "label": "Sampaguita Garland",
+  "tags": [
+    "philippines",
+    "sampaguita",
+    "lei",
+    "welcome",
+    "flower",
+    "tradition"
+  ],
+  "primaryParts": [
+    "lei"
+  ],
+  "accentParts": [
+    "tassel"
+  ],
+  "fillableParts": [
+    "lei"
+  ],
+  "motion": "Sampaguita welcome garland sways softly",
+  "sound": "chime",
+  "soundFamily": "filipino"
+}

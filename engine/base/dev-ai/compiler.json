@@ -1,0 +1,26 @@
+{
+  "name": "compiler",
+  "pascal": "Compiler",
+  "category": "dev-ai",
+  "label": "Compiler",
+  "tags": [
+    "dev",
+    "build",
+    "transpile",
+    "codegen",
+    "engine",
+    "compile"
+  ],
+  "primaryParts": [
+    "brackets"
+  ],
+  "accentParts": [
+    "core"
+  ],
+  "fillableParts": [
+    "core"
+  ],
+  "motion": "Compiler core spins steadily while building",
+  "sound": "tick",
+  "soundFamily": "dev-ai"
+}

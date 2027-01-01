@@ -1,0 +1,26 @@
+{
+  "name": "crescent-stars",
+  "pascal": "CrescentStars",
+  "category": "weather-nature",
+  "label": "Night Sky",
+  "tags": [
+    "weather",
+    "moon",
+    "stars",
+    "night",
+    "sleep",
+    "dark-mode"
+  ],
+  "primaryParts": [
+    "moon"
+  ],
+  "accentParts": [
+    "stars"
+  ],
+  "fillableParts": [
+    "moon"
+  ],
+  "motion": "Crescent moon and night stars twinkle softly",
+  "sound": "sparkle",
+  "soundFamily": "weather-nature"
+}

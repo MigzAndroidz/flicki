@@ -1,0 +1,26 @@
+{
+  "name": "iv-drip",
+  "pascal": "IvDrip",
+  "category": "health",
+  "label": "IV Drip",
+  "tags": [
+    "health",
+    "hospital",
+    "saline",
+    "infusion",
+    "medical",
+    "care"
+  ],
+  "primaryParts": [
+    "bag"
+  ],
+  "accentParts": [
+    "tube"
+  ],
+  "fillableParts": [
+    "bag"
+  ],
+  "motion": "Saline IV bag drips steadily",
+  "sound": "water",
+  "soundFamily": "health"
+}

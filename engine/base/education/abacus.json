@@ -1,0 +1,26 @@
+{
+  "name": "abacus",
+  "pascal": "Abacus",
+  "category": "education",
+  "label": "Abacus",
+  "tags": [
+    "education",
+    "math",
+    "counting",
+    "school",
+    "numbers",
+    "learn"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "beads"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Wooden abacus beads slide across the rods",
+  "sound": "wood",
+  "soundFamily": "education"
+}

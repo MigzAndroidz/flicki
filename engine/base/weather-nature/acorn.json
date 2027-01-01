@@ -1,0 +1,27 @@
+{
+  "name": "acorn",
+  "pascal": "Acorn",
+  "category": "weather-nature",
+  "label": "Acorn",
+  "tags": [
+    "nature",
+    "autumn",
+    "oak",
+    "forest",
+    "nut",
+    "fall"
+  ],
+  "primaryParts": [
+    "nut"
+  ],
+  "accentParts": [
+    "cap"
+  ],
+  "fillableParts": [
+    "nut",
+    "cap"
+  ],
+  "motion": "Oak acorn taps softly on the forest floor",
+  "sound": "wood",
+  "soundFamily": "weather-nature"
+}

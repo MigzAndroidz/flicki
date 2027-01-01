@@ -1,0 +1,26 @@
+{
+  "name": "sipa",
+  "pascal": "Sipa",
+  "category": "filipino",
+  "label": "Sipa",
+  "tags": [
+    "philippines",
+    "larong-pinoy",
+    "game",
+    "sport",
+    "shuttle",
+    "kick"
+  ],
+  "primaryParts": [
+    "washer"
+  ],
+  "accentParts": [
+    "ribbons"
+  ],
+  "fillableParts": [
+    "washer"
+  ],
+  "motion": "Sipa shuttle bounces upward off a quick kick",
+  "sound": "flick",
+  "soundFamily": "filipino"
+}

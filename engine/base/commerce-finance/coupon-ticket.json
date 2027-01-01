@@ -1,0 +1,26 @@
+{
+  "name": "coupon-ticket",
+  "pascal": "CouponTicket",
+  "category": "commerce-finance",
+  "label": "Coupon Ticket",
+  "tags": [
+    "commerce",
+    "discount",
+    "voucher",
+    "promo",
+    "deal",
+    "ticket"
+  ],
+  "primaryParts": [
+    "ticket"
+  ],
+  "accentParts": [
+    "perforation"
+  ],
+  "fillableParts": [
+    "ticket"
+  ],
+  "motion": "Promo voucher tilts briskly like a torn coupon",
+  "sound": "crumple",
+  "soundFamily": "commerce-finance"
+}

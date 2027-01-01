@@ -1,0 +1,26 @@
+{
+  "name": "inbox-tray",
+  "pascal": "InboxTray",
+  "category": "ui",
+  "label": "Inbox Tray",
+  "tags": [
+    "ui",
+    "mail",
+    "messages",
+    "incoming",
+    "tray",
+    "receive"
+  ],
+  "primaryParts": [
+    "tray"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [
+    "tray"
+  ],
+  "motion": "Incoming message drops into the inbox tray",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

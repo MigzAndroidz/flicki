@@ -1,0 +1,26 @@
+{
+  "name": "school-building",
+  "pascal": "SchoolBuilding",
+  "category": "education",
+  "label": "School Building",
+  "tags": [
+    "education",
+    "school",
+    "academy",
+    "campus",
+    "building",
+    "bell"
+  ],
+  "primaryParts": [
+    "building"
+  ],
+  "accentParts": [
+    "bell"
+  ],
+  "fillableParts": [
+    "building"
+  ],
+  "motion": "Schoolhouse bell rings for the start of class",
+  "sound": "bell",
+  "soundFamily": "education"
+}

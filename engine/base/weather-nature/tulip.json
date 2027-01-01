@@ -1,0 +1,26 @@
+{
+  "name": "tulip",
+  "pascal": "Tulip",
+  "category": "weather-nature",
+  "label": "Tulip",
+  "tags": [
+    "nature",
+    "flower",
+    "spring",
+    "bloom",
+    "garden",
+    "botanical"
+  ],
+  "primaryParts": [
+    "blossom"
+  ],
+  "accentParts": [
+    "stem"
+  ],
+  "fillableParts": [
+    "blossom"
+  ],
+  "motion": "Spring tulip blossom sways on its slender stem",
+  "sound": "chirp",
+  "soundFamily": "weather-nature"
+}

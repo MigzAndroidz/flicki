@@ -1,0 +1,26 @@
+{
+  "name": "env-vars",
+  "pascal": "EnvVars",
+  "category": "dev-ai",
+  "label": "Env Variables",
+  "tags": [
+    "dev",
+    "dotenv",
+    "secrets",
+    "config",
+    "keys",
+    "environment"
+  ],
+  "primaryParts": [
+    "box"
+  ],
+  "accentParts": [
+    "key"
+  ],
+  "fillableParts": [
+    "box"
+  ],
+  "motion": "Environment secrets lock securely in place",
+  "sound": "lock",
+  "soundFamily": "dev-ai"
+}

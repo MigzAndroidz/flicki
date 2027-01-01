@@ -82,7 +82,7 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
 
             <div className="hero-copy">
               <p>
-                <strong>20,000 animated SVG icons</strong> across ten styles and ten weights with gentle sound.{" "}
+                <strong>40,000 animated SVG icons</strong> across ten styles and ten weights with gentle sound.{" "}
                 <Link to="/icons" className="u-link">
                   Explore them in the library.
                 </Link>
@@ -94,13 +94,13 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
                 </Link>
               </p>
               <p>
-                Free and open source forever under MIT. Growing from 20,000 icons today toward 250,000 icons.
+                Free and open source forever under MIT. Growing from 40,000 icons today toward 250,000 icons.
               </p>
             </div>
 
             <div className="cta-row">
               <Link to="/icons" className="pill-primary">
-                <span>Browse 20,000 icons</span>
+                <span>Browse 40,000 icons</span>
                 <span className="pill-badge">MIT</span>
               </Link>
               <a
@@ -135,13 +135,13 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
 
             {showIncluded && (
               <div className="included-box">
-                200 canonical base icons across 5 categories (Filipino, Dev &amp; AI, General UI, Weather &amp; Nature, Commerce &amp; Finance) compiled into 10 styles and 10 stroke weights, 8 glossy 3D heroes, a Figma design system, and the zero dependency React package.
+                400 canonical base icons across 7 categories (Filipino, Dev &amp; AI, General UI, Weather &amp; Nature, Commerce &amp; Finance, Education, Health) compiled into 10 styles and 10 stroke weights, 8 glossy 3D heroes, a Figma design system, and the zero dependency React package.
               </div>
             )}
 
             <div className="status-line">
               <span className="status-dot" aria-hidden="true" />
-              <span>200 base × 10 styles × 10 weights · Flicki by Miguel Cayetano</span>
+              <span>400 base × 10 styles × 10 weights · Flicki by Miguel Cayetano</span>
             </div>
 
             <div className="install-card">
@@ -170,7 +170,7 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
         <div className="container sampler-section">
         <div className="sampler-head">
           <h2>Style preview</h2>
-          <span className="mono">200 base · 20,000 total</span>
+          <span className="mono">400 base · 40,000 total</span>
         </div>
 
         <div className="sampler-cols">

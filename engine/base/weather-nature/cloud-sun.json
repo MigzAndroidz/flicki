@@ -1,0 +1,26 @@
+{
+  "name": "cloud-sun",
+  "pascal": "CloudSun",
+  "category": "weather-nature",
+  "label": "Partly Cloudy",
+  "tags": [
+    "weather",
+    "forecast",
+    "sun",
+    "cloud",
+    "sky",
+    "day"
+  ],
+  "primaryParts": [
+    "cloud"
+  ],
+  "accentParts": [
+    "sun"
+  ],
+  "fillableParts": [
+    "cloud"
+  ],
+  "motion": "Warm sun peeks gently behind a drifting cloud",
+  "sound": "chime",
+  "soundFamily": "weather-nature"
+}

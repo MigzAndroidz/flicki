@@ -1,0 +1,24 @@
+{
+  "name": "hash-tag",
+  "pascal": "HashTag",
+  "category": "ui",
+  "label": "Hashtag",
+  "tags": [
+    "ui",
+    "channel",
+    "number",
+    "tag",
+    "topic",
+    "social"
+  ],
+  "primaryParts": [
+    "verticals"
+  ],
+  "accentParts": [
+    "horizontals"
+  ],
+  "fillableParts": [],
+  "motion": "Channel hashtag tilts with a crisp click",
+  "sound": "keyclick",
+  "soundFamily": "ui"
+}

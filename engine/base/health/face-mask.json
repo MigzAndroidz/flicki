@@ -1,0 +1,26 @@
+{
+  "name": "face-mask",
+  "pascal": "FaceMask",
+  "category": "health",
+  "label": "Face Mask",
+  "tags": [
+    "health",
+    "medical",
+    "hygiene",
+    "protection",
+    "clinic",
+    "safety"
+  ],
+  "primaryParts": [
+    "mask"
+  ],
+  "accentParts": [
+    "loops"
+  ],
+  "fillableParts": [
+    "mask"
+  ],
+  "motion": "Surgical mask breathes softly",
+  "sound": "whoosh",
+  "soundFamily": "health"
+}

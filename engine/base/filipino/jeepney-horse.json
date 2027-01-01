@@ -1,0 +1,26 @@
+{
+  "name": "jeepney-horse",
+  "pascal": "JeepneyHorse",
+  "category": "filipino",
+  "label": "Jeepney Horse",
+  "tags": [
+    "philippines",
+    "jeepney",
+    "chrome",
+    "ornament",
+    "hood",
+    "icon"
+  ],
+  "primaryParts": [
+    "horse"
+  ],
+  "accentParts": [
+    "pedestal"
+  ],
+  "fillableParts": [
+    "horse"
+  ],
+  "motion": "Chrome jeepney hood horse tilts forward proudly",
+  "sound": "honk",
+  "soundFamily": "filipino"
+}

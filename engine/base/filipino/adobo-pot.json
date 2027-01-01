@@ -1,0 +1,26 @@
+{
+  "name": "adobo-pot",
+  "pascal": "AdoboPot",
+  "category": "filipino",
+  "label": "Adobo Pot",
+  "tags": [
+    "philippines",
+    "food",
+    "adobo",
+    "palayok",
+    "cooking",
+    "ulam"
+  ],
+  "primaryParts": [
+    "pot"
+  ],
+  "accentParts": [
+    "lid"
+  ],
+  "fillableParts": [
+    "pot"
+  ],
+  "motion": "Clay palayok lid rocks as the adobo simmers",
+  "sound": "wood",
+  "soundFamily": "filipino"
+}

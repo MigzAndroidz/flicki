@@ -1,0 +1,26 @@
+{
+  "name": "fog",
+  "pascal": "Fog",
+  "category": "weather-nature",
+  "label": "Fog Mist",
+  "tags": [
+    "weather",
+    "mist",
+    "haze",
+    "cloud",
+    "morning",
+    "forecast"
+  ],
+  "primaryParts": [
+    "cloud"
+  ],
+  "accentParts": [
+    "mist"
+  ],
+  "fillableParts": [
+    "cloud"
+  ],
+  "motion": "Morning mist drifts softly beneath the cloud",
+  "sound": "rain",
+  "soundFamily": "weather-nature"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "wheelchair",
+  "pascal": "Wheelchair",
+  "category": "health",
+  "label": "Wheelchair",
+  "tags": [
+    "health",
+    "accessibility",
+    "a11y",
+    "mobility",
+    "care",
+    "inclusion"
+  ],
+  "primaryParts": [
+    "wheel"
+  ],
+  "accentParts": [
+    "frame"
+  ],
+  "fillableParts": [
+    "wheel"
+  ],
+  "motion": "Accessible wheelchair rolls forward smoothly",
+  "sound": "tick",
+  "soundFamily": "health"
+}

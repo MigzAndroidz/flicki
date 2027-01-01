@@ -1,0 +1,26 @@
+{
+  "name": "syringe",
+  "pascal": "Syringe",
+  "category": "health",
+  "label": "Syringe",
+  "tags": [
+    "health",
+    "vaccine",
+    "injection",
+    "medical",
+    "clinic",
+    "shot"
+  ],
+  "primaryParts": [
+    "barrel"
+  ],
+  "accentParts": [
+    "plunger"
+  ],
+  "fillableParts": [
+    "barrel"
+  ],
+  "motion": "Medical syringe plunger glides down cleanly",
+  "sound": "zip",
+  "soundFamily": "health"
+}

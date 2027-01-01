@@ -1,0 +1,26 @@
+{
+  "name": "at-sign",
+  "pascal": "AtSign",
+  "category": "ui",
+  "label": "At Sign",
+  "tags": [
+    "ui",
+    "mention",
+    "email",
+    "handle",
+    "social",
+    "contact"
+  ],
+  "primaryParts": [
+    "loop"
+  ],
+  "accentParts": [
+    "core"
+  ],
+  "fillableParts": [
+    "core"
+  ],
+  "motion": "Mention handle symbol pings cleanly",
+  "sound": "ping",
+  "soundFamily": "ui"
+}

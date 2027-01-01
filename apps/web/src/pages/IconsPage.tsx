@@ -29,6 +29,8 @@ const CATEGORIES = [
   { id: "ui", label: "General UI" },
   { id: "weather-nature", label: "Weather & Nature" },
   { id: "commerce-finance", label: "Commerce & Finance" },
+  { id: "education", label: "Education" },
+  { id: "health", label: "Health" },
 ] as const;
 
 const PAGE_CHUNK = 48;
@@ -155,7 +157,7 @@ export function IconsPage({ soundEnabled }: IconsPageProps) {
           className="cmd-search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search 200 icons by name, keyword, or sound (e.g. parol, gpu, rain, coin)..."
+          placeholder="Search 400 icons by name, keyword, or sound (e.g. parol, gpu, rain, heart)..."
           aria-label="Search icons"
         />
         <span className="cmd-kbd mono">⌘K</span>

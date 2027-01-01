@@ -1,0 +1,26 @@
+{
+  "name": "send-plane",
+  "pascal": "SendPlane",
+  "category": "ui",
+  "label": "Send Plane",
+  "tags": [
+    "ui",
+    "send",
+    "message",
+    "telegram",
+    "submit",
+    "paper-plane"
+  ],
+  "primaryParts": [
+    "plane"
+  ],
+  "accentParts": [
+    "fold"
+  ],
+  "fillableParts": [
+    "plane"
+  ],
+  "motion": "Paper plane launches upward with a light swoosh",
+  "sound": "swoosh",
+  "soundFamily": "ui"
+}

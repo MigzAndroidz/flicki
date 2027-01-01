@@ -1,0 +1,26 @@
+{
+  "name": "box-return",
+  "pascal": "BoxReturn",
+  "category": "commerce-finance",
+  "label": "Return Parcel",
+  "tags": [
+    "commerce",
+    "refund",
+    "shipping",
+    "return",
+    "order",
+    "package"
+  ],
+  "primaryParts": [
+    "box"
+  ],
+  "accentParts": [
+    "arrow"
+  ],
+  "fillableParts": [
+    "box"
+  ],
+  "motion": "Return parcel arrow sweeps back smoothly",
+  "sound": "swoosh",
+  "soundFamily": "commerce-finance"
+}

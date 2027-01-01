@@ -1,0 +1,24 @@
+{
+  "name": "coral",
+  "pascal": "Coral",
+  "category": "weather-nature",
+  "label": "Ocean Coral",
+  "tags": [
+    "nature",
+    "reef",
+    "ocean",
+    "sea",
+    "marine",
+    "underwater"
+  ],
+  "primaryParts": [
+    "branches"
+  ],
+  "accentParts": [
+    "base"
+  ],
+  "fillableParts": [],
+  "motion": "Ocean reef coral sways gently with the current",
+  "sound": "water",
+  "soundFamily": "weather-nature"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "chatbot",
+  "pascal": "Chatbot",
+  "category": "dev-ai",
+  "label": "Chatbot",
+  "tags": [
+    "ai",
+    "bot",
+    "assistant",
+    "chat",
+    "llm",
+    "agent"
+  ],
+  "primaryParts": [
+    "head"
+  ],
+  "accentParts": [
+    "antenna"
+  ],
+  "fillableParts": [
+    "head"
+  ],
+  "motion": "AI chatbot antenna blinks with a friendly sparkle",
+  "sound": "sparkle",
+  "soundFamily": "dev-ai"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "hospital",
+  "pascal": "Hospital",
+  "category": "health",
+  "label": "Hospital",
+  "tags": [
+    "health",
+    "clinic",
+    "medical",
+    "doctor",
+    "care",
+    "tugora"
+  ],
+  "primaryParts": [
+    "building"
+  ],
+  "accentParts": [
+    "cross"
+  ],
+  "fillableParts": [
+    "building"
+  ],
+  "motion": "Hospital clinic chimes warmly on check in",
+  "sound": "bell",
+  "soundFamily": "health"
+}

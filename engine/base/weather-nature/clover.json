@@ -1,0 +1,26 @@
+{
+  "name": "clover",
+  "pascal": "Clover",
+  "category": "weather-nature",
+  "label": "Four Leaf Clover",
+  "tags": [
+    "nature",
+    "luck",
+    "plant",
+    "green",
+    "spring",
+    "leaf"
+  ],
+  "primaryParts": [
+    "leaves"
+  ],
+  "accentParts": [
+    "stem"
+  ],
+  "fillableParts": [
+    "leaves"
+  ],
+  "motion": "Lucky four leaf clover sways cheerfully",
+  "sound": "chirp",
+  "soundFamily": "weather-nature"
+}

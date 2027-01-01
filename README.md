@@ -8,7 +8,7 @@
 
 Flicki is a developer icon library built around a deterministic Style Engine. Every canonical 24x24 base icon compiles into **10 visual styles** and **10 stroke weights** while preserving named `<g data-part="...">` groups for spring physics animations and 24 tailored per icon Web Audio synthesized sounds (off by default, under 350ms).
 
-**200 base icons x 10 styles x 10 weights = 20,000 icons today** (scaling to **2,500 base = 250,000 icons**).
+**400 base icons x 10 styles x 10 weights = 40,000 icons today** (scaling to **2,500 base = 250,000 icons**).
 
 ![Flicki 10 Styles and Weight Ramp](docs/styles-preview.png)
 
@@ -22,9 +22,9 @@ Flicki is a developer icon library built around a deterministic Style Engine. Ev
 
 ## What Is Included
 
-* **200 Base Icons** across 5 categories: **Filipino** (36), **Dev & AI** (46), **General UI** (70), **Weather & Nature** (24), and **Commerce & Finance** (24)
+* **400 Base Icons** across 7 categories: **Filipino** (66), **Dev & AI** (86), **General UI** (120), **Weather & Nature** (49), **Commerce & Finance** (44), **Education** (15), and **Health** (20)
 * **8 Glossy 3D Hero Icons** (512x512 PNGs in `assets/3d/`)
-* **Deterministic Style Engine** (`engine/`) that validates base icons and compiles 20,000 SVGs in ~1.6 s
+* **Deterministic Style Engine** (`engine/`) that validates base icons and compiles 40,000 SVGs in ~2.7 s
 * **Tree Shakeable React Package** (`packages/react/`, `flicki-react`) with zero runtime dependencies, spring physics, Filipino sun yellow flick burst, and Web Audio micro sounds
 
 ## The 10 Styles
@@ -97,11 +97,11 @@ node engine/dist/cli.js build --styles outline,kulay,neon --weights 1.75,2.0
 node engine/dist/cli.js codegen
 ```
 
-Generated SVGs are written to `dist-icons/<style>/<weight>/<category>/<name>.svg` alongside `dist-icons/icons.json`. Because all 4,000 SVGs rebuild deterministically in under a second, generated outputs are not committed to git.
+Generated SVGs are written to `dist-icons/<style>/<weight>/<category>/<name>.svg` alongside `dist-icons/icons.json`. Because all 40,000 SVGs rebuild deterministically in under 3 seconds, generated outputs are not committed to git.
 
 ## Roadmap to 250,000 Icons
 
-* **v0.3 (Now):** 40 base icons x 10 styles x 10 weights = **4,000 icons**
+* **v0.5 (Now):** 400 base icons x 10 styles x 10 weights = **40,000 icons**
 * **v0.5:** 250 base icons x 10 styles x 10 weights = **25,000 icons**
 * **v1.0:** 1,000 base icons x 10 styles x 10 weights = **100,000 icons**
 * **v2.0:** 2,500 base icons x 10 styles x 10 weights = **250,000 icons**

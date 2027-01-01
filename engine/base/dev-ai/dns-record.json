@@ -1,0 +1,26 @@
+{
+  "name": "dns-record",
+  "pascal": "DnsRecord",
+  "category": "dev-ai",
+  "label": "DNS Record",
+  "tags": [
+    "dev",
+    "domain",
+    "dns",
+    "network",
+    "ip",
+    "routing"
+  ],
+  "primaryParts": [
+    "card"
+  ],
+  "accentParts": [
+    "nodes"
+  ],
+  "fillableParts": [
+    "card"
+  ],
+  "motion": "DNS lookup record pings back cleanly",
+  "sound": "ping",
+  "soundFamily": "dev-ai"
+}

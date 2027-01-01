@@ -1,0 +1,24 @@
+{
+  "name": "dna-helix",
+  "pascal": "DnaHelix",
+  "category": "health",
+  "label": "DNA Helix",
+  "tags": [
+    "health",
+    "genetics",
+    "biology",
+    "genome",
+    "science",
+    "dna"
+  ],
+  "primaryParts": [
+    "strands"
+  ],
+  "accentParts": [
+    "rungs"
+  ],
+  "fillableParts": [],
+  "motion": "Double helix strands shimmer gently",
+  "sound": "sparkle",
+  "soundFamily": "health"
+}

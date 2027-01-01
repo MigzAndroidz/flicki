@@ -1,0 +1,26 @@
+{
+  "name": "sinigang-bowl",
+  "pascal": "SinigangBowl",
+  "category": "filipino",
+  "label": "Sinigang Bowl",
+  "tags": [
+    "philippines",
+    "food",
+    "soup",
+    "tamarind",
+    "ulam",
+    "bowl"
+  ],
+  "primaryParts": [
+    "bowl"
+  ],
+  "accentParts": [
+    "steam"
+  ],
+  "fillableParts": [
+    "bowl"
+  ],
+  "motion": "Warm tamarind soup steam rises gently from the bowl",
+  "sound": "water",
+  "soundFamily": "filipino"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "bold-text",
+  "pascal": "BoldText",
+  "category": "ui",
+  "label": "Bold Text",
+  "tags": [
+    "ui",
+    "typography",
+    "editor",
+    "format",
+    "bold",
+    "font"
+  ],
+  "primaryParts": [
+    "letter"
+  ],
+  "accentParts": [
+    "stem"
+  ],
+  "fillableParts": [
+    "letter"
+  ],
+  "motion": "Bold letterform pulses firmly",
+  "sound": "keyclick",
+  "soundFamily": "ui"
+}

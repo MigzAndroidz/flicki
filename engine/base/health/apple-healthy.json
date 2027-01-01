@@ -1,0 +1,26 @@
+{
+  "name": "apple-healthy",
+  "pascal": "AppleHealthy",
+  "category": "health",
+  "label": "Healthy Apple",
+  "tags": [
+    "health",
+    "nutrition",
+    "fruit",
+    "diet",
+    "wellness",
+    "food"
+  ],
+  "primaryParts": [
+    "fruit"
+  ],
+  "accentParts": [
+    "leaf"
+  ],
+  "fillableParts": [
+    "fruit"
+  ],
+  "motion": "Crisp apple bounces with fresh nutrition",
+  "sound": "pop",
+  "soundFamily": "health"
+}

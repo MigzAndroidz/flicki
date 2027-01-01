@@ -1,0 +1,26 @@
+{
+  "name": "eclipse",
+  "pascal": "Eclipse",
+  "category": "weather-nature",
+  "label": "Solar Eclipse",
+  "tags": [
+    "weather",
+    "space",
+    "sun",
+    "moon",
+    "astronomy",
+    "corona"
+  ],
+  "primaryParts": [
+    "disc"
+  ],
+  "accentParts": [
+    "corona"
+  ],
+  "fillableParts": [
+    "disc"
+  ],
+  "motion": "Eclipse ring glows softly as spheres align",
+  "sound": "chime",
+  "soundFamily": "weather-nature"
+}

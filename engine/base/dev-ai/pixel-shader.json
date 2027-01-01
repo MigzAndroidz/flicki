@@ -1,0 +1,26 @@
+{
+  "name": "pixel-shader",
+  "pascal": "PixelShader",
+  "category": "dev-ai",
+  "label": "Pixel Shader",
+  "tags": [
+    "dev",
+    "webgl",
+    "gpu",
+    "graphics",
+    "shader",
+    "render"
+  ],
+  "primaryParts": [
+    "frame"
+  ],
+  "accentParts": [
+    "cells"
+  ],
+  "fillableParts": [
+    "frame"
+  ],
+  "motion": "Shader grid sparkles across rendered pixels",
+  "sound": "sparkle",
+  "soundFamily": "dev-ai"
+}

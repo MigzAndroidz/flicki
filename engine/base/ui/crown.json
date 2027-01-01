@@ -1,0 +1,26 @@
+{
+  "name": "crown",
+  "pascal": "Crown",
+  "category": "ui",
+  "label": "Crown",
+  "tags": [
+    "ui",
+    "king",
+    "winner",
+    "leader",
+    "vip",
+    "pro"
+  ],
+  "primaryParts": [
+    "crown"
+  ],
+  "accentParts": [
+    "jewels"
+  ],
+  "fillableParts": [
+    "crown"
+  ],
+  "motion": "Royal crown rises with a bright chime",
+  "sound": "chime",
+  "soundFamily": "ui"
+}

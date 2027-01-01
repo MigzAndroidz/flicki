@@ -1,0 +1,26 @@
+{
+  "name": "docker-whale",
+  "pascal": "DockerWhale",
+  "category": "dev-ai",
+  "label": "Container Ship",
+  "tags": [
+    "dev",
+    "docker",
+    "containers",
+    "devops",
+    "ship",
+    "deploy"
+  ],
+  "primaryParts": [
+    "hull"
+  ],
+  "accentParts": [
+    "boxes"
+  ],
+  "fillableParts": [
+    "hull"
+  ],
+  "motion": "Container carrier rocks gently on deployment waves",
+  "sound": "water",
+  "soundFamily": "dev-ai"
+}

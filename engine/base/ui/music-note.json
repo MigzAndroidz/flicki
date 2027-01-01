@@ -1,0 +1,26 @@
+{
+  "name": "music-note",
+  "pascal": "MusicNote",
+  "category": "ui",
+  "label": "Music Note",
+  "tags": [
+    "ui",
+    "audio",
+    "song",
+    "melody",
+    "sound",
+    "playlist"
+  ],
+  "primaryParts": [
+    "notes"
+  ],
+  "accentParts": [
+    "beam"
+  ],
+  "fillableParts": [
+    "notes"
+  ],
+  "motion": "Beamed eighth notes bounce to the melody",
+  "sound": "chime",
+  "soundFamily": "ui"
+}

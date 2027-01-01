@@ -1,0 +1,26 @@
+{
+  "name": "bandage",
+  "pascal": "Bandage",
+  "category": "health",
+  "label": "Bandage",
+  "tags": [
+    "health",
+    "first-aid",
+    "care",
+    "heal",
+    "medical",
+    "plaster"
+  ],
+  "primaryParts": [
+    "strip"
+  ],
+  "accentParts": [
+    "pad"
+  ],
+  "fillableParts": [
+    "strip"
+  ],
+  "motion": "Adhesive bandage snaps gently into place",
+  "sound": "snap",
+  "soundFamily": "health"
+}

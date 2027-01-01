@@ -1,0 +1,26 @@
+{
+  "name": "speaker",
+  "pascal": "Speaker",
+  "category": "ui",
+  "label": "Speaker",
+  "tags": [
+    "ui",
+    "audio",
+    "bass",
+    "sound",
+    "music",
+    "hi-fi"
+  ],
+  "primaryParts": [
+    "cabinet"
+  ],
+  "accentParts": [
+    "cones"
+  ],
+  "fillableParts": [
+    "cabinet"
+  ],
+  "motion": "Speaker woofer cone thumps warmly to the bass",
+  "sound": "drum",
+  "soundFamily": "ui"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "ssh-shell",
+  "pascal": "SshShell",
+  "category": "dev-ai",
+  "label": "SSH Shell",
+  "tags": [
+    "dev",
+    "ssh",
+    "terminal",
+    "remote",
+    "server",
+    "secure"
+  ],
+  "primaryParts": [
+    "window"
+  ],
+  "accentParts": [
+    "prompt"
+  ],
+  "fillableParts": [
+    "window"
+  ],
+  "motion": "Secure SSH terminal latches connected",
+  "sound": "lock",
+  "soundFamily": "dev-ai"
+}

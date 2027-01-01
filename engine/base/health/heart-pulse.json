@@ -1,0 +1,26 @@
+{
+  "name": "heart-pulse",
+  "pascal": "HeartPulse",
+  "category": "health",
+  "label": "Heart Pulse",
+  "tags": [
+    "health",
+    "cardio",
+    "ecg",
+    "vitals",
+    "heartbeat",
+    "medical"
+  ],
+  "primaryParts": [
+    "heart"
+  ],
+  "accentParts": [
+    "ecg"
+  ],
+  "fillableParts": [
+    "heart"
+  ],
+  "motion": "Heart beats with a steady double pulse",
+  "sound": "thump",
+  "soundFamily": "health"
+}

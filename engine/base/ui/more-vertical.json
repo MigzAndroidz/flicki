@@ -1,0 +1,27 @@
+{
+  "name": "more-vertical",
+  "pascal": "MoreVertical",
+  "category": "ui",
+  "label": "More Vertical",
+  "tags": [
+    "ui",
+    "menu",
+    "options",
+    "ellipsis",
+    "kebab",
+    "actions"
+  ],
+  "primaryParts": [
+    "dots"
+  ],
+  "accentParts": [
+    "mid"
+  ],
+  "fillableParts": [
+    "dots",
+    "mid"
+  ],
+  "motion": "Vertical menu dots bounce in sequence",
+  "sound": "flick",
+  "soundFamily": "ui"
+}

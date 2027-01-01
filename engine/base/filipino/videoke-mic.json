@@ -1,0 +1,26 @@
+{
+  "name": "videoke-mic",
+  "pascal": "VideokeMic",
+  "category": "filipino",
+  "label": "Videoke Mic",
+  "tags": [
+    "philippines",
+    "karaoke",
+    "videoke",
+    "sing",
+    "music",
+    "party"
+  ],
+  "primaryParts": [
+    "mic"
+  ],
+  "accentParts": [
+    "note"
+  ],
+  "fillableParts": [
+    "mic"
+  ],
+  "motion": "Videoke microphone tilts up for a high note",
+  "sound": "chime",
+  "soundFamily": "filipino"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "schema-table",
+  "pascal": "SchemaTable",
+  "category": "dev-ai",
+  "label": "Schema Table",
+  "tags": [
+    "dev",
+    "sql",
+    "postgres",
+    "supabase",
+    "table",
+    "database"
+  ],
+  "primaryParts": [
+    "table"
+  ],
+  "accentParts": [
+    "rows"
+  ],
+  "fillableParts": [
+    "table"
+  ],
+  "motion": "Database schema rows snap cleanly into grid",
+  "sound": "keyclick",
+  "soundFamily": "dev-ai"
+}
