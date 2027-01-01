@@ -1,0 +1,26 @@
+{
+  "name": "agent-workflow",
+  "pascal": "AgentWorkflow",
+  "category": "dev-ai",
+  "label": "Agent Workflow",
+  "tags": [
+    "ai",
+    "agent",
+    "workflow",
+    "steps",
+    "pipeline",
+    "automation"
+  ],
+  "primaryParts": [
+    "steps"
+  ],
+  "accentParts": [
+    "flow"
+  ],
+  "fillableParts": [
+    "steps"
+  ],
+  "motion": "Workflow steps light up in sequence as the agent moves through them",
+  "soundFamily": "dev-ai",
+  "sound": "tick"
+}

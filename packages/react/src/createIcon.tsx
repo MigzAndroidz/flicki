@@ -16,7 +16,7 @@ export type WiggleconStyle = StyleName;
 export type WiggleconWeight = WeightValue | number;
 
 export interface WiggleconIconProps extends Omit<React.SVGProps<SVGSVGElement>, "color" | "style"> {
-  /** One of the 10 Wigglecon style renderers (default: "outline", or mapped from variant). */
+  /** One of the 11 Wigglecon style renderers (default: "outline", or mapped from variant). */
   style?: WiggleconStyle;
   /** Stroke / contour weight from 1.0 to 3.0 (default: 1.75). */
   weight?: WiggleconWeight;

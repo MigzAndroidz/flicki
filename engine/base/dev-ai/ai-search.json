@@ -1,0 +1,25 @@
+{
+  "name": "ai-search",
+  "pascal": "AiSearch",
+  "category": "dev-ai",
+  "label": "AI Search",
+  "tags": [
+    "ai",
+    "search",
+    "answer",
+    "semantic",
+    "find"
+  ],
+  "primaryParts": [
+    "lens"
+  ],
+  "accentParts": [
+    "spark"
+  ],
+  "fillableParts": [
+    "lens"
+  ],
+  "motion": "Magnifier glides while the AI sparkle inside twinkles",
+  "soundFamily": "dev-ai",
+  "sound": "ping"
+}

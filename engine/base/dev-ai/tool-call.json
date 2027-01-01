@@ -1,0 +1,26 @@
+{
+  "name": "tool-call",
+  "pascal": "ToolCall",
+  "category": "dev-ai",
+  "label": "Tool Call",
+  "tags": [
+    "ai",
+    "agent",
+    "tool",
+    "tool-call",
+    "function",
+    "action"
+  ],
+  "primaryParts": [
+    "tool"
+  ],
+  "accentParts": [
+    "spark"
+  ],
+  "fillableParts": [
+    "tool"
+  ],
+  "motion": "Wrench turns to tighten while the AI sparkle twinkles",
+  "soundFamily": "dev-ai",
+  "sound": "keyclick"
+}

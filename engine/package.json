@@ -1,7 +1,7 @@
 {
   "name": "wigglecon-engine",
   "version": "0.3.0",
-  "description": "Deterministic SVG style & weight engine for Wigglecon icons (base × 10 styles × 10 weights)",
+  "description": "Deterministic SVG style & weight engine for Wigglecon icons (base × 11 styles × 10 weights)",
   "license": "MIT",
   "type": "module",
   "bin": {

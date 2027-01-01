@@ -3,6 +3,11 @@
 ## Unreleased
 * Rebranded the library to **Wigglecon** (formerly Flicki), including the site, React package (`wigglecon-react`), Style Engine CLI, and brand mark.
 
+## v0.6.0 (January 1, 2027)
+* 18 new AI agent icons in Dev & AI: multi-agent, agent-workflow, tool-call, function-call, ai-chip, knowledge-base, rag-retrieval, guardrail-ai, reasoning, voice-agent, autonomous-loop, ai-search, mcp-connector, ai-code, ai-vision, agent-memory, agent-handoff, and planning.
+* New **iOS** style: Apple app-icon squircle tile with a two-stop gradient, top gloss, drop shadow, and a white solid glyph.
+* Library now has **425 base icons** and **46,750 variants** (11 styles x 10 weights).
+
 ## v0.5.0 (January 1, 2027)
 * 200 new base icons, bringing the library to **400 base icons** and **40,000 variants** (10 styles x 10 weights).
 * New categories: **Education** (15) and **Health** (20).

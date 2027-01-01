@@ -1,7 +1,7 @@
 {
   "name": "wigglecon-react",
   "version": "0.3.0",
-  "description": "Free, open source animated SVG icons for devs with 10 styles, 10 stroke weights, spring physics, and Web Audio sound. Made in the Philippines.",
+  "description": "Free, open source animated SVG icons for devs with 11 styles, 10 stroke weights, spring physics, and Web Audio sound. Made in the Philippines.",
   "license": "MIT",
   "author": "Miguel Cayetano",
   "sideEffects": false,

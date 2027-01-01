@@ -10,6 +10,7 @@ const SAMPLER_STYLES: { id: StyleName; label: string }[] = [
   { id: "solid", label: "Solid" },
   { id: "duotone", label: "Duotone" },
   { id: "kulay", label: "Kulay" },
+  { id: "ios", label: "iOS" },
 ];
 
 const SAMPLER_ICONS = [
@@ -71,7 +72,7 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
 
             <div className="hero-copy">
               <p>
-                <strong>40,000 animated SVG icons</strong> across ten styles and ten weights with gentle sound.{" "}
+                <strong>46,750 animated SVG icons</strong> across eleven styles and ten weights with gentle sound.{" "}
                 <Link to="/icons" className="u-link">
                   Explore them in the library.
                 </Link>
@@ -83,13 +84,13 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
                 </Link>
               </p>
               <p>
-                Free and open source forever under MIT. Growing from 40,000 icons today toward 250,000 icons.
+                Free and open source forever under MIT. Growing from 46,750 icons today toward 250,000 icons.
               </p>
             </div>
 
             <div className="cta-row">
               <Link to="/icons" className="pill-primary">
-                <span>Browse 40,000 icons</span>
+                <span>Browse 46,750 icons</span>
                 <span className="pill-badge">MIT</span>
               </Link>
             </div>
@@ -107,13 +108,13 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
 
             {showIncluded && (
               <div className="included-box">
-                400 canonical base icons across 7 categories (Filipino, Dev &amp; AI, General UI, Weather &amp; Nature, Commerce &amp; Finance, Education, Health) compiled into 10 styles and 10 stroke weights, 8 glossy 3D heroes, and the zero dependency React package.
+                425 canonical base icons across 7 categories (Filipino, Dev &amp; AI, General UI, Weather &amp; Nature, Commerce &amp; Finance, Education, Health) compiled into 11 styles and 10 stroke weights, 8 glossy 3D heroes, and the zero dependency React package.
               </div>
             )}
 
             <div className="status-line">
               <span className="status-dot" aria-hidden="true" />
-              <span>400 base × 10 styles × 10 weights · Wigglecon by Miguel Cayetano</span>
+              <span>425 base × 11 styles × 10 weights · Wigglecon by Miguel Cayetano</span>
             </div>
           </div>
         </div>
@@ -124,7 +125,7 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
         <div className="container sampler-section">
         <div className="sampler-head">
           <h2>Style preview</h2>
-          <span className="mono">400 base · 40,000 total</span>
+          <span className="mono">425 base · 46,750 total</span>
         </div>
 
         <div className="sampler-cols">

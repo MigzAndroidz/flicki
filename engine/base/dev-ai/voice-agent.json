@@ -1,0 +1,27 @@
+{
+  "name": "voice-agent",
+  "pascal": "VoiceAgent",
+  "category": "dev-ai",
+  "label": "Voice Agent",
+  "tags": [
+    "ai",
+    "voice",
+    "speech",
+    "assistant",
+    "audio",
+    "agent"
+  ],
+  "primaryParts": [
+    "mic"
+  ],
+  "accentParts": [
+    "waves",
+    "spark"
+  ],
+  "fillableParts": [
+    "mic"
+  ],
+  "motion": "Mic capsule bounces as the voice waves ripple outward",
+  "soundFamily": "dev-ai",
+  "sound": "ping"
+}

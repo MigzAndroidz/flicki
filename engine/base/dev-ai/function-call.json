@@ -1,0 +1,23 @@
+{
+  "name": "function-call",
+  "pascal": "FunctionCall",
+  "category": "dev-ai",
+  "label": "Function Call",
+  "tags": [
+    "ai",
+    "agent",
+    "function-call",
+    "invoke",
+    "arguments"
+  ],
+  "primaryParts": [
+    "brackets"
+  ],
+  "accentParts": [
+    "args"
+  ],
+  "fillableParts": [],
+  "motion": "Call arrow slides into the function brackets and the argument dots blink",
+  "soundFamily": "dev-ai",
+  "sound": "keyclick"
+}

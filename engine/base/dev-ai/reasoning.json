@@ -1,0 +1,25 @@
+{
+  "name": "reasoning",
+  "pascal": "Reasoning",
+  "category": "dev-ai",
+  "label": "Reasoning",
+  "tags": [
+    "ai",
+    "reasoning",
+    "thinking",
+    "chain-of-thought",
+    "logic"
+  ],
+  "primaryParts": [
+    "bubble"
+  ],
+  "accentParts": [
+    "thought"
+  ],
+  "fillableParts": [
+    "bubble"
+  ],
+  "motion": "Thought bubbles rise one by one while the reasoning sparkle twinkles",
+  "soundFamily": "dev-ai",
+  "sound": "pop"
+}

@@ -21,529 +21,6 @@ export interface IconDefinition {
 }
 
 export const ICON_DEFINITIONS: IconDefinition[] = [
-{
-  "category": "filipino",
-  "name": "puto",
-  "pascal": "Puto",
-  "label": "Puto",
-  "tags": [
-    "philippines",
-    "puto",
-    "food",
-    "rice cake"
-  ],
-  "motionDesc": "Puto gently rocks on interaction",
-  "sound": {
-    "preset": "pop",
-    "family": "filipino"
-  },
-  "motions": [
-    {
-      "part": "cake",
-      "kind": "pendulum",
-      "amount": 10,
-      "duration": 380,
-      "spring": {
-        "stiffness": 360,
-        "damping": 16
-      }
-    },
-    {
-      "part": "rim",
-      "kind": "translateY",
-      "amount": -1.4,
-      "duration": 340,
-      "delay": 30,
-      "spring": {
-        "stiffness": 380,
-        "damping": 15
-      }
-    }
-  ],
-  "parts": [
-    {
-      "part": "cake",
-      "stroke": [
-        [
-          "path",
-          {
-            "d": "M5 12 Q5 6 12 6 Q19 6 19 12 L18 18 Q12 21 6 18 Z"
-          }
-        ]
-      ],
-      "fill": []
-    },
-    {
-      "part": "rim",
-      "stroke": [
-        [
-          "path",
-          {
-            "d": "M5 12 Q12 15 19 12"
-          }
-        ]
-      ],
-      "fill": []
-    }
-  ]
-},
-{
-  "category": "filipino",
-  "name": "kwek-kwek",
-  "pascal": "KwekKwek",
-  "label": "Kwek Kwek",
-  "tags": [
-    "philippines",
-    "kwek-kwek",
-    "food",
-    "orange battered quail eggs"
-  ],
-  "motionDesc": "Kwek Kwek gently rocks on interaction",
-  "sound": {
-    "preset": "pop",
-    "family": "filipino"
-  },
-  "motions": [
-    {
-      "part": "eggs",
-      "kind": "pendulum",
-      "amount": 10,
-      "duration": 380,
-      "spring": {
-        "stiffness": 360,
-        "damping": 16
-      }
-    },
-    {
-      "part": "detail",
-      "kind": "translateY",
-      "amount": -1.4,
-      "duration": 340,
-      "delay": 30,
-      "spring": {
-        "stiffness": 380,
-        "damping": 15
-      }
-    }
-  ],
-  "parts": [
-    {
-      "part": "eggs",
-      "stroke": [
-        [
-          "circle",
-          {
-            "cx": 8,
-            "cy": 10,
-            "r": 4
-          }
-        ],
-        [
-          "circle",
-          {
-            "cx": 16,
-            "cy": 9,
-            "r": 4
-          }
-        ],
-        [
-          "circle",
-          {
-            "cx": 13,
-            "cy": 17,
-            "r": 4
-          }
-        ]
-      ],
-      "fill": []
-    },
-    {
-      "part": "detail",
-      "stroke": [
-        [
-          "path",
-          {
-            "d": "M6 9 l1 -1 M15 7 l1 -1 M11 16 l1 -1"
-          }
-        ]
-      ],
-      "fill": []
-    }
-  ]
-},
-{
-  "category": "filipino",
-  "name": "palayok",
-  "pascal": "Palayok",
-  "label": "Palayok",
-  "tags": [
-    "philippines",
-    "palayok",
-    "craft",
-    "clay cooking pot"
-  ],
-  "motionDesc": "Palayok gently rocks on interaction",
-  "sound": {
-    "preset": "wood",
-    "family": "filipino"
-  },
-  "motions": [
-    {
-      "part": "pot",
-      "kind": "pendulum",
-      "amount": 10,
-      "duration": 380,
-      "spring": {
-        "stiffness": 360,
-        "damping": 16
-      }
-    },
-    {
-      "part": "rim",
-      "kind": "translateY",
-      "amount": -1.4,
-      "duration": 340,
-      "delay": 30,
-      "spring": {
-        "stiffness": 380,
-        "damping": 15
-      }
-    }
-  ],
-  "parts": [
-    {
-      "part": "pot",
-      "stroke": [
-        [
-          "path",
-          {
-            "d": "M7 10 Q3 13 6 18 Q8 21 12 21 Q16 21 18 18 Q21 13 17 10 Z"
-          }
-        ]
-      ],
-      "fill": []
-    },
-    {
-      "part": "rim",
-      "stroke": [
-        [
-          "path",
-          {
-            "d": "M7 8 H17 Q19 8 19 10 H5 Q5 8 7 8 Z"
-          }
-        ]
-      ],
-      "fill": []
-    }
-  ]
-},
-{
-  "category": "filipino",
-  "name": "agung",
-  "pascal": "Agung",
-  "label": "Agung",
-  "tags": [
-    "philippines",
-    "agung",
-    "music",
-    "Philippine hanging gong"
-  ],
-  "motionDesc": "Agung gently rocks on interaction",
-  "sound": {
-    "preset": "bell",
-    "family": "filipino"
-  },
-  "motions": [
-    {
-      "part": "gong",
-      "kind": "pendulum",
-      "amount": 10,
-      "duration": 380,
-      "spring": {
-        "stiffness": 360,
-        "damping": 16
-      }
-    },
-    {
-      "part": "boss",
-      "kind": "translateY",
-      "amount": -1.4,
-      "duration": 340,
-      "delay": 30,
-      "spring": {
-        "stiffness": 380,
-        "damping": 15
-      }
-    },
-    {
-      "part": "cord",
-      "kind": "translateY",
-      "amount": -1.4,
-      "duration": 340,
-      "delay": 30,
-      "spring": {
-        "stiffness": 380,
-        "damping": 15
-      }
-    }
-  ],
-  "parts": [
-    {
-      "part": "gong",
-      "stroke": [
-        [
-          "circle",
-          {
-            "cx": 12,
-            "cy": 14,
-            "r": 7
-          }
-        ]
-      ],
-      "fill": []
-    },
-    {
-      "part": "boss",
-      "stroke": [
-        [
-          "circle",
-          {
-            "cx": 12,
-            "cy": 14,
-            "r": 2
-          }
-        ]
-      ],
-      "fill": []
-    },
-    {
-      "part": "cord",
-      "stroke": [
-        [
-          "path",
-          {
-            "d": "M7 9 L10 3 H14 L17 9"
-          }
-        ]
-      ],
-      "fill": []
-    }
-  ]
-},
-{
-  "category": "filipino",
-  "name": "palaspas",
-  "pascal": "Palaspas",
-  "label": "Palaspas",
-  "tags": [
-    "philippines",
-    "palaspas",
-    "craft",
-    "woven palm frond"
-  ],
-  "motionDesc": "Palaspas gently rocks on interaction",
-  "sound": {
-    "preset": "wood",
-    "family": "filipino"
-  },
-  "motions": [
-    {
-      "part": "frond",
-      "kind": "pendulum",
-      "amount": 10,
-      "duration": 380,
-      "spring": {
-        "stiffness": 360,
-        "damping": 16
-      }
-    }
-  ],
-  "parts": [
-    {
-      "part": "frond",
-      "stroke": [
-        [
-          "path",
-          {
-            "d": "M6 20 Q9 12 17 4 M9 15 L5 9 L12 12 M12 11 L9 5 L15 8 M12 12 L19 10 L15 15"
-          }
-        ]
-      ],
-      "fill": []
-    }
-  ]
-},
-{
-  "category": "filipino",
-  "name": "sago-gulaman",
-  "pascal": "SagoGulaman",
-  "label": "Sago Gulaman",
-  "tags": [
-    "philippines",
-    "sago-gulaman",
-    "food",
-    "sago and jelly drink"
-  ],
-  "motionDesc": "Sago Gulaman gently rocks on interaction",
-  "sound": {
-    "preset": "water",
-    "family": "filipino"
-  },
-  "motions": [
-    {
-      "part": "cup",
-      "kind": "pendulum",
-      "amount": 10,
-      "duration": 380,
-      "spring": {
-        "stiffness": 360,
-        "damping": 16
-      }
-    },
-    {
-      "part": "straw",
-      "kind": "translateY",
-      "amount": -1.4,
-      "duration": 340,
-      "delay": 30,
-      "spring": {
-        "stiffness": 380,
-        "damping": 15
-      }
-    },
-    {
-      "part": "pearls",
-      "kind": "translateY",
-      "amount": -1.4,
-      "duration": 340,
-      "delay": 30,
-      "spring": {
-        "stiffness": 380,
-        "damping": 15
-      }
-    }
-  ],
-  "parts": [
-    {
-      "part": "cup",
-      "stroke": [
-        [
-          "path",
-          {
-            "d": "M6 8 H18 L16 21 H8 Z"
-          }
-        ]
-      ],
-      "fill": []
-    },
-    {
-      "part": "straw",
-      "stroke": [
-        [
-          "path",
-          {
-            "d": "M13 8 L16 3 H20"
-          }
-        ]
-      ],
-      "fill": []
-    },
-    {
-      "part": "pearls",
-      "stroke": [
-        [
-          "circle",
-          {
-            "cx": 10,
-            "cy": 17,
-            "r": 1
-          }
-        ],
-        [
-          "circle",
-          {
-            "cx": 14,
-            "cy": 18,
-            "r": 1
-          }
-        ],
-        [
-          "path",
-          {
-            "d": "M7 12 H17"
-          }
-        ]
-      ],
-      "fill": []
-    }
-  ]
-},
-{
-  "category": "filipino",
-  "name": "pabitin",
-  "pascal": "Pabitin",
-  "label": "Pabitin",
-  "tags": [
-    "philippines",
-    "pabitin",
-    "celebration",
-    "hanging party prize rack"
-  ],
-  "motionDesc": "Pabitin gently rocks on interaction",
-  "sound": {
-    "preset": "wood",
-    "family": "filipino"
-  },
-  "motions": [
-    {
-      "part": "rack",
-      "kind": "pendulum",
-      "amount": 10,
-      "duration": 380,
-      "spring": {
-        "stiffness": 360,
-        "damping": 16
-      }
-    },
-    {
-      "part": "prizes",
-      "kind": "translateY",
-      "amount": -1.4,
-      "duration": 340,
-      "delay": 30,
-      "spring": {
-        "stiffness": 380,
-        "damping": 15
-      }
-    }
-  ],
-  "parts": [
-    {
-      "part": "rack",
-      "stroke": [
-        [
-          "path",
-          {
-            "d": "M4 9 L12 5 L20 9 L12 13 Z M8 7 L16 11 M16 7 L8 11 M12 5 V3"
-          }
-        ]
-      ],
-      "fill": []
-    },
-    {
-      "part": "prizes",
-      "stroke": [
-        [
-          "path",
-          {
-            "d": "M6 10 V16 M4 16 H8 V20 H4 Z M18 10 V16 M16 16 H20 V20 H16 Z M12 13 V18"
-          }
-        ]
-      ],
-      "fill": []
-    }
-  ]
-},
   {
     "category": "filipino",
     "name": "adobo-pot",
@@ -625,6 +102,99 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
               "cx": 12,
               "cy": 4.3,
               "r": 1.2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "agung",
+    "pascal": "Agung",
+    "label": "Agung",
+    "tags": [
+      "philippines",
+      "agung",
+      "music",
+      "Philippine hanging gong"
+    ],
+    "motionDesc": "Agung gently rocks on interaction",
+    "sound": {
+      "preset": "bell",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "gong",
+        "kind": "pendulum",
+        "amount": 10,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "boss",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      },
+      {
+        "part": "cord",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "gong",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 14,
+              "r": 7
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "boss",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 14,
+              "r": 2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "cord",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 9 L10 3 H14 L17 9"
             }
           ]
         ],
@@ -730,7 +300,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
       "storm",
       "wind"
     ],
-    "motionDesc": "Typhoon spiral swirls 360° with an energetic wind-gust pulse",
+    "motionDesc": "Typhoon spiral swirls 360\u00b0 with an energetic wind-gust pulse",
     "sound": {
       "preset": "rain",
       "family": "filipino"
@@ -3277,6 +2847,90 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
   },
   {
     "category": "filipino",
+    "name": "kwek-kwek",
+    "pascal": "KwekKwek",
+    "label": "Kwek Kwek",
+    "tags": [
+      "philippines",
+      "kwek-kwek",
+      "food",
+      "orange battered quail eggs"
+    ],
+    "motionDesc": "Kwek Kwek gently rocks on interaction",
+    "sound": {
+      "preset": "pop",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "eggs",
+        "kind": "pendulum",
+        "amount": 10,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "detail",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "eggs",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 8,
+              "cy": 10,
+              "r": 4
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 16,
+              "cy": 9,
+              "r": 4
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 13,
+              "cy": 17,
+              "r": 4
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "detail",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 9 l1 -1 M15 7 l1 -1 M11 16 l1 -1"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
     "name": "lechon",
     "pascal": "Lechon",
     "label": "Lechon",
@@ -3840,6 +3494,181 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
               "cx": 14.5,
               "cy": 11.25,
               "r": 1.15
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "pabitin",
+    "pascal": "Pabitin",
+    "label": "Pabitin",
+    "tags": [
+      "philippines",
+      "pabitin",
+      "celebration",
+      "hanging party prize rack"
+    ],
+    "motionDesc": "Pabitin gently rocks on interaction",
+    "sound": {
+      "preset": "wood",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "rack",
+        "kind": "pendulum",
+        "amount": 10,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "prizes",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "rack",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 9 L12 5 L20 9 L12 13 Z M8 7 L16 11 M16 7 L8 11 M12 5 V3"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "prizes",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 10 V16 M4 16 H8 V20 H4 Z M18 10 V16 M16 16 H20 V20 H16 Z M12 13 V18"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "palaspas",
+    "pascal": "Palaspas",
+    "label": "Palaspas",
+    "tags": [
+      "philippines",
+      "palaspas",
+      "craft",
+      "woven palm frond"
+    ],
+    "motionDesc": "Palaspas gently rocks on interaction",
+    "sound": {
+      "preset": "wood",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "frond",
+        "kind": "pendulum",
+        "amount": 10,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "frond",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 20 Q9 12 17 4 M9 15 L5 9 L12 12 M12 11 L9 5 L15 8 M12 12 L19 10 L15 15"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "palayok",
+    "pascal": "Palayok",
+    "label": "Palayok",
+    "tags": [
+      "philippines",
+      "palayok",
+      "craft",
+      "clay cooking pot"
+    ],
+    "motionDesc": "Palayok gently rocks on interaction",
+    "sound": {
+      "preset": "wood",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "pot",
+        "kind": "pendulum",
+        "amount": 10,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "rim",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "pot",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 10 Q3 13 6 18 Q8 21 12 21 Q16 21 18 18 Q21 13 17 10 Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "rim",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 8 H17 Q19 8 19 10 H5 Q5 8 7 8 Z"
             }
           ]
         ],
@@ -4515,7 +4344,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
       "weather",
       "light"
     ],
-    "motionDesc": "Eight Philippine sun rays rotate 45° and pulse outward while the core breathes",
+    "motionDesc": "Eight Philippine sun rays rotate 45\u00b0 and pulse outward while the core breathes",
     "sound": {
       "preset": "sparkle",
       "family": "filipino"
@@ -4616,6 +4445,72 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
   },
   {
     "category": "filipino",
+    "name": "puto",
+    "pascal": "Puto",
+    "label": "Puto",
+    "tags": [
+      "philippines",
+      "puto",
+      "food",
+      "rice cake"
+    ],
+    "motionDesc": "Puto gently rocks on interaction",
+    "sound": {
+      "preset": "pop",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "cake",
+        "kind": "pendulum",
+        "amount": 10,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "rim",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cake",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 12 Q5 6 12 6 Q19 6 19 12 L18 18 Q12 21 6 18 Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "rim",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5 12 Q12 15 19 12"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
     "name": "rice-terraces",
     "pascal": "RiceTerraces",
     "label": "Rice Terraces",
@@ -4689,6 +4584,111 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
               "cx": 17.5,
               "cy": 5.5,
               "r": 2
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "filipino",
+    "name": "sago-gulaman",
+    "pascal": "SagoGulaman",
+    "label": "Sago Gulaman",
+    "tags": [
+      "philippines",
+      "sago-gulaman",
+      "food",
+      "sago and jelly drink"
+    ],
+    "motionDesc": "Sago Gulaman gently rocks on interaction",
+    "sound": {
+      "preset": "water",
+      "family": "filipino"
+    },
+    "motions": [
+      {
+        "part": "cup",
+        "kind": "pendulum",
+        "amount": 10,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "straw",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      },
+      {
+        "part": "pearls",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "cup",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M6 8 H18 L16 21 H8 Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "straw",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M13 8 L16 3 H20"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "pearls",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 10,
+              "cy": 17,
+              "r": 1
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 14,
+              "cy": 18,
+              "r": 1
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 12 H17"
             }
           ]
         ],
@@ -6651,6 +6651,346 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
   },
   {
     "category": "dev-ai",
+    "name": "agent-handoff",
+    "pascal": "AgentHandoff",
+    "label": "Agent Handoff",
+    "tags": [
+      "ai",
+      "agent",
+      "handoff",
+      "delegate",
+      "routing",
+      "transfer"
+    ],
+    "motionDesc": "Task arrow flies from the first agent to the second",
+    "sound": {
+      "preset": "whoosh",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "agents",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "arrow",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "agents",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 2.5,
+              "y": 7.5,
+              "width": "7.5",
+              "height": 7,
+              "rx": 2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6.25 7.5V5.6"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 4.8,
+              "cy": 11,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 7.7,
+              "cy": 11,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 14,
+              "y": 7.5,
+              "width": "7.5",
+              "height": 7,
+              "rx": 2
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17.75 7.5V5.6"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 16.3,
+              "cy": 11,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 19.2,
+              "cy": 11,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "arrow",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7 19.5h10"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14.6 17.2l2.4 2.3-2.4 2.3"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "agent-memory",
+    "pascal": "AgentMemory",
+    "label": "Agent Memory",
+    "tags": [
+      "ai",
+      "memory",
+      "agent",
+      "recall",
+      "store",
+      "long-term"
+    ],
+    "motionDesc": "Memory store stacks pulse while the sparkle recalls a memory",
+    "sound": {
+      "preset": "chime",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "store",
+        "kind": "heartbeat",
+        "amount": 1.16,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "spark",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "store",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4.5 6.5c0-1.7 3.1-3 7-3s7 1.3 7 3-3.1 3-7 3-7-1.3-7-3Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4.5 6.5v11c0 1.7 3.1 3 7 3s7-1.3 7-3v-11"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4.5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M11.5 4.7 12.04 5.96 13.3 6.5 12.04 7.04 11.5 8.3 10.96 7.04 9.7 6.5 10.96 5.96Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "agent-workflow",
+    "pascal": "AgentWorkflow",
+    "label": "Agent Workflow",
+    "tags": [
+      "ai",
+      "agent",
+      "workflow",
+      "steps",
+      "pipeline",
+      "automation"
+    ],
+    "motionDesc": "Workflow steps light up in sequence as the agent moves through them",
+    "sound": {
+      "preset": "tick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "steps",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "flow",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "steps",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 2.5,
+              "y": 3,
+              "width": "7",
+              "height": 6,
+              "rx": 1.8
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 5,
+              "cy": 6,
+              "r": 0.7,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 7,
+              "cy": 6,
+              "r": 0.7,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 14.5,
+              "y": 15,
+              "width": "7",
+              "height": 6,
+              "rx": 1.8
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16.6 18l1.2 1.2 2.2-2.4"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "flow",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9.5 6H17a2.5 2.5 0 0 1 2.5 2.5V12"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M17.8 10.6l1.7 1.8 1.7-1.8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14.5 18H7a2.5 2.5 0 0 1-2.5-2.5V12"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
     "name": "agent",
     "pascal": "Agent",
     "label": "Agent",
@@ -6774,6 +7114,211 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
   },
   {
     "category": "dev-ai",
+    "name": "ai-chip",
+    "pascal": "AiChip",
+    "label": "AI Chip",
+    "tags": [
+      "ai",
+      "chip",
+      "npu",
+      "accelerator",
+      "hardware",
+      "inference"
+    ],
+    "motionDesc": "Chip pins pulse outward while the AI sparkle glows",
+    "sound": {
+      "preset": "buzz",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "chip",
+        "kind": "heartbeat",
+        "amount": 1.16,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "pins",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "chip",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 6,
+              "y": 6,
+              "width": "12",
+              "height": 12,
+              "rx": 2.6
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "pins",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M9.5 6V3.2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14.5 6V3.2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 18v2.8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14.5 18v2.8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6 9.5H3.2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6 14.5H3.2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18 9.5h2.8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18 14.5h2.8"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 8.6 13.02 10.98 15.4 12 13.02 13.02 12 15.4 10.98 13.02 8.6 12 10.98 10.98Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "ai-code",
+    "pascal": "AiCode",
+    "label": "AI Code",
+    "tags": [
+      "ai",
+      "code",
+      "codegen",
+      "programming",
+      "assistant"
+    ],
+    "motionDesc": "Code brackets spread apart while the sparkle writes new code",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "brackets",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "spark",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "brackets",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8 6.5L3 12l5 5.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16 6.5l5 5.5-5 5.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13.6 5.5l-3.2 13"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M19 2.2 19.6 3.6 21 4.2 19.6 4.8 19 6.2 18.4 4.8 17 4.2 18.4 3.6Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
     "name": "ai-model",
     "pascal": "AiModel",
     "label": "AI Model",
@@ -6852,6 +7397,193 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
               "cx": 12,
               "cy": 12,
               "r": 1.4
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "ai-search",
+    "pascal": "AiSearch",
+    "label": "AI Search",
+    "tags": [
+      "ai",
+      "search",
+      "answer",
+      "semantic",
+      "find"
+    ],
+    "motionDesc": "Magnifier glides while the AI sparkle inside twinkles",
+    "sound": {
+      "preset": "ping",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "lens",
+        "kind": "translateX",
+        "amount": 2.2,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "spark",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "lens",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 10.6,
+              "cy": 10.6,
+              "r": 7.4
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16 16l5 5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10.6 6.8 11.74 9.46 14.4 10.6 11.74 11.74 10.6 14.4 9.46 11.74 6.8 10.6 9.46 9.46Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15.6 4.8 16.02 5.78 17.0 6.2 16.02 6.62 15.6 7.6 15.18 6.62 14.2 6.2 15.18 5.78Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "ai-vision",
+    "pascal": "AiVision",
+    "label": "AI Vision",
+    "tags": [
+      "ai",
+      "vision",
+      "image",
+      "multimodal",
+      "detect",
+      "eye"
+    ],
+    "motionDesc": "Scan corners lock on while the eye blinks and the sparkle twinkles",
+    "sound": {
+      "preset": "shutter",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "frame",
+        "kind": "flicker",
+        "amount": 1,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "eye",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "frame",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 7.5V5a2 2 0 0 1 2-2h2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16.5 3H19a2 2 0 0 1 2 2v2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M21 16.5V19a2 2 0 0 1-2 2h-2.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7.5 21H5a2 2 0 0 1-2-2v-2.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "eye",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M5.6 12c1.8-3 4-4.4 6.4-4.4s4.6 1.4 6.4 4.4c-1.8 3-4 4.4-6.4 4.4S7.4 15 5.6 12Z"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 12,
+              "cy": 12,
+              "r": 1.9
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M18.8 17.0 19.28 18.12 20.4 18.6 19.28 19.08 18.8 20.2 18.32 19.08 17.2 18.6 18.32 18.12Z"
             }
           ]
         ],
@@ -7030,6 +7762,92 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             "path",
             {
               "d": "M10.75 12h2.5"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "autonomous-loop",
+    "pascal": "AutonomousLoop",
+    "label": "Autonomous Loop",
+    "tags": [
+      "ai",
+      "agent",
+      "autonomous",
+      "loop",
+      "iterate",
+      "self-improving"
+    ],
+    "motionDesc": "Loop arrows spin continuously around the agent sparkle",
+    "sound": {
+      "preset": "swoosh",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "loop",
+        "kind": "spin",
+        "amount": 360,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "spark",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "loop",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M19.6 10.2A7.8 7.8 0 0 0 6.2 6.4L4.4 8.2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4.4 4.2v4h4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4.4 13.8a7.8 7.8 0 0 0 13.4 3.8l1.8-1.8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M19.6 19.8v-4h-4"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 9 12.9 11.1 15 12 12.9 12.9 12 15 11.1 12.9 9 12 11.1 11.1Z"
             }
           ]
         ],
@@ -10035,6 +10853,105 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
   },
   {
     "category": "dev-ai",
+    "name": "function-call",
+    "pascal": "FunctionCall",
+    "label": "Function Call",
+    "tags": [
+      "ai",
+      "agent",
+      "function-call",
+      "invoke",
+      "arguments"
+    ],
+    "motionDesc": "Call arrow slides into the function brackets and the argument dots blink",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "brackets",
+        "kind": "translateX",
+        "amount": 2.2,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "args",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "brackets",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M8.6 4.5C6 6.6 5 9.2 5 12s1 5.4 3.6 7.5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15.4 4.5c2.6 2.1 3.6 4.7 3.6 7.5s-1 5.4-3.6 7.5"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "args",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M2.2 12h6.2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6.6 10.2L8.4 12l-1.8 1.8"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 10.6,
+              "cy": 12,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 13.4,
+              "cy": 12,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
     "name": "function-fn",
     "pascal": "FunctionFn",
     "label": "Function",
@@ -10707,6 +11624,74 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
   },
   {
     "category": "dev-ai",
+    "name": "guardrail-ai",
+    "pascal": "GuardrailAi",
+    "label": "Guardrail AI",
+    "tags": [
+      "ai",
+      "guardrail",
+      "safety",
+      "shield",
+      "policy",
+      "moderation"
+    ],
+    "motionDesc": "Shield braces firmly while the AI sparkle inside pulses safely",
+    "sound": {
+      "preset": "lock",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "shield",
+        "kind": "heartbeat",
+        "amount": 1.16,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "spark",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "shield",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 2.8l7.5 2.8v5.6c0 4.6-3.1 8.2-7.5 9.9-4.4-1.7-7.5-5.3-7.5-9.9V5.6Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M12 7.8 13.2 10.6 16 11.8 13.2 13.0 12 15.8 10.8 13.0 8 11.8 10.8 10.6Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
     "name": "hard-drive",
     "pascal": "HardDrive",
     "label": "Hard Drive",
@@ -11357,6 +12342,98 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
   },
   {
     "category": "dev-ai",
+    "name": "knowledge-base",
+    "pascal": "KnowledgeBase",
+    "label": "Knowledge Base",
+    "tags": [
+      "ai",
+      "knowledge",
+      "memory",
+      "library",
+      "documents",
+      "rag"
+    ],
+    "motionDesc": "Books lift slightly while the sparkle of learned knowledge twinkles",
+    "sound": {
+      "preset": "chime",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "books",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "spark",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "books",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 4.5h3.6v14H4Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 4.5h3.6v14H9Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M14.4 5.4l3.3-.9 3 12.6-3.3 .9Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4 8h3.6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9 15h3.6"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M18.8 2.2 19.46 3.74 21.0 4.4 19.46 5.06 18.8 6.6 18.14 5.06 16.6 4.4 18.14 3.74Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
     "name": "llm-sparkles",
     "pascal": "LlmSparkles",
     "label": "LLM Sparkles",
@@ -11700,6 +12777,98 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             "path",
             {
               "d": "M14 13l2 2 2-2"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "mcp-connector",
+    "pascal": "McpConnector",
+    "label": "MCP Connector",
+    "tags": [
+      "ai",
+      "mcp",
+      "connector",
+      "protocol",
+      "integration",
+      "server"
+    ],
+    "motionDesc": "Plug slides into the socket to connect and the sparkle confirms the link",
+    "sound": {
+      "preset": "snap",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "plug",
+        "kind": "translateX",
+        "amount": 2.2,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "socket",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "plug",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M3 9.2h5.2v5.6H3Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8.2 12h2.2"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "socket",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M21 7.2h-5.4a4.8 4.8 0 0 0 0 9.6H21Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13.2 12h2.6"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M18.6 2.4 19.14 3.66 20.4 4.2 19.14 4.74 18.6 6.0 18.06 4.74 16.8 4.2 18.06 3.66Z"
             }
           ]
         ],
@@ -12069,6 +13238,187 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
               "cx": 17.5,
               "cy": 17.5,
               "r": 1.8
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "multi-agent",
+    "pascal": "MultiAgent",
+    "label": "Multi Agent",
+    "tags": [
+      "ai",
+      "agents",
+      "multi-agent",
+      "swarm",
+      "collaboration"
+    ],
+    "motionDesc": "Three agent heads bob in turn while the links pulse between them",
+    "sound": {
+      "preset": "sparkle",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "agents",
+        "kind": "heartbeat",
+        "amount": 1.16,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "links",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "agents",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 8.8,
+              "y": 3.4000000000000004,
+              "width": "6.4",
+              "height": 5.2,
+              "rx": 1.6
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 3.4000000000000004V2.4000000000000004"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 10.7,
+              "cy": 6,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 13.3,
+              "cy": 6,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 2.8,
+              "y": 14.399999999999999,
+              "width": "6.4",
+              "height": 5.2,
+              "rx": 1.6
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M6 14.399999999999999V13.399999999999999"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 4.7,
+              "cy": 17,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 7.3,
+              "cy": 17,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 14.8,
+              "y": 14.399999999999999,
+              "width": "6.4",
+              "height": 5.2,
+              "rx": 1.6
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18 14.399999999999999V13.399999999999999"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 16.7,
+              "cy": 17,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 19.3,
+              "cy": 17,
+              "r": 0.6,
+              "fill": "currentColor",
+              "stroke": "none"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "links",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10.2 9.2L7.8 13.6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M13.8 9.2l2.4 4.4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.4 17h5.2"
             }
           ]
         ],
@@ -12548,6 +13898,118 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
   },
   {
     "category": "dev-ai",
+    "name": "planning",
+    "pascal": "Planning",
+    "label": "Planning",
+    "tags": [
+      "ai",
+      "agent",
+      "plan",
+      "tasks",
+      "checklist",
+      "steps"
+    ],
+    "motionDesc": "Checklist ticks appear one by one as the plan is made",
+    "sound": {
+      "preset": "tick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "board",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "checks",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "board",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 4.5,
+              "y": 4.5,
+              "width": "14",
+              "height": 16.5,
+              "rx": 2.2
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": 8.5,
+              "y": 2.5,
+              "width": "6",
+              "height": 3.6,
+              "rx": 1.2
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "checks",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M7.4 10.4l1 1 1.8-2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12.4 10.4h3.6"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7.4 15.6l1 1 1.8-2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12.4 15.6h3.6"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M19.6 2.2 20.14 3.46 21.4 4 20.14 4.54 19.6 5.8 19.06 4.54 17.8 4 19.06 3.46Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
     "name": "plug-connect",
     "pascal": "PlugConnect",
     "label": "Plugin Connect",
@@ -12902,6 +14364,124 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
   },
   {
     "category": "dev-ai",
+    "name": "rag-retrieval",
+    "pascal": "RagRetrieval",
+    "label": "RAG Retrieval",
+    "tags": [
+      "ai",
+      "rag",
+      "retrieval",
+      "search",
+      "documents",
+      "augmented"
+    ],
+    "motionDesc": "Magnifier sweeps over the document and the sparkle marks the retrieved passage",
+    "sound": {
+      "preset": "ping",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "document",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "lens",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "document",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 3.5h8.5l4 4V15"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12.5 3.5v4h4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M16.5 18.5V20.5H4V3.5Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 9h3"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 12h5"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M7 15h3"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "lens",
+        "stroke": [
+          [
+            "circle",
+            {
+              "cx": 16,
+              "cy": 15.5,
+              "r": 3.4
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18.5 18l2.8 2.8"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M19.6 2.4 20.14 3.66 21.4 4.2 20.14 4.74 19.6 6.0 19.06 4.74 17.8 4.2 19.06 3.66Z"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
     "name": "rate-limit",
     "pascal": "RateLimit",
     "label": "Rate Limit",
@@ -12975,6 +14555,89 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
               "cx": 12,
               "cy": 16.5,
               "r": 1.4
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "reasoning",
+    "pascal": "Reasoning",
+    "label": "Reasoning",
+    "tags": [
+      "ai",
+      "reasoning",
+      "thinking",
+      "chain-of-thought",
+      "logic"
+    ],
+    "motionDesc": "Thought bubbles rise one by one while the reasoning sparkle twinkles",
+    "sound": {
+      "preset": "pop",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "bubble",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "thought",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "bubble",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10.5 4.2c4.3 0 7.7 2.9 7.7 6.5s-3.4 6.5-7.7 6.5c-.9 0-1.8-.1-2.6-.4L4.5 18.5l1-3.2c-1.6-1.2-2.7-2.8-2.7-4.6 0-3.6 3.4-6.5 7.7-6.5Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "thought",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M10.5 7.5 11.46 9.74 13.7 10.7 11.46 11.66 10.5 13.9 9.54 11.66 7.3 10.7 9.54 9.74Z"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 7,
+              "cy": 20.4,
+              "r": 0.9
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": 4.4,
+              "cy": 21.2,
+              "r": 0.55
             }
           ]
         ],
@@ -13912,7 +15575,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
       "hex",
       "key"
     ],
-    "motionDesc": "Hexagonal shell turns 60° with spring overshoot while the inner T core pops",
+    "motionDesc": "Hexagonal shell turns 60\u00b0 with spring overshoot while the inner T core pops",
     "sound": {
       "preset": "coin",
       "family": "dev-ai"
@@ -13966,6 +15629,80 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             "path",
             {
               "d": "M12 9.5v6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "tool-call",
+    "pascal": "ToolCall",
+    "label": "Tool Call",
+    "tags": [
+      "ai",
+      "agent",
+      "tool",
+      "tool-call",
+      "function",
+      "action"
+    ],
+    "motionDesc": "Wrench turns to tighten while the AI sparkle twinkles",
+    "sound": {
+      "preset": "keyclick",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "tool",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "spark",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "tool",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M14.6 4.2a4.6 4.6 0 0 0-5.9 5.8L3.4 15.3a2 2 0 0 0 2.8 2.8l5.3-5.3a4.6 4.6 0 0 0 5.8-5.9l-2.7 2.7-2.4-.6-.6-2.4Z"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M18.6 14.8 19.38 16.62 21.2 17.4 19.38 18.18 18.6 20.0 17.82 18.18 16.0 17.4 17.82 16.62Z"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M20.6 11.3 20.99 12.21 21.9 12.6 20.99 12.99 20.6 13.9 20.21 12.99 19.3 12.6 20.21 12.21Z"
             }
           ]
         ],
@@ -14150,6 +15887,114 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
             "path",
             {
               "d": "M8.5 9l3.5 5.5 3.5-6"
+            }
+          ]
+        ],
+        "fill": []
+      }
+    ]
+  },
+  {
+    "category": "dev-ai",
+    "name": "voice-agent",
+    "pascal": "VoiceAgent",
+    "label": "Voice Agent",
+    "tags": [
+      "ai",
+      "voice",
+      "speech",
+      "assistant",
+      "audio",
+      "agent"
+    ],
+    "motionDesc": "Mic capsule bounces as the voice waves ripple outward",
+    "sound": {
+      "preset": "ping",
+      "family": "dev-ai"
+    },
+    "motions": [
+      {
+        "part": "mic",
+        "kind": "scalePulse",
+        "amount": 1.12,
+        "duration": 380,
+        "spring": {
+          "stiffness": 360,
+          "damping": 16
+        }
+      },
+      {
+        "part": "waves",
+        "kind": "translateY",
+        "amount": -1.4,
+        "duration": 340,
+        "delay": 30,
+        "spring": {
+          "stiffness": 380,
+          "damping": 15
+        }
+      }
+    ],
+    "parts": [
+      {
+        "part": "mic",
+        "stroke": [
+          [
+            "rect",
+            {
+              "x": 8,
+              "y": 3,
+              "width": "5.4",
+              "height": 10,
+              "rx": 2.7
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5.6 11a5.1 5.1 0 0 0 10.2 0"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M10.7 16.1v3.4"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M8 19.5h5.4"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "waves",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M18 7.2a4.6 4.6 0 0 1 0 6.2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M20 5.4a7.2 7.2 0 0 1 0 9.8"
+            }
+          ]
+        ],
+        "fill": []
+      },
+      {
+        "part": "spark",
+        "stroke": [
+          [
+            "path",
+            {
+              "d": "M4 2.8 4.54 4.06 5.8 4.6 4.54 5.14 4 6.4 3.46 5.14 2.2 4.6 3.46 4.06Z"
             }
           ]
         ],
@@ -16335,7 +18180,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
       "cancel",
       "remove"
     ],
-    "motionDesc": "Diagonal X snaps with a quick 90° pinch twist and spring settle",
+    "motionDesc": "Diagonal X snaps with a quick 90\u00b0 pinch twist and spring settle",
     "sound": {
       "preset": "pop",
       "family": "ui"
@@ -20740,7 +22585,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
       "create",
       "new"
     ],
-    "motionDesc": "Cross rotates 90° with snappy spring overshoot while the corner dot pops",
+    "motionDesc": "Cross rotates 90\u00b0 with snappy spring overshoot while the corner dot pops",
     "sound": {
       "preset": "pop",
       "family": "ui"
@@ -21562,7 +23407,7 @@ export const ICON_DEFINITIONS: IconDefinition[] = [
       "preferences",
       "config"
     ],
-    "motionDesc": "Gear rotates 90° with crisp mechanical spring overshoot",
+    "motionDesc": "Gear rotates 90\u00b0 with crisp mechanical spring overshoot",
     "sound": {
       "preset": "tick",
       "family": "ui"

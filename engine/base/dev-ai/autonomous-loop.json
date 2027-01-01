@@ -1,0 +1,24 @@
+{
+  "name": "autonomous-loop",
+  "pascal": "AutonomousLoop",
+  "category": "dev-ai",
+  "label": "Autonomous Loop",
+  "tags": [
+    "ai",
+    "agent",
+    "autonomous",
+    "loop",
+    "iterate",
+    "self-improving"
+  ],
+  "primaryParts": [
+    "loop"
+  ],
+  "accentParts": [
+    "spark"
+  ],
+  "fillableParts": [],
+  "motion": "Loop arrows spin continuously around the agent sparkle",
+  "soundFamily": "dev-ai",
+  "sound": "swoosh"
+}

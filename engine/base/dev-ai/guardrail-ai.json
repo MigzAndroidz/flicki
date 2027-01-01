@@ -1,0 +1,26 @@
+{
+  "name": "guardrail-ai",
+  "pascal": "GuardrailAi",
+  "category": "dev-ai",
+  "label": "Guardrail AI",
+  "tags": [
+    "ai",
+    "guardrail",
+    "safety",
+    "shield",
+    "policy",
+    "moderation"
+  ],
+  "primaryParts": [
+    "shield"
+  ],
+  "accentParts": [
+    "spark"
+  ],
+  "fillableParts": [
+    "shield"
+  ],
+  "motion": "Shield braces firmly while the AI sparkle inside pulses safely",
+  "soundFamily": "dev-ai",
+  "sound": "lock"
+}
