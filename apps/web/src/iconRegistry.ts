@@ -69,7 +69,7 @@ for (const def of ICON_DEFINITIONS) {
       label: def.label,
       category: def.category,
       tags: def.tags || [],
-      sound: def.sound.preset,
+      sound: def.sound.preset ?? "flick",
       defaultWeight: 1.75,
       motion: def.motionDesc || "Spring bounce",
     });
