@@ -1,0 +1,25 @@
+{
+  "name": "sago-gulaman",
+  "pascal": "SagoGulaman",
+  "category": "filipino",
+  "label": "Sago Gulaman",
+  "tags": [
+    "philippines",
+    "sago-gulaman",
+    "food",
+    "sago and jelly drink"
+  ],
+  "primaryParts": [
+    "cup"
+  ],
+  "accentParts": [
+    "straw",
+    "pearls"
+  ],
+  "fillableParts": [
+    "cup"
+  ],
+  "motion": "Sago Gulaman gently rocks on interaction",
+  "sound": "water",
+  "soundFamily": "filipino"
+}
