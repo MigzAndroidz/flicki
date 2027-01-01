@@ -1,0 +1,24 @@
+{
+  "name": "pabitin",
+  "pascal": "Pabitin",
+  "category": "filipino",
+  "label": "Pabitin",
+  "tags": [
+    "philippines",
+    "pabitin",
+    "celebration",
+    "hanging party prize rack"
+  ],
+  "primaryParts": [
+    "rack"
+  ],
+  "accentParts": [
+    "prizes"
+  ],
+  "fillableParts": [
+    "rack"
+  ],
+  "motion": "Pabitin gently rocks on interaction",
+  "sound": "wood",
+  "soundFamily": "filipino"
+}
