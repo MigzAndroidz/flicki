@@ -15,9 +15,7 @@
   "accentParts": [
     "prizes"
   ],
-  "fillableParts": [
-    "rack"
-  ],
+  "fillableParts": [],
   "motion": "Pabitin gently rocks on interaction",
   "sound": "wood",
   "soundFamily": "filipino"
