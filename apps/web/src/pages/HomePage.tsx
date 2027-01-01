@@ -165,9 +165,6 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
         </div>
       </section>
 
-      {/* Zebra stripe divider band */}
-      <div className="zebra-band" aria-hidden="true" />
-
       {/* Style Preview Sampler (inverted white zebra section) */}
       <section className="sampler-band">
         <div className="container sampler-section">

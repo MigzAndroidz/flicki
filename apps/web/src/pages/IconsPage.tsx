@@ -353,7 +353,6 @@ export function IconsPage({ soundEnabled }: IconsPageProps) {
                 padding: 14,
                 borderRadius: 12,
                 background: "#000000",
-                border: "1px solid var(--border)",
                 fontSize: 12,
                 overflowX: "auto",
                 color: "#FFFFFF",

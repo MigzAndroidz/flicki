@@ -12,7 +12,6 @@ export function App() {
   return (
     <BrowserRouter>
       <div className="app-shell">
-        <div className="top-hatch" aria-hidden="true" />
         <Navbar
           soundEnabled={soundEnabled}
           onToggleSound={() => setSoundEnabled((s) => !s)}

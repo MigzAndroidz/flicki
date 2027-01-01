@@ -31,7 +31,6 @@ export function DocsPage() {
             padding: 16,
             borderRadius: 12,
             background: "var(--bg)",
-            border: "1px solid var(--border)",
             marginBottom: 14,
           }}
         >
@@ -57,7 +56,6 @@ export function DocsPage() {
             padding: 16,
             borderRadius: 12,
             background: "var(--bg)",
-            border: "1px solid var(--border)",
             fontSize: 12,
             lineHeight: 1.65,
             overflowX: "auto",
@@ -82,7 +80,7 @@ export function Actions() {
         <div style={{ overflowX: "auto" }}>
           <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13 }}>
             <thead>
-              <tr style={{ borderBottom: "1px solid var(--border)", color: "var(--ink-secondary)", textAlign: "left" }}>
+              <tr style={{ color: "var(--ink-secondary)", textAlign: "left" }}>
                 <th style={{ padding: "8px 8px 8px 0" }}>Prop</th>
                 <th style={{ padding: 8 }}>Default</th>
                 <th style={{ padding: "8px 0 8px 8px" }}>Description</th>
@@ -90,7 +88,7 @@ export function Actions() {
             </thead>
             <tbody>
               {PROPS.map((p) => (
-                <tr key={p.name} style={{ borderBottom: "1px solid var(--border)" }}>
+                <tr key={p.name} >
                   <td className="mono" style={{ padding: "10px 8px 10px 0", color: "var(--ink)" }}>{p.name}</td>
                   <td className="mono" style={{ padding: 10, color: "var(--ink-secondary)" }}>{p.def}</td>
                   <td style={{ padding: "10px 0 10px 8px", color: "var(--ink-secondary)" }}>{p.desc}</td>
@@ -122,7 +120,6 @@ export function Actions() {
             padding: 16,
             borderRadius: 12,
             background: "var(--bg)",
-            border: "1px solid var(--border)",
             fontSize: 12,
             lineHeight: 1.65,
             overflowX: "auto",

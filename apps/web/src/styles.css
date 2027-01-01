@@ -1,5 +1,5 @@
 :root {
-  /* Pure Zebra Palette: #000000 & #FFFFFF only */
+  /* Borderless Monochrome Surface Palette */
   --bg: #000000;
   --ink: #ffffff;
   --ink-secondary: rgba(255, 255, 255, 0.72);
@@ -71,6 +71,10 @@ button {
   color: inherit;
 }
 
+input {
+  border: none;
+}
+
 button:focus-visible, a:focus-visible, input:focus-visible {
   outline: 2px solid #ffffff;
   outline-offset: 2px;
@@ -87,35 +91,6 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-}
-
-/* Bold Zebra Stripe Top Accent */
-.top-hatch {
-  width: 100%;
-  height: 10px;
-  background: repeating-linear-gradient(
-    -45deg,
-    #ffffff 0px,
-    #ffffff 6px,
-    #000000 6px,
-    #000000 12px
-  );
-  border-bottom: 1.5px solid #ffffff;
-}
-
-/* Tasteful Zebra Stripe Section Divider */
-.zebra-band {
-  width: 100%;
-  height: 12px;
-  background: repeating-linear-gradient(
-    -45deg,
-    #ffffff 0px,
-    #ffffff 8px,
-    #000000 8px,
-    #000000 16px
-  );
-  border-top: 1.5px solid #ffffff;
-  border-bottom: 1.5px solid #000000;
 }
 
 /* Unified Fluid Container System with iOS safe-area insets */
@@ -144,7 +119,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   background: rgba(0, 0, 0, 0.94);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
+  
 }
 
 .j-nav {
@@ -196,7 +171,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   border-radius: 999px;
   font-size: 14px;
   color: var(--ink-secondary);
-  border: 1px solid transparent;
+  
   transition: color 0.15s, background 0.15s, border-color 0.15s;
 }
 
@@ -210,14 +185,14 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .j-nav-item:hover,
 .j-sound-btn:hover {
   color: #ffffff;
-  border-color: var(--border);
+  background: #1A1A1E;
 }
 
 .j-nav-item.active,
 .j-sound-btn.on {
   color: #000000;
   background: #ffffff;
-  border-color: #ffffff;
+  
   font-weight: 600;
 }
 
@@ -296,8 +271,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .wall-card {
   padding: clamp(12px, 2vw, 20px);
   border-radius: var(--radius-xl);
-  background: #000000;
-  border: 1.5px solid #ffffff;
+  background: #111113;
 }
 
 .wall-grid {
@@ -331,8 +305,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-width: 44px;
   min-height: 44px;
   border-radius: var(--radius-md);
-  background: #000000;
-  border: 1px solid var(--border);
+  background: #1A1A1E;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -343,7 +316,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .wall-tile:hover {
   background: #ffffff;
   color: #000000;
-  border-color: #ffffff;
+  
   transform: scale(1.05);
   z-index: 2;
 }
@@ -369,7 +342,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   gap: var(--space-3);
   margin-top: var(--space-3);
   padding-top: var(--space-3);
-  border-top: 1px solid var(--border);
+  
   font-size: 12px;
   color: var(--ink-secondary);
 }
@@ -409,7 +382,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   border-radius: 999px;
   background: #ffffff;
   color: #000000;
-  border: 1.5px solid #ffffff;
+  
   font-size: 14px;
   font-weight: 700;
   transition: background 0.15s, color 0.15s, transform 0.15s;
@@ -448,8 +421,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-height: 46px;
   padding: 0 20px;
   border-radius: 999px;
-  background: #000000;
-  border: 1.5px solid #ffffff;
+  background: #1A1A1E;
   color: #ffffff;
   font-size: 14px;
   font-weight: 600;
@@ -491,8 +463,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   margin-top: var(--space-2);
   padding: var(--space-4);
   border-radius: var(--radius-md);
-  background: #000000;
-  border: 1px solid #ffffff;
+  background: #141416;
   font-size: 13px;
   line-height: 1.6;
   color: var(--ink-secondary);
@@ -523,7 +494,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   border-radius: var(--radius-lg);
   background: #ffffff;
   color: #000000;
-  border: 1.5px solid #ffffff;
+  
   max-width: 560px;
 }
 
@@ -556,8 +527,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   gap: var(--space-3);
   padding: 6px 6px 6px 14px;
   border-radius: var(--radius-md);
-  background: #000000;
-  border: 1.5px solid #000000;
+  background: #111113;
   font-size: 13px;
   color: #ffffff;
 }
@@ -568,7 +538,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   padding: 0 14px;
   border-radius: 8px;
   background: #ffffff;
-  border: 1.5px solid #ffffff;
+  
   color: #000000;
   font-size: 13px;
   font-weight: 700;
@@ -584,7 +554,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   padding: 3px 9px;
   border-radius: 999px;
   background: #000000;
-  border: 1px solid #000000;
+  
   font-size: 11px;
   color: #ffffff;
   font-weight: 600;
@@ -647,8 +617,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .sampler-card {
   padding: var(--space-5);
   border-radius: var(--radius-lg);
-  background: #ffffff;
-  border: 1.5px solid #000000;
+  background: #F2F2F4;
 }
 
 .sampler-col-label {
@@ -675,14 +644,14 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   align-items: center;
   justify-content: center;
   color: #000000;
-  border: 1px solid transparent;
+  
   transition: background 0.14s, color 0.14s, border-color 0.14s;
 }
 
 .sampler-cell:hover {
   background: #000000;
   color: #ffffff;
-  border-color: #000000;
+  
 }
 
 /* ICON LIBRARY (/icons) & DOCS (/docs) — Pure Black & White */
@@ -717,8 +686,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   height: 46px;
   padding: 0 56px 0 16px;
   border-radius: var(--radius-md);
-  background: #000000;
-  border: 1.5px solid #ffffff;
+  background: #161619;
   color: #ffffff;
   font-size: 14px;
   outline: none;
@@ -756,8 +724,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-height: 44px;
   padding: 0 14px;
   border-radius: 999px;
-  background: #000000;
-  border: 1px solid var(--border);
+  background: #161619;
   color: var(--ink-secondary);
   font-size: 13px;
   font-weight: 600;
@@ -765,11 +732,11 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   transition: all 0.14s;
 }
 
-.seg-btn:hover { color: #ffffff; border-color: #ffffff; }
+.seg-btn:hover { color: #ffffff; background: #242428; }
 .seg-btn.active {
   background: #ffffff;
   color: #000000;
-  border-color: #ffffff;
+  
 }
 
 .sliders-inline {
@@ -793,8 +760,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   gap: var(--space-2);
   padding: 0 14px;
   border-radius: 10px;
-  background: #000000;
-  border: 1px solid var(--border);
+  background: #161619;
   font-size: 12px;
   color: var(--ink-secondary);
 }
@@ -834,8 +800,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-height: 98px;
   padding: 16px 8px 12px;
   border-radius: 14px;
-  background: #000000;
-  border: 1px solid var(--border);
+  background: #141416;
   color: #ffffff;
   transition: background 0.14s, color 0.14s, border-color 0.14s;
 }
@@ -843,7 +808,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .dense-tile:hover {
   background: #ffffff;
   color: #000000;
-  border-color: #ffffff;
+  
 }
 
 .dense-tile span {
@@ -882,8 +847,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   max-width: 520px;
   max-height: 90dvh;
   overflow-y: auto;
-  background: #000000;
-  border: 1.5px solid #ffffff;
+  background: #141416; box-shadow: 0 32px 100px rgba(0, 0, 0, 0.85);
   border-radius: 24px 24px 0 0;
   padding: 22px 18px calc(26px + env(safe-area-inset-bottom));
 }
@@ -900,8 +864,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   gap: 12px;
   padding: 28px 16px;
   border-radius: 16px;
-  background: #000000;
-  border: 1px solid var(--border);
+  background: #0B0B0D;
   margin: 14px 0;
 }
 
@@ -917,7 +880,7 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   margin-top: auto;
   background: #000000;
   color: var(--ink-secondary);
-  border-top: 1.5px solid #ffffff;
+  
   padding: var(--space-5) 0 max(var(--space-6), env(safe-area-inset-bottom));
   font-size: 13px;
 }
@@ -951,14 +914,14 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   min-width: 44px;
   padding: 0 12px;
   border-radius: 999px;
-  border: 1px solid transparent;
+  
   transition: color 0.15s, background 0.15s, border-color 0.15s;
 }
 
 .footer-link:hover {
   color: #000000;
   background: #ffffff;
-  border-color: #ffffff;
+  
 }
 
 /* Flicki logo mark spring hover/tap */
