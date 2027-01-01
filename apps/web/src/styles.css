@@ -965,3 +965,9 @@ button:focus-visible, a:focus-visible, input:focus-visible {
     transform: none;
   }
 }
+
+/* Docs props table: borderless rows separated by solid fills */
+.docs-table tbody tr td { background: #18181B; }
+.docs-table tbody tr:nth-child(even) td { background: #141416; }
+.docs-table tbody tr td:first-child { border-radius: 8px 0 0 8px; }
+.docs-table tbody tr td:last-child { border-radius: 0 8px 8px 0; }

@@ -30,7 +30,7 @@ export function DocsPage() {
             gap: 14,
             padding: 16,
             borderRadius: 12,
-            background: "var(--bg)",
+            background: "#141416",
             marginBottom: 14,
           }}
         >
@@ -55,7 +55,7 @@ export function DocsPage() {
             margin: 0,
             padding: 16,
             borderRadius: 12,
-            background: "var(--bg)",
+            background: "#141416",
             fontSize: 12,
             lineHeight: 1.65,
             overflowX: "auto",
@@ -77,21 +77,21 @@ export function Actions() {
 
       <section style={{ marginTop: 36 }}>
         <h2 style={{ fontSize: 16, fontWeight: 600, margin: "0 0 10px" }}>Props reference</h2>
-        <div style={{ overflowX: "auto" }}>
-          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13 }}>
+        <div style={{ overflowX: "auto", background: "#0E0E10", borderRadius: 12, padding: "4px 12px" }}>
+          <table className="docs-table" style={{ width: "100%", borderCollapse: "separate", borderSpacing: "0 4px", fontSize: 13 }}>
             <thead>
               <tr style={{ color: "var(--ink-secondary)", textAlign: "left" }}>
-                <th style={{ padding: "8px 8px 8px 0" }}>Prop</th>
-                <th style={{ padding: 8 }}>Default</th>
-                <th style={{ padding: "8px 0 8px 8px" }}>Description</th>
+                <th style={{ padding: "10px 8px 10px 12px" }}>Prop</th>
+                <th style={{ padding: "10px 8px" }}>Default</th>
+                <th style={{ padding: "10px 12px 10px 8px" }}>Description</th>
               </tr>
             </thead>
             <tbody>
               {PROPS.map((p) => (
-                <tr key={p.name} >
-                  <td className="mono" style={{ padding: "10px 8px 10px 0", color: "var(--ink)" }}>{p.name}</td>
+                <tr key={p.name}>
+                  <td className="mono" style={{ padding: "10px 8px 10px 12px", color: "var(--ink)" }}>{p.name}</td>
                   <td className="mono" style={{ padding: 10, color: "var(--ink-secondary)" }}>{p.def}</td>
-                  <td style={{ padding: "10px 0 10px 8px", color: "var(--ink-secondary)" }}>{p.desc}</td>
+                  <td style={{ padding: "10px 12px 10px 8px", color: "var(--ink-secondary)" }}>{p.desc}</td>
                 </tr>
               ))}
             </tbody>
@@ -119,7 +119,7 @@ export function Actions() {
             margin: 0,
             padding: 16,
             borderRadius: 12,
-            background: "var(--bg)",
+            background: "#141416",
             fontSize: 12,
             lineHeight: 1.65,
             overflowX: "auto",
