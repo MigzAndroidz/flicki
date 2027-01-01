@@ -924,31 +924,51 @@ button:focus-visible, a:focus-visible, input:focus-visible {
   
 }
 
-/* Flicki logo mark spring hover/tap */
-.flicki-logo-mark {
+/* Wigglecon logo mark spring hover/tap */
+.wigglecon-logo-mark {
   display: block;
   flex-shrink: 0;
   color: var(--ink);
   overflow: visible;
 }
 
-.flicki-logo-mark--interactive .flicki-mark-dot,
-.flicki-logo-mark--interactive .flicki-mark-ticks {
-  transition: transform 320ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 220ms ease;
+.wigglecon-logo-mark--interactive .wigglecon-mark-letter,
+.wigglecon-logo-mark--interactive .wigglecon-mark-dot,
+.wigglecon-logo-mark--interactive .wigglecon-mark-wave {
   transform-box: fill-box;
+  transform-origin: center;
+}
+
+.wigglecon-logo-mark--interactive .wigglecon-mark-dot,
+.wigglecon-logo-mark--interactive .wigglecon-mark-wave {
+  transition: transform 320ms cubic-bezier(0.34, 1.56, 0.64, 1), opacity 220ms ease;
+}
+
+.j-brand:hover .wigglecon-mark-letter,
+.j-brand:focus-visible .wigglecon-mark-letter,
+.j-brand.is-wiggled .wigglecon-mark-letter {
+  animation: wigglecon-letter 420ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.j-brand:hover .wigglecon-mark-dot,
+.j-brand:focus-visible .wigglecon-mark-dot,
+.j-brand.is-wiggled .wigglecon-mark-dot {
+  transform: translate(2.4px, -2.2px) scale(1.1);
+}
+
+.j-brand:hover .wigglecon-mark-wave,
+.j-brand:focus-visible .wigglecon-mark-wave,
+.j-brand.is-wiggled .wigglecon-mark-wave {
+  transform: translate(3.2px, -1.4px) rotate(-8deg) scale(1.12);
   transform-origin: left center;
 }
 
-.j-brand:hover .flicki-mark-dot,
-.j-brand:focus-visible .flicki-mark-dot,
-.j-brand.is-flicked .flicki-mark-dot {
-  transform: translateX(3.5px) scale(1.08);
-}
-
-.j-brand:hover .flicki-mark-ticks,
-.j-brand:focus-visible .flicki-mark-ticks,
-.j-brand.is-flicked .flicki-mark-ticks {
-  transform: translate(5.5px, -1px) scale(1.12);
+@keyframes wigglecon-letter {
+  0% { transform: rotate(0deg) translateY(0); }
+  28% { transform: rotate(-7deg) translateY(-0.6px); }
+  56% { transform: rotate(6deg) translateY(0.4px); }
+  78% { transform: rotate(-3deg); }
+  100% { transform: rotate(0deg) translateY(0); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -956,12 +976,16 @@ button:focus-visible, a:focus-visible, input:focus-visible {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
-  .j-brand:hover .flicki-mark-dot,
-  .j-brand:focus-visible .flicki-mark-dot,
-  .j-brand.is-flicked .flicki-mark-dot,
-  .j-brand:hover .flicki-mark-ticks,
-  .j-brand:focus-visible .flicki-mark-ticks,
-  .j-brand.is-flicked .flicki-mark-ticks {
+  .j-brand:hover .wigglecon-mark-letter,
+  .j-brand:focus-visible .wigglecon-mark-letter,
+  .j-brand.is-wiggled .wigglecon-mark-letter,
+  .j-brand:hover .wigglecon-mark-dot,
+  .j-brand:focus-visible .wigglecon-mark-dot,
+  .j-brand.is-wiggled .wigglecon-mark-dot,
+  .j-brand:hover .wigglecon-mark-wave,
+  .j-brand:focus-visible .wigglecon-mark-wave,
+  .j-brand.is-wiggled .wigglecon-mark-wave {
+    animation: none;
     transform: none;
   }
 }

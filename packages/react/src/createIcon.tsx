@@ -12,14 +12,14 @@ import {
   type WeightValue,
 } from "./generatedStyleEngine";
 
-export type FlickiStyle = StyleName;
-export type FlickiWeight = WeightValue | number;
+export type WiggleconStyle = StyleName;
+export type WiggleconWeight = WeightValue | number;
 
-export interface FlickiIconProps extends Omit<React.SVGProps<SVGSVGElement>, "color" | "style"> {
-  /** One of the 10 Flicki style renderers (default: "outline", or mapped from variant). */
-  style?: FlickiStyle;
+export interface WiggleconIconProps extends Omit<React.SVGProps<SVGSVGElement>, "color" | "style"> {
+  /** One of the 10 Wigglecon style renderers (default: "outline", or mapped from variant). */
+  style?: WiggleconStyle;
   /** Stroke / contour weight from 1.0 to 3.0 (default: 1.75). */
-  weight?: FlickiWeight;
+  weight?: WiggleconWeight;
   /** Backwards-compatible v0.2 prop: "stroke" -> "outline", "fill" -> "duotone". */
   variant?: "stroke" | "fill";
   size?: number;
@@ -89,10 +89,10 @@ function extractInnerSvg(svgStr: string): string {
   return start >= 0 && end > start ? svgStr.slice(start + 1, end) : "";
 }
 
-export function createFlickiIcon(def: IconDefinition): React.FC<FlickiIconProps> {
+export function createWiggleconIcon(def: IconDefinition): React.FC<WiggleconIconProps> {
   let cachedBase: ParsedBaseIcon | null = null;
 
-  const FlickiIcon: React.FC<FlickiIconProps> = ({
+  const WiggleconIcon: React.FC<WiggleconIconProps> = ({
     style,
     weight = 1.75,
     variant = "stroke",
@@ -108,7 +108,7 @@ export function createFlickiIcon(def: IconDefinition): React.FC<FlickiIconProps>
     ...rest
   }) => {
     const svgRef = useRef<SVGSVGElement | null>(null);
-    const resolvedStyle: FlickiStyle = style ?? (variant === "fill" ? "duotone" : "outline");
+    const resolvedStyle: WiggleconStyle = style ?? (variant === "fill" ? "duotone" : "outline");
 
     const innerMarkup = useMemo(() => {
       if (!cachedBase) cachedBase = toParsedBase(def);
@@ -181,6 +181,6 @@ export function createFlickiIcon(def: IconDefinition): React.FC<FlickiIconProps>
     );
   };
 
-  FlickiIcon.displayName = def.pascal;
-  return FlickiIcon;
+  WiggleconIcon.displayName = def.pascal;
+  return WiggleconIcon;
 }

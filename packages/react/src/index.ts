@@ -1,11 +1,11 @@
 export { STYLES, WEIGHTS, CATEGORIES, SOUND_PRESETS, STYLE_DESCRIPTIONS, calculateIconCount, renderStyledSvg } from "./generatedStyleEngine";
 export type { StyleName, WeightValue, CategoryName, SoundPreset } from "./generatedStyleEngine";
-export type { FlickiStyle, FlickiWeight } from "./createIcon";
+export type { WiggleconStyle, WiggleconWeight } from "./createIcon";
 export { LIBRARY_CONFIG } from "./config";
 export { unlockAudio, playIconSound, playSoundPreset, SOUND_DESCRIPTIONS } from "./sound";
 export type { SoundFamily, SoundSpec } from "./sound";
-export { createFlickiIcon, toParsedBase } from "./createIcon";
-export type { FlickiIconProps } from "./createIcon";
+export { createWiggleconIcon, toParsedBase } from "./createIcon";
+export type { WiggleconIconProps } from "./createIcon";
 export { ICON_DEFINITIONS, ICON_BY_NAME } from "./iconData";
 export type { IconDefinition } from "./iconData";
 export { AdoboPot } from "./icons/AdoboPot";

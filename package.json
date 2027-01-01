@@ -1,5 +1,5 @@
 {
-  "name": "flicki",
+  "name": "wigglecon",
   "version": "0.3.0",
   "private": true,
   "description": "Free, open source animated icons for devs. Made in the Philippines.",
@@ -7,7 +7,7 @@
   "author": "Miguel Cayetano",
   "repository": {
     "type": "git",
-    "url": "https://github.com/MigzAndroidz/flicki.git"
+    "url": "https://github.com/MigzAndroidz/wigglecon.git"
   },
   "workspaces": [
     "engine",
@@ -15,12 +15,12 @@
     "apps/*"
   ],
   "scripts": {
-    "build:engine": "npm --workspace=flicki-engine run build",
-    "validate": "npm --workspace=flicki-engine run validate",
-    "build:icons": "npm --workspace=flicki-engine run build:icons",
-    "codegen": "npm --workspace=flicki-engine run codegen",
-    "build:react": "npm --workspace=flicki-react run build",
+    "build:engine": "npm --workspace=wigglecon-engine run build",
+    "validate": "npm --workspace=wigglecon-engine run validate",
+    "build:icons": "npm --workspace=wigglecon-engine run build:icons",
+    "codegen": "npm --workspace=wigglecon-engine run codegen",
+    "build:react": "npm --workspace=wigglecon-react run build",
     "build": "npm run build:engine && npm run validate && npm run build:icons && npm run build:react && npm run build:web",
-    "build:web": "npm --workspace=flicki-web run build"
+    "build:web": "npm --workspace=wigglecon-web run build"
   }
 }

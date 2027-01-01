@@ -1,7 +1,10 @@
 # Changelog
 
+## Unreleased
+* Renamed the library from Flicki to **Wigglecon**, including the site, React package (`wigglecon-react`), Style Engine CLI, and brand mark.
+
 ## v0.5.0 (January 1, 2027)
-* 200 new base icons, bringing Flicki to **400 base icons** and **40,000 variants** (10 styles x 10 weights).
+* 200 new base icons, bringing the library to **400 base icons** and **40,000 variants** (10 styles x 10 weights).
 * New categories: **Education** (15) and **Health** (20).
 * 30 new Filipino icons, including sinigang, adobo, lechon, pandesal, taho, bibingka, calamansi, rice terraces, capiz window, LRT, tinikling, sipa, videoke mic, balikbayan box, Mayon Volcano, sungka, kulintang and dirty ice cream.
 * Redrawn Filipino icons for legibility: tarsier, carabao, balut, PH eagle, bilao, tsinelas, kalesa and halo halo.

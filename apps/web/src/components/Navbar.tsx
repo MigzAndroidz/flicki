@@ -1,16 +1,16 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { unlockAudio } from "flicki-react";
+import { unlockAudio } from "wigglecon-react";
 
 interface NavbarProps {
   soundEnabled: boolean;
   onToggleSound: () => void;
 }
 
-const F_PATH =
-  "M27.5 10H36.5V14.5A4 4 0 0 1 32.5 18.5H28.5A4 4 0 0 0 24.5 22.5V28H36.5V36H24.5V54H15V36H7V31A3 3 0 0 1 10 28H15V22.5A12.5 12.5 0 0 1 27.5 10Z";
+const W_PATH =
+  "M8.2 12.2H17.7L24.05 40.05C24.48 41.95 27.02 41.95 27.45 40.05L31.95 20.35L36.45 40.05C36.88 41.95 39.42 41.95 39.85 40.05L46.2 12.2H55.7L43.55 50.7C42.82 53.05 39.48 53.05 38.75 50.7L33.15 31.55L27.55 50.7C26.82 53.05 23.48 53.05 22.75 50.7Z";
 
-export function FlickiLogoMark({
+export function WiggleconLogoMark({
   size = 26,
   animate = false,
 }: {
@@ -24,23 +24,27 @@ export function FlickiLogoMark({
       viewBox="0 0 64 64"
       fill="none"
       aria-hidden="true"
-      className={animate ? "flicki-logo-mark flicki-logo-mark--interactive" : "flicki-logo-mark"}
+      className={animate ? "wigglecon-logo-mark wigglecon-logo-mark--interactive" : "wigglecon-logo-mark"}
     >
-      <path d={F_PATH} fill="currentColor" />
-      <g className="flicki-mark-dot">
-        <circle cx="44.2" cy="32" r="4.1" fill="currentColor" />
+      <g className="wigglecon-mark-letter">
+        <g transform="translate(-1.2 0) scale(0.76)">
+          <path d={W_PATH} fill="currentColor" />
+        </g>
       </g>
-      <g className="flicki-mark-ticks">
+      <g className="wigglecon-mark-dot">
+        <circle cx="47.4" cy="29.1" r="3.85" fill="currentColor" />
+      </g>
+      <g className="wigglecon-mark-wave">
         <path
-          d="M50.8 29.2L57.6 26.2"
+          d="M52.55 25.15C54.65 23.05 56.45 23.05 58.25 25.15"
           stroke="currentColor"
-          strokeWidth="2.2"
+          strokeWidth="2.25"
           strokeLinecap="round"
         />
         <path
-          d="M51.4 32.0L58.4 30.8"
+          d="M52.75 30.95C54.75 33.05 56.55 33.05 58.35 30.95"
           stroke="currentColor"
-          strokeWidth="2.2"
+          strokeWidth="2.25"
           strokeLinecap="round"
         />
       </g>
@@ -58,15 +62,15 @@ export function Navbar({ soundEnabled, onToggleSound }: NavbarProps) {
         <header className="j-nav">
           <Link
             to="/"
-            className={`j-brand ${tapped ? "is-flicked" : ""}`}
-            aria-label="Flicki home"
+            className={`j-brand ${tapped ? "is-wiggled" : ""}`}
+            aria-label="Wigglecon home"
             onClick={() => {
               setTapped(true);
-              window.setTimeout(() => setTapped(false), 380);
+              window.setTimeout(() => setTapped(false), 420);
             }}
           >
-            <FlickiLogoMark size={26} animate />
-            <span>flicki</span>
+            <WiggleconLogoMark size={26} animate />
+            <span>Wigglecon</span>
           </Link>
 
           <nav className="j-nav-links" aria-label="Primary navigation">

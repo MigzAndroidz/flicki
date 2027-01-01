@@ -1,4 +1,4 @@
-import { createFlickiIcon } from "../createIcon";
+import { createWiggleconIcon } from "../createIcon";
 import { ICON_BY_NAME } from "../iconData";
 
-export const CloudUpload = /*#__PURE__*/ createFlickiIcon(ICON_BY_NAME["cloud-upload"]);
+export const CloudUpload = /*#__PURE__*/ createWiggleconIcon(ICON_BY_NAME["cloud-upload"]);

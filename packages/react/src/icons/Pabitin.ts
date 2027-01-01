@@ -1,4 +1,4 @@
-import { createFlickiIcon } from "../createIcon";
+import { createWiggleconIcon } from "../createIcon";
 import { ICON_BY_NAME } from "../iconData";
 
-export const Pabitin = /*#__PURE__*/ createFlickiIcon(ICON_BY_NAME["pabitin"]);
+export const Pabitin = /*#__PURE__*/ createWiggleconIcon(ICON_BY_NAME["pabitin"]);

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import type { StyleName } from "flicki-react";
+import type { StyleName } from "wigglecon-react";
 import { ICON_COMPONENTS } from "../iconRegistry";
 
 const WALL_ICONS: string[] = ["jeepney","ph-sun","bahay-kubo","peso-sign","bagyo","tricycle","salakot","niyog","deploy","agent","bug","llm-sparkles","terminal","git-branch","database","webhook","bell","heart","settings","calendar","search","bookmark","home","sari-sari-store"];
@@ -28,7 +28,7 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
 
   const copyInstall = async () => {
     try {
-      await navigator.clipboard.writeText("npm i flicki-react");
+      await navigator.clipboard.writeText("npm i wigglecon-react");
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1600);
     } catch {
@@ -104,7 +104,7 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
                 <span className="pill-badge">MIT</span>
               </Link>
               <a
-                href="https://github.com/MigzAndroidz/flicki"
+                href="https://github.com/MigzAndroidz/wigglecon"
                 target="_blank"
                 rel="noreferrer"
                 className="pill-secondary"
@@ -141,7 +141,7 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
 
             <div className="status-line">
               <span className="status-dot" aria-hidden="true" />
-              <span>400 base × 10 styles × 10 weights · Flicki by Miguel Cayetano</span>
+              <span>400 base × 10 styles × 10 weights · Wigglecon by Miguel Cayetano</span>
             </div>
 
             <div className="install-card">
@@ -151,7 +151,7 @@ export function HomePage({ soundEnabled, onToggleSound }: HomePageProps) {
               </div>
               <p>Tree shakeable named exports with spring physics and optional Web Audio feedback.</p>
               <div className="install-input-bar">
-                <code className="mono">npm i flicki-react</code>
+                <code className="mono">npm i wigglecon-react</code>
                 <button
                   type="button"
                   className="install-copy-btn"

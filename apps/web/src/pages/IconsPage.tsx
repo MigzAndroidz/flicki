@@ -8,7 +8,7 @@ import {
   unlockAudio,
   type StyleName,
   type WeightValue,
-} from "flicki-react";
+} from "wigglecon-react";
 import {
   ICON_COMPONENTS,
   MANIFEST,

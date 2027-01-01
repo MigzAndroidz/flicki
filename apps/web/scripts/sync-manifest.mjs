@@ -10,7 +10,7 @@ const outDir = path.resolve(__dirname, "../src/generated");
 const outPath = path.join(outDir, "icons-manifest.json");
 
 if (!fs.existsSync(manifestSrc)) {
-  console.log("[flicki-web] dist-icons/icons.json not found, running engine build...");
+  console.log("[wigglecon-web] dist-icons/icons.json not found, running engine build...");
   execSync("npm run build:engine && npm run build:icons", { cwd: repoRoot, stdio: "inherit" });
 }
 
@@ -46,4 +46,4 @@ const compact = {
 
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(outPath, JSON.stringify(compact, null, 2) + "\n", "utf8");
-console.log(`[flicki-web] Synced ${compact.baseCount} base icons (${compact.totalIcons} total variants) from engine icons.json`);
+console.log(`[wigglecon-web] Synced ${compact.baseCount} base icons (${compact.totalIcons} total variants) from engine icons.json`);

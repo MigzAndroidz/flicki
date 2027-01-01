@@ -31,8 +31,8 @@ jobs:
       - name: Build 40,000 styled SVGs
         run: npm run build:icons
 
-      - name: Build flicki-react package
+      - name: Build wigglecon-react package
         run: npm run build:react
 
-      - name: Build Flicki website (apps/web)
+      - name: Build Wigglecon website (apps/web)
         run: npm run build:web
