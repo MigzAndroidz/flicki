@@ -1,0 +1,20 @@
+{
+  "name": "palaspas",
+  "pascal": "Palaspas",
+  "category": "filipino",
+  "label": "Palaspas",
+  "tags": [
+    "philippines",
+    "palaspas",
+    "craft",
+    "woven palm frond"
+  ],
+  "primaryParts": [
+    "frond"
+  ],
+  "accentParts": [],
+  "fillableParts": [],
+  "motion": "Palaspas gently rocks on interaction",
+  "sound": "wood",
+  "soundFamily": "filipino"
+}

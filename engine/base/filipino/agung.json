@@ -1,0 +1,25 @@
+{
+  "name": "agung",
+  "pascal": "Agung",
+  "category": "filipino",
+  "label": "Agung",
+  "tags": [
+    "philippines",
+    "agung",
+    "music",
+    "Philippine hanging gong"
+  ],
+  "primaryParts": [
+    "gong"
+  ],
+  "accentParts": [
+    "boss",
+    "cord"
+  ],
+  "fillableParts": [
+    "gong"
+  ],
+  "motion": "Agung gently rocks on interaction",
+  "sound": "bell",
+  "soundFamily": "filipino"
+}

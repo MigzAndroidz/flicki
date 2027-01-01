@@ -1,0 +1,24 @@
+{
+  "name": "puto",
+  "pascal": "Puto",
+  "category": "filipino",
+  "label": "Puto",
+  "tags": [
+    "philippines",
+    "puto",
+    "food",
+    "rice cake"
+  ],
+  "primaryParts": [
+    "cake"
+  ],
+  "accentParts": [
+    "rim"
+  ],
+  "fillableParts": [
+    "cake"
+  ],
+  "motion": "Puto gently rocks on interaction",
+  "sound": "pop",
+  "soundFamily": "filipino"
+}

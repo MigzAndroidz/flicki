@@ -1,0 +1,24 @@
+{
+  "name": "palayok",
+  "pascal": "Palayok",
+  "category": "filipino",
+  "label": "Palayok",
+  "tags": [
+    "philippines",
+    "palayok",
+    "craft",
+    "clay cooking pot"
+  ],
+  "primaryParts": [
+    "pot"
+  ],
+  "accentParts": [
+    "rim"
+  ],
+  "fillableParts": [
+    "pot"
+  ],
+  "motion": "Palayok gently rocks on interaction",
+  "sound": "wood",
+  "soundFamily": "filipino"
+}

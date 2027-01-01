@@ -1,0 +1,24 @@
+{
+  "name": "kwek-kwek",
+  "pascal": "KwekKwek",
+  "category": "filipino",
+  "label": "Kwek Kwek",
+  "tags": [
+    "philippines",
+    "kwek-kwek",
+    "food",
+    "orange battered quail eggs"
+  ],
+  "primaryParts": [
+    "eggs"
+  ],
+  "accentParts": [
+    "detail"
+  ],
+  "fillableParts": [
+    "eggs"
+  ],
+  "motion": "Kwek Kwek gently rocks on interaction",
+  "sound": "pop",
+  "soundFamily": "filipino"
+}

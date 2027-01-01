@@ -408,3 +408,11 @@ export { Stethoscope } from "./icons/Stethoscope";
 export { Syringe } from "./icons/Syringe";
 export { Tooth } from "./icons/Tooth";
 export { Wheelchair } from "./icons/Wheelchair";
+
+export { Puto } from "./icons/Puto";
+export { KwekKwek } from "./icons/KwekKwek";
+export { Palayok } from "./icons/Palayok";
+export { Agung } from "./icons/Agung";
+export { Palaspas } from "./icons/Palaspas";
+export { SagoGulaman } from "./icons/SagoGulaman";
+export { Pabitin } from "./icons/Pabitin";
