@@ -21,6 +21,529 @@ export interface IconDefinition {
 }
 
 export const ICON_DEFINITIONS: IconDefinition[] = [
+{
+  "category": "filipino",
+  "name": "puto",
+  "pascal": "Puto",
+  "label": "Puto",
+  "tags": [
+    "philippines",
+    "puto",
+    "food",
+    "rice cake"
+  ],
+  "motionDesc": "Puto gently rocks on interaction",
+  "sound": {
+    "preset": "pop",
+    "family": "filipino"
+  },
+  "motions": [
+    {
+      "part": "cake",
+      "kind": "pendulum",
+      "amount": 10,
+      "duration": 380,
+      "spring": {
+        "stiffness": 360,
+        "damping": 16
+      }
+    },
+    {
+      "part": "rim",
+      "kind": "translateY",
+      "amount": -1.4,
+      "duration": 340,
+      "delay": 30,
+      "spring": {
+        "stiffness": 380,
+        "damping": 15
+      }
+    }
+  ],
+  "parts": [
+    {
+      "part": "cake",
+      "stroke": [
+        [
+          "path",
+          {
+            "d": "M5 12 Q5 6 12 6 Q19 6 19 12 L18 18 Q12 21 6 18 Z"
+          }
+        ]
+      ],
+      "fill": []
+    },
+    {
+      "part": "rim",
+      "stroke": [
+        [
+          "path",
+          {
+            "d": "M5 12 Q12 15 19 12"
+          }
+        ]
+      ],
+      "fill": []
+    }
+  ]
+},
+{
+  "category": "filipino",
+  "name": "kwek-kwek",
+  "pascal": "KwekKwek",
+  "label": "Kwek Kwek",
+  "tags": [
+    "philippines",
+    "kwek-kwek",
+    "food",
+    "orange battered quail eggs"
+  ],
+  "motionDesc": "Kwek Kwek gently rocks on interaction",
+  "sound": {
+    "preset": "pop",
+    "family": "filipino"
+  },
+  "motions": [
+    {
+      "part": "eggs",
+      "kind": "pendulum",
+      "amount": 10,
+      "duration": 380,
+      "spring": {
+        "stiffness": 360,
+        "damping": 16
+      }
+    },
+    {
+      "part": "detail",
+      "kind": "translateY",
+      "amount": -1.4,
+      "duration": 340,
+      "delay": 30,
+      "spring": {
+        "stiffness": 380,
+        "damping": 15
+      }
+    }
+  ],
+  "parts": [
+    {
+      "part": "eggs",
+      "stroke": [
+        [
+          "circle",
+          {
+            "cx": 8,
+            "cy": 10,
+            "r": 4
+          }
+        ],
+        [
+          "circle",
+          {
+            "cx": 16,
+            "cy": 9,
+            "r": 4
+          }
+        ],
+        [
+          "circle",
+          {
+            "cx": 13,
+            "cy": 17,
+            "r": 4
+          }
+        ]
+      ],
+      "fill": []
+    },
+    {
+      "part": "detail",
+      "stroke": [
+        [
+          "path",
+          {
+            "d": "M6 9 l1 -1 M15 7 l1 -1 M11 16 l1 -1"
+          }
+        ]
+      ],
+      "fill": []
+    }
+  ]
+},
+{
+  "category": "filipino",
+  "name": "palayok",
+  "pascal": "Palayok",
+  "label": "Palayok",
+  "tags": [
+    "philippines",
+    "palayok",
+    "craft",
+    "clay cooking pot"
+  ],
+  "motionDesc": "Palayok gently rocks on interaction",
+  "sound": {
+    "preset": "wood",
+    "family": "filipino"
+  },
+  "motions": [
+    {
+      "part": "pot",
+      "kind": "pendulum",
+      "amount": 10,
+      "duration": 380,
+      "spring": {
+        "stiffness": 360,
+        "damping": 16
+      }
+    },
+    {
+      "part": "rim",
+      "kind": "translateY",
+      "amount": -1.4,
+      "duration": 340,
+      "delay": 30,
+      "spring": {
+        "stiffness": 380,
+        "damping": 15
+      }
+    }
+  ],
+  "parts": [
+    {
+      "part": "pot",
+      "stroke": [
+        [
+          "path",
+          {
+            "d": "M7 10 Q3 13 6 18 Q8 21 12 21 Q16 21 18 18 Q21 13 17 10 Z"
+          }
+        ]
+      ],
+      "fill": []
+    },
+    {
+      "part": "rim",
+      "stroke": [
+        [
+          "path",
+          {
+            "d": "M7 8 H17 Q19 8 19 10 H5 Q5 8 7 8 Z"
+          }
+        ]
+      ],
+      "fill": []
+    }
+  ]
+},
+{
+  "category": "filipino",
+  "name": "agung",
+  "pascal": "Agung",
+  "label": "Agung",
+  "tags": [
+    "philippines",
+    "agung",
+    "music",
+    "Philippine hanging gong"
+  ],
+  "motionDesc": "Agung gently rocks on interaction",
+  "sound": {
+    "preset": "bell",
+    "family": "filipino"
+  },
+  "motions": [
+    {
+      "part": "gong",
+      "kind": "pendulum",
+      "amount": 10,
+      "duration": 380,
+      "spring": {
+        "stiffness": 360,
+        "damping": 16
+      }
+    },
+    {
+      "part": "boss",
+      "kind": "translateY",
+      "amount": -1.4,
+      "duration": 340,
+      "delay": 30,
+      "spring": {
+        "stiffness": 380,
+        "damping": 15
+      }
+    },
+    {
+      "part": "cord",
+      "kind": "translateY",
+      "amount": -1.4,
+      "duration": 340,
+      "delay": 30,
+      "spring": {
+        "stiffness": 380,
+        "damping": 15
+      }
+    }
+  ],
+  "parts": [
+    {
+      "part": "gong",
+      "stroke": [
+        [
+          "circle",
+          {
+            "cx": 12,
+            "cy": 14,
+            "r": 7
+          }
+        ]
+      ],
+      "fill": []
+    },
+    {
+      "part": "boss",
+      "stroke": [
+        [
+          "circle",
+          {
+            "cx": 12,
+            "cy": 14,
+            "r": 2
+          }
+        ]
+      ],
+      "fill": []
+    },
+    {
+      "part": "cord",
+      "stroke": [
+        [
+          "path",
+          {
+            "d": "M7 9 L10 3 H14 L17 9"
+          }
+        ]
+      ],
+      "fill": []
+    }
+  ]
+},
+{
+  "category": "filipino",
+  "name": "palaspas",
+  "pascal": "Palaspas",
+  "label": "Palaspas",
+  "tags": [
+    "philippines",
+    "palaspas",
+    "craft",
+    "woven palm frond"
+  ],
+  "motionDesc": "Palaspas gently rocks on interaction",
+  "sound": {
+    "preset": "wood",
+    "family": "filipino"
+  },
+  "motions": [
+    {
+      "part": "frond",
+      "kind": "pendulum",
+      "amount": 10,
+      "duration": 380,
+      "spring": {
+        "stiffness": 360,
+        "damping": 16
+      }
+    }
+  ],
+  "parts": [
+    {
+      "part": "frond",
+      "stroke": [
+        [
+          "path",
+          {
+            "d": "M6 20 Q9 12 17 4 M9 15 L5 9 L12 12 M12 11 L9 5 L15 8 M12 12 L19 10 L15 15"
+          }
+        ]
+      ],
+      "fill": []
+    }
+  ]
+},
+{
+  "category": "filipino",
+  "name": "sago-gulaman",
+  "pascal": "SagoGulaman",
+  "label": "Sago Gulaman",
+  "tags": [
+    "philippines",
+    "sago-gulaman",
+    "food",
+    "sago and jelly drink"
+  ],
+  "motionDesc": "Sago Gulaman gently rocks on interaction",
+  "sound": {
+    "preset": "water",
+    "family": "filipino"
+  },
+  "motions": [
+    {
+      "part": "cup",
+      "kind": "pendulum",
+      "amount": 10,
+      "duration": 380,
+      "spring": {
+        "stiffness": 360,
+        "damping": 16
+      }
+    },
+    {
+      "part": "straw",
+      "kind": "translateY",
+      "amount": -1.4,
+      "duration": 340,
+      "delay": 30,
+      "spring": {
+        "stiffness": 380,
+        "damping": 15
+      }
+    },
+    {
+      "part": "pearls",
+      "kind": "translateY",
+      "amount": -1.4,
+      "duration": 340,
+      "delay": 30,
+      "spring": {
+        "stiffness": 380,
+        "damping": 15
+      }
+    }
+  ],
+  "parts": [
+    {
+      "part": "cup",
+      "stroke": [
+        [
+          "path",
+          {
+            "d": "M6 8 H18 L16 21 H8 Z"
+          }
+        ]
+      ],
+      "fill": []
+    },
+    {
+      "part": "straw",
+      "stroke": [
+        [
+          "path",
+          {
+            "d": "M13 8 L16 3 H20"
+          }
+        ]
+      ],
+      "fill": []
+    },
+    {
+      "part": "pearls",
+      "stroke": [
+        [
+          "circle",
+          {
+            "cx": 10,
+            "cy": 17,
+            "r": 1
+          }
+        ],
+        [
+          "circle",
+          {
+            "cx": 14,
+            "cy": 18,
+            "r": 1
+          }
+        ],
+        [
+          "path",
+          {
+            "d": "M7 12 H17"
+          }
+        ]
+      ],
+      "fill": []
+    }
+  ]
+},
+{
+  "category": "filipino",
+  "name": "pabitin",
+  "pascal": "Pabitin",
+  "label": "Pabitin",
+  "tags": [
+    "philippines",
+    "pabitin",
+    "celebration",
+    "hanging party prize rack"
+  ],
+  "motionDesc": "Pabitin gently rocks on interaction",
+  "sound": {
+    "preset": "wood",
+    "family": "filipino"
+  },
+  "motions": [
+    {
+      "part": "rack",
+      "kind": "pendulum",
+      "amount": 10,
+      "duration": 380,
+      "spring": {
+        "stiffness": 360,
+        "damping": 16
+      }
+    },
+    {
+      "part": "prizes",
+      "kind": "translateY",
+      "amount": -1.4,
+      "duration": 340,
+      "delay": 30,
+      "spring": {
+        "stiffness": 380,
+        "damping": 15
+      }
+    }
+  ],
+  "parts": [
+    {
+      "part": "rack",
+      "stroke": [
+        [
+          "path",
+          {
+            "d": "M4 9 L12 5 L20 9 L12 13 Z M8 7 L16 11 M16 7 L8 11 M12 5 V3"
+          }
+        ]
+      ],
+      "fill": []
+    },
+    {
+      "part": "prizes",
+      "stroke": [
+        [
+          "path",
+          {
+            "d": "M6 10 V16 M4 16 H8 V20 H4 Z M18 10 V16 M16 16 H20 V20 H16 Z M12 13 V18"
+          }
+        ]
+      ],
+      "fill": []
+    }
+  ]
+},
   {
     "category": "filipino",
     "name": "adobo-pot",
